@@ -2,8 +2,8 @@ import { Component, inject, model, signal, AfterViewInit } from '@angular/core';
 import { createExtenderComponent } from '@kompakkt/plugins/extender';
 import { KeyValuePipe } from '@angular/common';
 import { form, FormField, required } from '@angular/forms/signals';
-import { NgxFluentService } from '@apappas1129/ngx-fluent';
 import { languageNames } from 'src/app/app.fluent-sources';
+import { TranslateService } from 'src/app/services/translate.service';
 
 // TODO: Does this need to be an extender component?
 @Component({
@@ -13,7 +13,7 @@ import { languageNames } from 'src/app/app.fluent-sources';
   imports: [FormField, KeyValuePipe],
 })
 export class LanguageDropdownComponent extends createExtenderComponent() implements AfterViewInit {
-  #fluentService = inject(NgxFluentService);
+  #translateService = inject(TranslateService);
 
   selectedLanguageModel = model('');
   selectedLanguageForm = form(this.selectedLanguageModel, path => {
@@ -25,11 +25,11 @@ export class LanguageDropdownComponent extends createExtenderComponent() impleme
   changeLanguage(event: Event) {
     const target = event.target as HTMLSelectElement;
     const language = target.value;
-    void this.#fluentService.setLocale(language);
+    this.#translateService.requestLanguage(language);
   }
 
   ngAfterViewInit() {
-    const locale = this.#fluentService.locale();
+    const locale = this.#translateService.locale();
     if (locale) this.selectedLanguageForm().value.set(locale);
   }
 }

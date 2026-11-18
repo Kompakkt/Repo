@@ -3,7 +3,7 @@
     @if (customLogoAsset(); as asset) {
       <div class="custom-logo">
         <img class="cube" src="assets/kompakkt-logo-cube.svg" alt="Kompakkt" />
-        <img class="text" src="{{ asset }}" [alt]="'logo-custom-alt' | fluent" />
+        <img class="text" src="{{ asset }}" [alt]="'k_logo-custom-alt' | fluent" />
         @if (customLogoText(); as text) {
           <p class="subtitle" [style.color]="customLogoTextColor() ?? 'white'">{{ text }}</p>
         }
@@ -13,13 +13,13 @@
         <img class="cube" src="assets/kompakkt-logo-cube.svg" alt="Kompakkt" />
         <img class="text" src="assets/kompakkt-logo-text.svg" alt="Kompakkt" />
         <p class="subtitle">
-          {{ 'home-hero-subtitle' | fluent }}
+          {{ 'k_home-hero-subtitle' | fluent }}
         </p>
       </div>
     }
 
     <h1 class="headline">
-      {{ 'home-hero-iiif-tagline' | fluent }}
+      {{ 'k_home-hero-iiif-tagline' | fluent }}
     </h1>
   </div>
 
@@ -37,16 +37,16 @@
 
 <div class="features">
   <div class="feature">
-    <h2>{{ 'home-features-formats' | fluent }}</h2>
-    <p>{{ 'home-features-formats-text' | fluent }}</p>
+    <h2>{{ 'k_home-features-formats' | fluent }}</h2>
+    <p>{{ 'k_home-features-formats-text' | fluent }}</p>
   </div>
   <div class="feature">
-    <h2>{{ 'home-features-explore' | fluent }}</h2>
-    <p>{{ 'home-features-explore-text' | fluent }}</p>
+    <h2>{{ 'k_home-features-explore' | fluent }}</h2>
+    <p>{{ 'k_home-features-explore-text' | fluent }}</p>
   </div>
   <div class="feature">
-    <h2>{{ 'home-features-open-source' | fluent }}</h2>
-    <p>{{ 'home-features-open-source-text' | fluent }}</p>
+    <h2>{{ 'k_home-features-open-source' | fluent }}</h2>
+    <p>{{ 'k_home-features-open-source-text' | fluent }}</p>
   </div>
 </div>
 
@@ -58,17 +58,17 @@
   [routerLink]="['/explore']"
 >
   <mat-icon>explore</mat-icon>
-  {{ 'button-explore' | fluent }}
+  {{ 'k_button-explore' | fluent }}
 </button>
 
 <div class="news">
-  <h2>{{ 'home-news' | fluent }}</h2>
+  <h2>{{ 'k_home-news' | fluent }}</h2>
 
   @if (account.flags().canModifyNews) {
     <div class="news-editor-actions">
       <button mat-flat-button color="primary" class="rounded" (click)="openCreateNewsDialog()">
         <mat-icon class="material-symbols-outlined">add</mat-icon>
-        {{ 'home-news-add' | fluent }}
+        {{ 'k_home-news-add' | fluent }}
       </button>
 
       @if (showUnpublishedNews()) {
@@ -79,7 +79,7 @@
           (click)="showUnpublishedNews.set(false)"
         >
           <mat-icon class="material-symbols-outlined">visibility</mat-icon>
-          {{ 'home-news-unpublished-hide' | fluent }}
+          {{ 'k_home-news-unpublished-hide' | fluent }}
         </button>
       } @else {
         <button
@@ -89,7 +89,7 @@
           (click)="showUnpublishedNews.set(true)"
         >
           <mat-icon class="material-symbols-outlined">visibility_off</mat-icon>
-          {{ 'home-news-unpublished-show' | fluent }}
+          {{ 'k_home-news-unpublished-show' | fluent }}
         </button>
       }
     </div>

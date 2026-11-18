@@ -8,7 +8,7 @@
 @if (licence(); as licence) {
   <p>
     <strong>
-      {{ 'entity-download-dialog-licence-heading' | fluent }}
+      {{ 'k_entity-download-dialog-licence-heading' | fluent }}
     </strong>
   </p>
   <div class="licence-box">
@@ -17,7 +17,7 @@
       {{ licence.description }}
     </p>
     <a [href]="licence.link" target="_blank" rel="noopener noreferrer">
-      {{ 'entity-download-dialog-licence-learn-more' | fluent }}
+      {{ 'k_entity-download-dialog-licence-learn-more' | fluent }}
     </a>
   </div>
 }
@@ -25,29 +25,29 @@
 @if (downloadOptions(); as options) {
   <p>
     <strong>
-      {{ 'entity-download-dialog-downloads-heading' | fluent }}
+      {{ 'k_entity-download-dialog-downloads-heading' | fluent }}
     </strong>
   </p>
 
   <div class="download-option">
     <div class="download-option-header">
       <mat-icon>folder_special</mat-icon>
-      <strong>{{ 'entity-download-dialog-raw-files-heading' | fluent }}</strong>
+      <strong>{{ 'k_entity-download-dialog-raw-files-heading' | fluent }}</strong>
     </div>
 
     <span
-      >{{ 'entity-download-dialog-size-uncompressed' | fluent }}:
+      >{{ 'k_entity-download-dialog-size-uncompressed' | fluent }}:
       {{ options.rawSize | filesize }}</span
     >
     <span>
       @if (options.zipStats.raw; as size) {
-        {{ 'entity-download-dialog-size-compressed' | fluent }}: {{ size | filesize }}
+        {{ 'k_entity-download-dialog-size-compressed' | fluent }}: {{ size | filesize }}
       } @else {
-        {{ 'entity-download-dialog-size-not-compressed' | fluent }}
+        {{ 'k_entity-download-dialog-size-not-compressed' | fluent }}
       }
     </span>
     <span>
-      {{ 'entity-download-dialog-file-types' | fluent }}:
+      {{ 'k_entity-download-dialog-file-types' | fluent }}:
       @for (fileType of options.rawFileTypes; track fileType; let last = $last) {
         {{ fileType }}{{ last ? '' : ',' }}
       }
@@ -56,7 +56,7 @@
     @if (options.zipStats.raw > 0) {
       <button class="download-button" mat-flat-button color="primary" (click)="download('raw')">
         <mat-icon>download</mat-icon>
-        {{ 'entity-download-dialog-download-archive-button' | fluent }}
+        {{ 'k_entity-download-dialog-download-archive-button' | fluent }}
       </button>
     } @else {
       <button
@@ -71,8 +71,8 @@
         <mat-icon>compress</mat-icon>
         {{
           (prepareType() === 'raw'
-            ? 'entity-download-dialog-preparing-archive-button'
-            : 'entity-download-dialog-prepare-archive-button'
+            ? 'k_entity-download-dialog-preparing-archive-button'
+            : 'k_entity-download-dialog-prepare-archive-button'
           ) | fluent
         }}
       </button>
@@ -83,22 +83,22 @@
     <div class="download-option">
       <div class="download-option-header">
         <mat-icon>folder_zip</mat-icon>
-        <strong>{{ 'entity-download-dialog-processed-files-heading' | fluent }}</strong>
+        <strong>{{ 'k_entity-download-dialog-processed-files-heading' | fluent }}</strong>
       </div>
 
       <span
-        >{{ 'entity-download-dialog-size-uncompressed' | fluent }}:
+        >{{ 'k_entity-download-dialog-size-uncompressed' | fluent }}:
         {{ options.processedSize | filesize }}</span
       >
       <span>
         @if (options.zipStats.processed; as size) {
-          {{ 'entity-download-dialog-size-compressed' | fluent }}: {{ size | filesize }}
+          {{ 'k_entity-download-dialog-size-compressed' | fluent }}: {{ size | filesize }}
         } @else {
-          {{ 'entity-download-dialog-size-not-compressed' | fluent }}
+          {{ 'k_entity-download-dialog-size-not-compressed' | fluent }}
         }
       </span>
       <span>
-        {{ 'entity-download-dialog-file-types' | fluent }}:
+        {{ 'k_entity-download-dialog-file-types' | fluent }}:
         @for (fileType of options.processedFileTypes; track fileType; let last = $last) {
           {{ fileType }}{{ last ? '' : ',' }}
         }
@@ -112,7 +112,7 @@
           (click)="download('processed')"
         >
           <mat-icon>download</mat-icon>
-          {{ 'entity-download-dialog-download-archive-button' | fluent }}
+          {{ 'k_entity-download-dialog-download-archive-button' | fluent }}
         </button>
       } @else {
         <button
@@ -127,8 +127,8 @@
           <mat-icon>compress</mat-icon>
           {{
             (prepareType() === 'processed'
-              ? 'entity-download-dialog-preparing-archive-button'
-              : 'entity-download-dialog-prepare-archive-button'
+              ? 'k_entity-download-dialog-preparing-archive-button'
+              : 'k_entity-download-dialog-prepare-archive-button'
             ) | fluent
           }}
         </button>

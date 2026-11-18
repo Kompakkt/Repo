@@ -7,7 +7,7 @@
         [class.active-tab]="generalTab.isActive"
       >
         <mat-icon
-          [matTooltip]="'entity-tooltip-required-fields' | fluent"
+          [matTooltip]="'k_entity-tooltip-required-fields' | fluent"
           [color]="generalComponent.generalForm().valid() ? 'primary' : 'accent'"
           class="required-info"
         >
@@ -21,7 +21,7 @@
         [class.active-tab]="licenceTab.isActive"
       >
         <mat-icon
-          [matTooltip]="'entity-tooltip-required-fields' | fluent"
+          [matTooltip]="'k_entity-tooltip-required-fields' | fluent"
           [color]="licenceComponent.licenceForm().valid() ? 'primary' : 'accent'"
           class="required-info"
         >
@@ -32,7 +32,7 @@
 
       <button mat-list-item (click)="selectTab(agentsTab)" [class.active-tab]="agentsTab.isActive">
         <mat-icon
-          [matTooltip]="'entity-tooltip-required-fields' | fluent"
+          [matTooltip]="'k_entity-tooltip-required-fields' | fluent"
           [color]="agentsComponent.agentsForm().valid() ? 'primary' : 'accent'"
           class="required-info"
         >
@@ -44,7 +44,7 @@
       <mat-divider class="expansion-divider" />
       <mat-expansion-panel>
         <mat-expansion-panel-header>
-          <p class="optional-text">{{ 'entity-optional-metadata-heading' | fluent }}</p>
+          <p class="optional-text">{{ 'k_entity-optional-metadata-heading' | fluent }}</p>
         </mat-expansion-panel-header>
         <button
           mat-list-item

@@ -1,17 +1,17 @@
 <div>
   <p [class]="isPhysical() ? 'metadata-header-physical' : 'metadata-header-digital'">
-    {{ 'links-heading' | fluent }}
+    {{ 'k_links-heading' | fluent }}
   </p>
   <app-outlined-input
     type="text"
-    [label]="'links-description-label' | fluent"
-    [placeholder]="'links-description-placeholder' | fluent"
+    [label]="'k_links-description-label' | fluent"
+    [placeholder]="'k_links-description-placeholder' | fluent"
     [formField]="tupleForm.description"
   />
   <app-outlined-input
     type="text"
-    [label]="'links-url-label' | fluent"
-    [placeholder]="'links-url-placeholder' | fluent"
+    [label]="'k_links-url-label' | fluent"
+    [placeholder]="'k_links-url-placeholder' | fluent"
     [formField]="tupleForm.value"
   />
 </div>
@@ -22,7 +22,7 @@
     [disabled]="tupleForm().invalid()"
     (click)="addNewLinkData()"
   >
-    {{ 'button-add' | fluent }}
+    {{ 'k_button-add' | fluent }}
   </button>
 </div>
 

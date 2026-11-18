@@ -8,7 +8,7 @@ import {
   type ProfileReference,
 } from '@kompakkt/common';
 import { AnimatedImageDirective } from 'src/app/directives/animated-image.directive';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { BackendService } from 'src/app/services/backend.service';
 import { getServerUrl } from 'src/app/util/get-server-url';
 
@@ -16,7 +16,7 @@ import { getServerUrl } from 'src/app/util/get-server-url';
   selector: 'app-uploaded-by',
   templateUrl: './uploaded-by.component.html',
   styleUrls: ['./uploaded-by.component.scss'],
-  imports: [RouterLink, NgxFluentPipe, AnimatedImageDirective],
+  imports: [RouterLink, FluentPipe, AnimatedImageDirective],
 })
 export class UploadedByComponent {
   #backend = inject(BackendService);

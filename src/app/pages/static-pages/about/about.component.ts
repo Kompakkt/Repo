@@ -1,7 +1,7 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { MatIcon } from '@angular/material/icon';
 import { Meta, Title } from '@angular/platform-browser';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-about',
@@ -85,12 +85,12 @@ export class AboutComponent implements OnInit {
     },
   ];
 
-  #NgxFluentPipe = inject(NgxFluentPipe);
+  #FluentPipe = inject(FluentPipe);
   #titleService = inject(Title);
   #metaService = inject(Meta);
 
   ngOnInit() {
-    this.#titleService.setTitle('Kompakkt – ' + this.#NgxFluentPipe.transform('About'));
+    this.#titleService.setTitle('Kompakkt – ' + this.#FluentPipe.transform('About'));
     this.#metaService.updateTag({
       name: 'description',
       content: 'About Kompakkt',

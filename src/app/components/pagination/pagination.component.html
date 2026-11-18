@@ -2,7 +2,7 @@
   <small style="margin-right: 16px">
     @let currentPage = pagination().pageIndex + 1;
     @let totalPages = pagination().pageCount;
-    {{ 'pagination-page' | fluent: { currentPage, totalPages } }}
+    {{ 'k_pagination-page' | fluent: { currentPage, totalPages } }}
   </small>
   <small style="margin-right: 16px">
     @let fromItem = pagination().pageIndex * pagination().pageSize + 1;
@@ -10,7 +10,7 @@
       [(pagination().pageIndex + 1) * pagination().pageSize, pagination().totalItemCount]
         | math: 'min';
     @let totalItems = pagination().totalItemCount;
-    {{ 'pagination-results' | fluent: { fromItem, toItem, totalItems } }}
+    {{ 'k_pagination-results' | fluent: { fromItem, toItem, totalItems } }}
   </small>
 }
 <button mat-icon-button (click)="firstPage()" [disabled]="!canNavigateFirst()">

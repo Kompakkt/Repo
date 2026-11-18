@@ -15,11 +15,11 @@ import { FormValueControl } from '@angular/forms/signals';
 import { MatAutocomplete, MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatIconModule } from '@angular/material/icon';
 import { Subscription } from 'rxjs';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-outlined-input',
-  imports: [MatAutocompleteModule, MatIconModule, NgxFluentPipe],
+  imports: [MatAutocompleteModule, MatIconModule, FluentPipe],
   templateUrl: './outlined-input.component.html',
   styleUrl: './outlined-input.component.scss',
   host: {

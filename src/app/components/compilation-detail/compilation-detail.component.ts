@@ -3,13 +3,13 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatTooltipModule } from '@angular/material/tooltip';
 import { RouterLink } from '@angular/router';
 import { ICompilation, IEntity, isEntity } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-compilation-detail',
   templateUrl: './compilation-detail.component.html',
   styleUrls: ['./compilation-detail.component.scss'],
-  imports: [MatTooltipModule, MatIconModule, RouterLink, NgxFluentPipe],
+  imports: [MatTooltipModule, MatIconModule, RouterLink, FluentPipe],
 })
 export class CompilationDetailComponent {
   compilation = input<ICompilation>();

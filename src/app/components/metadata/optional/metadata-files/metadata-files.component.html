@@ -1,14 +1,14 @@
 <div>
   <p [class]="isPhysical() ? 'metadata-header-physical' : 'metadata-header-digital'">
-    {{ 'metadata-files-heading' | fluent }}
+    {{ 'k_metadata-files-heading' | fluent }}
   </p>
   <p>
-    {{ 'metadata-files-hint' | fluent }}
+    {{ 'k_metadata-files-hint' | fluent }}
   </p>
 
   <div class="meta-button">
     <button mat-flat-button color="primary" (click)="addMetaDataFiles()">
-      {{ 'button-add' | fluent }}
+      {{ 'k_button-add' | fluent }}
     </button>
   </div>
   @if (!isPhysical()) {

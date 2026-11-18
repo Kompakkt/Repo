@@ -18,7 +18,7 @@ import { MatOption, MatOptionModule } from '@angular/material/core';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from '../../outlined-input/outlined-input.component';
 import { form, FormField, required } from '@angular/forms/signals';
 import { isDigitalEntity, isPhysicalEntity, ITag } from '@kompakkt/common';
@@ -36,7 +36,7 @@ import { BackendService } from 'src/app/services/backend.service';
     MatIconModule,
     MatInputModule,
     MatOptionModule,
-    NgxFluentPipe,
+    FluentPipe,
     OutlinedInputComponent,
     CombinedFormErrorsComponent,
   ],

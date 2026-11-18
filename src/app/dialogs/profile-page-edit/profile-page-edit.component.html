@@ -1,8 +1,8 @@
 <h2>
   {{
     isOrganization()
-      ? ('profile-page-edit-title-organization' | fluent)
-      : ('profile-page-edit-title-profile' | fluent)
+      ? ('k_profile-page-edit-title-organization' | fluent)
+      : ('k_profile-page-edit-title-profile' | fluent)
   }}
 </h2>
 <div class="form-fields">
@@ -19,50 +19,50 @@
         class="profile-image-btn"
         (click)="fileInput.click()"
       >
-        {{ 'profile-page-edit-change-picture' | fluent }}
+        {{ 'k_profile-page-edit-change-picture' | fluent }}
       </button>
     </div>
   </div>
 
   @if (isOrganization()) {
     <div class="form-row">
-      <label class="label-col">{{ 'profile-page-edit-name-label' | fluent }}*</label>
+      <label class="label-col">{{ 'k_profile-page-edit-name-label' | fluent }}*</label>
       <app-outlined-input
         [formField]="form.displayName"
-        [placeholder]="'profile-page-edit-organization-name-placeholder' | fluent"
+        [placeholder]="'k_profile-page-edit-organization-name-placeholder' | fluent"
       />
     </div>
   } @else {
     <div class="form-row">
-      <label class="label-col">{{ 'profile-page-edit-display-name-label' | fluent }}*</label>
+      <label class="label-col">{{ 'k_profile-page-edit-display-name-label' | fluent }}*</label>
       <app-outlined-input
         [formField]="form.displayName"
-        [placeholder]="'profile-page-edit-display-name-placeholder' | fluent"
+        [placeholder]="'k_profile-page-edit-display-name-placeholder' | fluent"
       />
     </div>
   }
 
   <div class="form-row">
-    <label class="label-col">{{ 'profile-page-edit-location-label' | fluent }}</label>
+    <label class="label-col">{{ 'k_profile-page-edit-location-label' | fluent }}</label>
     <app-outlined-input
       [formField]="form.location"
-      [placeholder]="'profile-page-edit-location-placeholder' | fluent"
+      [placeholder]="'k_profile-page-edit-location-placeholder' | fluent"
     />
   </div>
   <div class="form-row">
-    <label class="label-col">{{ 'profile-page-edit-website-label' | fluent }}</label>
+    <label class="label-col">{{ 'k_profile-page-edit-website-label' | fluent }}</label>
     <app-outlined-input
       [formField]="form.website"
-      [placeholder]="'profile-page-edit-website-placeholder' | fluent"
+      [placeholder]="'k_profile-page-edit-website-placeholder' | fluent"
     />
   </div>
   <div class="form-row form-row-textarea">
-    <label class="label-col">{{ 'profile-page-edit-description-label' | fluent }}</label>
+    <label class="label-col">{{ 'k_profile-page-edit-description-label' | fluent }}</label>
     <app-outlined-input
       type="textarea"
       [formField]="form.description"
       [textareaRows]="4"
-      [placeholder]="'profile-page-edit-description-placeholder' | fluent"
+      [placeholder]="'k_profile-page-edit-description-placeholder' | fluent"
     />
   </div>
 
@@ -70,14 +70,14 @@
     <mat-divider />
 
     <div class="form-row members-row">
-      <label class="label-col">{{ 'profile-page-edit-member-label' | fluent }}</label>
+      <label class="label-col">{{ 'k_profile-page-edit-member-label' | fluent }}</label>
       <div class="members-col">
         @if (canManageMembers()) {
           @if (filteredAccounts(); as filteredAccounts) {
             <app-outlined-input
               [autocomplete]="memberAuto"
               [formField]="searchForm"
-              [placeholder]="'profile-page-edit-add-person-placeholder' | fluent"
+              [placeholder]="'k_profile-page-edit-add-person-placeholder' | fluent"
               icon="search"
             >
               <mat-autocomplete
@@ -92,12 +92,12 @@
               </mat-autocomplete>
             </app-outlined-input>
           } @else {
-            <p>{{ 'profile-page-edit-members-loading' | fluent }}</p>
+            <p>{{ 'k_profile-page-edit-members-loading' | fluent }}</p>
           }
         }
 
         @if (membersLoadFailed()) {
-          <p class="text-warning">{{ 'profile-page-edit-members-load-failed' | fluent }}</p>
+          <p class="text-warning">{{ 'k_profile-page-edit-members-load-failed' | fluent }}</p>
         } @else {
           <div class="member-list">
             @for (member of members(); track member.userId) {
@@ -112,7 +112,7 @@
                 @if (isBootstrapOwner(member.userId)) {
                   <mat-select value="owner" disabled>
                     <mat-option value="owner">{{
-                      'profile-page-edit-member-role-admin' | fluent
+                      'k_profile-page-edit-member-role-admin' | fluent
                     }}</mat-option>
                   </mat-select>
                 } @else {
@@ -150,8 +150,10 @@
 </div>
 
 <div class="form-actions">
-  <button mat-stroked-button type="button" (click)="close()">{{ 'button-cancel' | fluent }}</button>
+  <button mat-stroked-button type="button" (click)="close()">
+    {{ 'k_button-cancel' | fluent }}
+  </button>
   <button mat-flat-button color="primary" [disabled]="form().invalid()" (click)="save()">
-    {{ 'button-save' | fluent }}
+    {{ 'k_button-save' | fluent }}
   </button>
 </div>

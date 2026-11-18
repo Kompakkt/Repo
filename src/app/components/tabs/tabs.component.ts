@@ -9,7 +9,7 @@ import {
   viewChild,
   WritableSignal,
 } from '@angular/core';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 export type Tab = {
   label: string;
@@ -21,7 +21,7 @@ export type Tab = {
 
 @Component({
   selector: 'app-tabs',
-  imports: [NgxFluentPipe],
+  imports: [FluentPipe],
   templateUrl: './tabs.component.html',
   styleUrl: './tabs.component.scss',
   host: {

@@ -1,23 +1,23 @@
 <div>
-  <p class="metadata-header-physical">{{ 'dimension-heading' | fluent }}</p>
+  <p class="metadata-header-physical">{{ 'k_dimension-heading' | fluent }}</p>
   <app-outlined-input
     type="text"
-    [label]="'dimension-unit-description-label' | fluent"
-    [placeholder]="'dimension-unit-description-placeholder' | fluent"
+    [label]="'k_dimension-unit-description-label' | fluent"
+    [placeholder]="'k_dimension-unit-description-placeholder' | fluent"
     [formField]="dimensionForm.name"
   />
 
   <div class="form-row">
     <app-outlined-input
       type="text"
-      [label]="'dimension-unit-value-label' | fluent"
-      [placeholder]="'dimension-unit-value-placeholder' | fluent"
+      [label]="'k_dimension-unit-value-label' | fluent"
+      [placeholder]="'k_dimension-unit-value-placeholder' | fluent"
       [formField]="dimensionForm.value"
     />
     <app-outlined-input
       type="text"
-      [label]="'dimension-unit-type-label' | fluent"
-      [placeholder]="'dimension-unit-type-placeholder' | fluent"
+      [label]="'k_dimension-unit-type-label' | fluent"
+      [placeholder]="'k_dimension-unit-type-placeholder' | fluent"
       [formField]="dimensionForm.type"
     />
   </div>
@@ -30,7 +30,7 @@
     [disabled]="dimensionForm().invalid()"
     (click)="addNewDimensionData()"
   >
-    {{ 'button-add' | fluent }}
+    {{ 'k_button-add' | fluent }}
   </button>
 </div>
 

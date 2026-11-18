@@ -1,7 +1,7 @@
 import { Component, model, inject } from '@angular/core';
 import { MatDialogRef, MatDialog } from '@angular/material/dialog';
 import { AuthDialogComponent } from 'src/app/dialogs/auth-dialog/auth-dialog.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
@@ -19,7 +19,7 @@ import { AccountService } from 'src/app/services/account.service';
     OutlinedInputComponent,
     CombinedFormErrorsComponent,
     MatButtonModule,
-    NgxFluentPipe,
+    FluentPipe,
     MatIconModule,
   ],
 })

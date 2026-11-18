@@ -12,7 +12,6 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
 import { CustomBrandingPlugin } from '@kompakkt/plugins/custom-branding';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
 import { getViewerUrl } from 'src/app/util/get-viewer-url';
 import { SafePipe } from '../../pipes/safe.pipe';
 import { filter, firstValueFrom } from 'rxjs';
@@ -23,17 +22,18 @@ import { BackendService } from 'src/app/services/backend.service';
 import { DialogHelperService } from 'src/app/services/dialog-helper.service';
 import { EventsService } from 'src/app/services/events.service';
 import { toSignal } from '@angular/core/rxjs-interop';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
-  imports: [RouterLink, MatIconModule, MatButtonModule, SafePipe, NgxFluentPipe, NewsCardComponent],
+  imports: [RouterLink, MatIconModule, MatButtonModule, SafePipe, FluentPipe, NewsCardComponent],
 })
 export class HomeComponent implements AfterViewInit {
   #backend = inject(BackendService);
   #dialogHelper = inject(DialogHelperService);
-  #NgxFluentPipe = inject(NgxFluentPipe);
+  #fluentPipe = inject(FluentPipe);
   #titleService = inject(Title);
   #metaService = inject(Meta);
   #eventsService = inject(EventsService);
@@ -141,7 +141,7 @@ export class HomeComponent implements AfterViewInit {
 
   ngAfterViewInit() {
     this.#titleService.setTitle(
-      this.#metaTitle + this.#NgxFluentPipe.transform('\u2019cause the world is multidimensional.'),
+      this.#metaTitle + this.#fluentPipe.transform('\u2019cause the world is multidimensional.'),
     );
     this.#metaService.addTags(this.#metaTags);
 

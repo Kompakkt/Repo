@@ -10,7 +10,7 @@ import {
 } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SidenavComponent, SidenavService } from 'src/app/services/sidenav.service';
 import {
   ExploreFilterOption,
@@ -70,7 +70,7 @@ export class ExploreFilterSidenavOptionsService {
 @Component({
   selector: 'app-explore-filter-sidenav',
   imports: [
-    NgxFluentPipe,
+    FluentPipe,
     ExploreFilterOptionComponent,
     MatIconModule,
     MatButtonModule,
@@ -84,7 +84,7 @@ export class ExploreFilterSidenavComponent implements SidenavComponent {
   account = inject(AccountService);
   service = inject(ExploreFilterSidenavOptionsService);
 
-  title = signal('explore-filter-sidenav-title');
+  title = signal('k_explore-filter-sidenav-title');
   dataInput = input<ExploreFilterSidenavData | undefined>(undefined);
   selectedFilterOptions = signal<ExploreFilterOption[]>([]);
   filterOptionsWithoutSortBy = computed(() =>

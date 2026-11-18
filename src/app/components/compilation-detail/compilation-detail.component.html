@@ -4,21 +4,21 @@
     <p>{{ compilation.description }}</p>
   </div>
   <div class="detail-block">
-    <h2>{{ 'compilation-detail-info-heading' | fluent }}</h2>
+    <h2>{{ 'k_compilation-detail-info-heading' | fluent }}</h2>
     <p>
-      {{ 'compilation-detail-types-message' | fluent: { count: entityCount() } }}
+      {{ 'k_compilation-detail-types-message' | fluent: { count: entityCount() } }}
     </p>
     <div id="mediatype-counter">
-      <div [matTooltip]="'compilation-detail-type-image-tooltip' | fluent">
+      <div [matTooltip]="'k_compilation-detail-type-image-tooltip' | fluent">
         <mat-icon>image</mat-icon>
       </div>
-      <div [matTooltip]="'compilation-detail-type-model-tooltip' | fluent">
+      <div [matTooltip]="'k_compilation-detail-type-model-tooltip' | fluent">
         <mat-icon>language</mat-icon>
       </div>
-      <div [matTooltip]="'compilation-detail-type-audio-tooltip' | fluent">
+      <div [matTooltip]="'k_compilation-detail-type-audio-tooltip' | fluent">
         <mat-icon>audiotrack</mat-icon>
       </div>
-      <div [matTooltip]="'compilation-detail-type-video-tooltip' | fluent">
+      <div [matTooltip]="'k_compilation-detail-type-video-tooltip' | fluent">
         <mat-icon>movie</mat-icon>
       </div>
       <span>{{ imageCount() }}</span>
@@ -28,15 +28,15 @@
     </div>
     <br />
     <div id="annotation-counter">
-      <span>{{ 'compilation-detail-annotations-label' | fluent }}</span>
+      <span>{{ 'k_compilation-detail-annotations-label' | fluent }}</span>
       <mat-icon>more</mat-icon>
       <span>{{ annotationCount() }}</span>
     </div>
   </div>
   @if (entityCount() > 0) {
     <div class="detail-block">
-      <h2>{{ 'compilation-detail-objects-heading' | fluent }}</h2>
-      {{ 'compilation-detail-objects-label' | fluent }}
+      <h2>{{ 'k_compilation-detail-objects-heading' | fluent }}</h2>
+      {{ 'k_compilation-detail-objects-label' | fluent }}
       <div class="collection-objects-list">
         @for (entity of entities(); track entity._id) {
           @if (entity.finished) {

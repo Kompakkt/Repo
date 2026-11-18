@@ -1,7 +1,7 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { ExtenderSlotDirective } from 'src/app/directives/extender-slot.directive';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-imprint',
@@ -10,12 +10,12 @@ import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
   imports: [ExtenderSlotDirective],
 })
 export class ImprintComponent implements OnInit {
-  #NgxFluentPipe = inject(NgxFluentPipe);
+  #FluentPipe = inject(FluentPipe);
   #titleService = inject(Title);
   #metaService = inject(Meta);
 
   ngOnInit() {
-    this.#titleService.setTitle('Kompakkt – ' + this.#NgxFluentPipe.transform('Imprint'));
+    this.#titleService.setTitle('Kompakkt – ' + this.#FluentPipe.transform('Imprint'));
     this.#metaService.updateTag({
       name: 'description',
       content: 'Kompakkt imprint.',

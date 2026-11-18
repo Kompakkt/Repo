@@ -1,5 +1,5 @@
 <div class="titleAndClose">
-  <h2>{{ 'forgot-username-dialog-title' | fluent }}</h2>
+  <h2>{{ 'k_forgot-username-dialog-title' | fluent }}</h2>
   <button
     mat-icon-button
     class="close-dialog-button"
@@ -10,7 +10,7 @@
     <mat-icon>close</mat-icon>
   </button>
 </div>
-<p>{{ 'forgot-username-dialog-hint' | fluent }}</p>
+<p>{{ 'k_forgot-username-dialog-hint' | fluent }}</p>
 
 <app-outlined-input type="text" autocompleteHint="email" [formField]="mailForm" />
 
@@ -21,7 +21,7 @@
   [disabled]="mailForm().invalid()"
   (click)="trySubmit()"
 >
-  {{ 'forgot-username-dialog-submit' | fluent }}
+  {{ 'k_forgot-username-dialog-submit' | fluent }}
 </button>
 
 <app-combined-form-errors [form]="mailForm" />

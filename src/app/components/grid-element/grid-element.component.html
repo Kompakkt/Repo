@@ -2,7 +2,9 @@
   @if (element | isEntity) {
     <app-entity-media-container
       [element]="element"
-      [matTooltip]="enableNavigationOnClick() ? ('grid-element-tooltip-view-object' | fluent) : ''"
+      [matTooltip]="
+        enableNavigationOnClick() ? ('k_grid-element-tooltip-view-object' | fluent) : ''
+      "
       [matTooltipShowDelay]="500"
     />
 
@@ -17,7 +19,7 @@
     <app-collection-media-container
       [element]="element"
       [matTooltip]="
-        enableNavigationOnClick() ? ('grid-element-tooltip-view-collection' | fluent) : ''
+        enableNavigationOnClick() ? ('k_grid-element-tooltip-view-collection' | fluent) : ''
       "
       [matTooltipShowDelay]="500"
     />
@@ -31,7 +33,7 @@
 
   @if (isPrivate()) {
     <div class="private-overlay">
-      <span>{{ 'grid-element-badge-private' | fluent }}</span>
+      <span>{{ 'k_grid-element-badge-private' | fluent }}</span>
       <mat-icon class="material-symbols-filled">public_off</mat-icon>
     </div>
   }

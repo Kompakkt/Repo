@@ -1,13 +1,13 @@
 <div>
   <p [class]="isPhysical() ? 'metadata-header-physical' : 'metadata-header-digital'">
-    {{ 'biblio-ref-heading' | fluent }}
+    {{ 'k_biblio-ref-heading' | fluent }}
   </p>
 
   <!-- ToDo: Add Icon-Button inside Input -->
   <app-outlined-input
     type="text"
-    [label]="'biblio-ref-description-label' | fluent"
-    [placeholder]="'biblio-ref-description-placeholder' | fluent"
+    [label]="'k_biblio-ref-description-label' | fluent"
+    [placeholder]="'k_biblio-ref-description-placeholder' | fluent"
     [formField]="biblioRefForm.description"
   >
     @if (isPrefilled()) {
@@ -19,8 +19,8 @@
 
   <app-outlined-input
     type="text"
-    [label]="'biblio-ref-reference-label' | fluent"
-    [placeholder]="'biblio-ref-reference-placeholder' | fluent"
+    [label]="'k_biblio-ref-reference-label' | fluent"
+    [placeholder]="'k_biblio-ref-reference-placeholder' | fluent"
     [formField]="biblioRefForm.reference"
   >
     @if (isPrefilled()) {
@@ -32,7 +32,7 @@
 </div>
 <div class="meta-button">
   <button mat-stroked-button color="primary" (click)="resetFormFields()">
-    {{ 'biblio-ref-clear-button' | fluent }}
+    {{ 'k_biblio-ref-clear-button' | fluent }}
   </button>
   <button
     mat-flat-button
@@ -40,7 +40,7 @@
     [disabled]="biblioRefForm().invalid()"
     (click)="!isPrefilled() ? addNewBiblioData() : updateMetadata()"
   >
-    {{ (isPrefilled() ? 'biblio-ref-update-button' : 'button-add') | fluent }}
+    {{ (isPrefilled() ? 'k_biblio-ref-update-button' : 'k_button-add') | fluent }}
   </button>
 </div>
 

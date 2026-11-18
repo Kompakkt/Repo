@@ -1,14 +1,14 @@
 import { Component, computed, input } from '@angular/core';
 
 import { IAddress, IInstitution, isAddress } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { MatMenuModule } from '@angular/material/menu';
 
 @Component({
   selector: 'app-detail-institution',
   templateUrl: './detail-institution.component.html',
   styleUrls: ['./detail-institution.component.scss'],
-  imports: [NgxFluentPipe, MatMenuModule],
+  imports: [FluentPipe, MatMenuModule],
 })
 export class DetailInstitutionComponent {
   institution = input.required<IInstitution>();

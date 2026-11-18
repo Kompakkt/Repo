@@ -2,8 +2,10 @@
   <div class="dialog-title-wrapper">
     <h2 class="dialog-title">
       {{
-        (serverEntityFinished() ? 'create-new-entity-title-edit' : 'create-new-entity-title-create')
-          | fluent
+        (serverEntityFinished()
+          ? 'k_create-new-entity-title-edit'
+          : 'k_create-new-entity-title-create'
+        ) | fluent
       }}
     </h2>
 
@@ -18,13 +20,13 @@
     <mat-horizontal-stepper [linear]="true" #stepper (selectionChange)="stepInteraction($event)">
       @if (!this.dialogRef || !this.dialogData) {
         <mat-step [completed]="externalFileControlForm().valid() || uploadValid" #stepUpload>
-          <ng-template matStepLabel>{{ 'create-new-entity-step-upload' | fluent }}</ng-template>
+          <ng-template matStepLabel>{{ 'k_create-new-entity-step-upload' | fluent }}</ng-template>
           <ng-template matStepContent>
             <app-tabs
               [tabs]="[
-                { label: 'create-new-entity-tab-upload', value: 'upload' },
-                { label: 'create-new-entity-tab-external', value: 'external' },
-                { label: 'create-new-entity-tab-sketchfab', value: 'sketchfab' },
+                { label: 'k_create-new-entity-tab-upload', value: 'upload' },
+                { label: 'k_create-new-entity-tab-external', value: 'external' },
+                { label: 'k_create-new-entity-tab-sketchfab', value: 'sketchfab' },
               ]"
               #tabs
             >
@@ -39,7 +41,7 @@
                       [disabled]="!canCancel()"
                       (click)="uploadHandler.resetQueue()"
                     >
-                      {{ 'create-new-entity-upload-reset-button' | fluent }}
+                      {{ 'k_create-new-entity-upload-reset-button' | fluent }}
                     </button>
                     @if (showBeginUpload()) {
                       <button
@@ -48,7 +50,7 @@
                         [disabled]="!canBeginUpload()"
                         (click)="uploadHandler.startUpload()"
                       >
-                        {{ 'create-new-entity-upload-begin-button' | fluent }}
+                        {{ 'k_create-new-entity-upload-begin-button' | fluent }}
                       </button>
                     }
                     @if (showNext()) {
@@ -58,7 +60,7 @@
                         (click)="uploadBaseEntity(stepper)"
                         [disabled]="!uploadValid()"
                       >
-                        {{ 'button-next' | fluent }}
+                        {{ 'k_button-next' | fluent }}
                       </button>
                     }
                   </div>
@@ -66,21 +68,21 @@
                 @case ('external') {
                   <div class="external-file-input-wrapper">
                     <p>
-                      {{ 'create-new-entity-external-intro-message' | fluent }}
+                      {{ 'k_create-new-entity-external-intro-message' | fluent }}
                     </p>
 
                     <p>
-                      {{ 'create-new-entity-external-unavailable-message' | fluent }}
+                      {{ 'k_create-new-entity-external-unavailable-message' | fluent }}
                     </p>
 
                     <p>
-                      {{ 'create-new-entity-external-file-types-message' | fluent }}
+                      {{ 'k_create-new-entity-external-file-types-message' | fluent }}
                       {{ externalFileControlExtensions.join(', ') }}
                     </p>
 
                     <app-outlined-input
                       class="external-file-input"
-                      [label]="'create-new-entity-url-label' | fluent"
+                      [label]="'k_create-new-entity-url-label' | fluent"
                       [formField]="externalFileControlForm"
                     />
 
@@ -97,14 +99,14 @@
                       (click)="uploadBaseEntity(stepper)"
                       [disabled]="externalFileControlForm().invalid()"
                     >
-                      {{ 'create-new-entity-external-continue-button' | fluent }}
+                      {{ 'k_create-new-entity-external-continue-button' | fluent }}
                     </button>
                   </div>
                 }
                 @case ('sketchfab') {
                   <div class="sketchfab-import-wrapper">
                     <p>
-                      {{ 'create-new-entity-sketchfab-token-hint' | fluent }}
+                      {{ 'k_create-new-entity-sketchfab-token-hint' | fluent }}
                       <a href="https://sketchfab.com/settings/password" target="_blank"
                         >https://sketchfab.com/settings/password
                       </a>
@@ -112,13 +114,13 @@
 
                     <app-outlined-input
                       class="sketchfab-token-input"
-                      [label]="'create-new-entity-sketchfab-token-label' | fluent"
+                      [label]="'k_create-new-entity-sketchfab-token-label' | fluent"
                       [formField]="sketchfabForm.token"
                     />
 
                     <app-outlined-input
                       class="sketchfab-url-input"
-                      [label]="'create-new-entity-url-label' | fluent"
+                      [label]="'k_create-new-entity-url-label' | fluent"
                       [formField]="sketchfabForm.url"
                     />
 
@@ -129,20 +131,20 @@
 
                     <div class="sketchfab-model-preview">
                       <span class="preview-label">{{
-                        'create-new-entity-sketchfab-preview-label' | fluent
+                        'k_create-new-entity-sketchfab-preview-label' | fluent
                       }}</span>
                       @if (sketchfabModel(); as sketchfabModel) {
                         <div class="details">
                           <img
                             [src]="sketchfabModel | getSketchfabPreview"
-                            [alt]="'create-new-entity-sketchfab-thumbnail-alt' | fluent"
+                            [alt]="'k_create-new-entity-sketchfab-thumbnail-alt' | fluent"
                           />
                           <h3>{{ sketchfabModel.name }}</h3>
                           <p>{{ sketchfabModel.description }}</p>
                         </div>
 
                         <div class="other">
-                          <h3>{{ 'create-new-entity-sketchfab-licence-heading' | fluent }}</h3>
+                          <h3>{{ 'k_create-new-entity-sketchfab-licence-heading' | fluent }}</h3>
                           <p>
                             @if (sketchfabModel.license.url) {
                               <a
@@ -153,24 +155,26 @@
                               >
                               @if (sketchfabLicence(); as sketchfabLicence) {
                                 @if (!Licences[sketchfabLicence]) {
-                                  ({{ 'create-new-entity-sketchfab-licence-unknown' | fluent }})
+                                  ({{ 'k_create-new-entity-sketchfab-licence-unknown' | fluent }})
                                 }
                               }
                             } @else {
                               <span>{{
-                                'create-new-entity-sketchfab-licence-missing' | fluent
+                                'k_create-new-entity-sketchfab-licence-missing' | fluent
                               }}</span>
                             }
                           </p>
                           <small>{{ sketchfabModel.license.requirements }}</small>
                         </div>
                         <div class="other">
-                          <h3>{{ 'create-new-entity-sketchfab-downloadable-heading' | fluent }}</h3>
+                          <h3>
+                            {{ 'k_create-new-entity-sketchfab-downloadable-heading' | fluent }}
+                          </h3>
                           <p>
                             {{
                               (sketchfabModel.isDownloadable
-                                ? 'create-new-entity-sketchfab-downloadable-yes'
-                                : 'create-new-entity-sketchfab-downloadable-no'
+                                ? 'k_create-new-entity-sketchfab-downloadable-yes'
+                                : 'k_create-new-entity-sketchfab-downloadable-no'
                               ) | fluent
                             }}
                             @if (!sketchfabModel.isDownloadable) {
@@ -182,14 +186,14 @@
                                 target="_blank"
                                 rel="noreferer noopener"
                               >
-                                {{ 'create-new-entity-sketchfab-downloadable-hint' | fluent }}
+                                {{ 'k_create-new-entity-sketchfab-downloadable-hint' | fluent }}
                               </a>
                             }
                           </p>
                         </div>
                       } @else {
                         <p class="centered">
-                          {{ 'create-new-entity-sketchfab-preview-empty' | fluent }}
+                          {{ 'k_create-new-entity-sketchfab-preview-empty' | fluent }}
                         </p>
                       }
                     </div>
@@ -206,7 +210,7 @@
                       "
                       (click)="importSketchfabModel(stepper)"
                     >
-                      {{ 'create-new-entity-sketchfab-import-button' | fluent }}
+                      {{ 'k_create-new-entity-sketchfab-import-button' | fluent }}
                     </button>
                   </div>
                 }
@@ -217,17 +221,17 @@
       }
       @if (showSettingsStep()) {
         <mat-step #stepSettings [completed]="settingsValid() && stepSettings.interacted">
-          <ng-template matStepLabel>{{ 'create-new-entity-step-settings' | fluent }}</ng-template>
+          <ng-template matStepLabel>{{ 'k_create-new-entity-step-settings' | fluent }}</ng-template>
           <ng-template matStepContent>
             @if (viewerUrl(); as viewerUrl) {
               <iframe id="viewer-frame" #babylonPreview [src]="viewerUrl" allowfullscreen></iframe>
             }
             <div class="wizard-step-buttons">
               <button mat-stroked-button matStepperPrevious (click)="closeWindow()">
-                {{ 'button-cancel' | fluent }}
+                {{ 'k_button-cancel' | fluent }}
               </button>
               <button mat-flat-button [disabled]="!settingsValid()" color="primary" matStepperNext>
-                {{ 'button-next' | fluent }}
+                {{ 'k_button-next' | fluent }}
               </button>
             </div>
           </ng-template>
@@ -235,7 +239,7 @@
       }
 
       <mat-step #stepMetadata [completed]="isDigitalEntityValid() && stepMetadata.interacted">
-        <ng-template matStepLabel>{{ 'create-new-entity-step-metadata' | fluent }}</ng-template>
+        <ng-template matStepLabel>{{ 'k_create-new-entity-step-metadata' | fluent }}</ng-template>
         <ng-template matStepContent>
           <div #digitalEntityWizardSlot>
             <app-entity #entityComponent [(entity)]="digitalEntity" />
@@ -248,17 +252,19 @@
                   [matMenuTriggerFor]="errorMenu"
                   color="warn"
                   style="margin-right: auto"
-                  [matTooltip]="'create-new-entity-metadata-errors-tooltip-show' | fluent"
+                  [matTooltip]="'k_create-new-entity-metadata-errors-tooltip-show' | fluent"
                   matTooltipPosition="above"
                 >
-                  {{ 'create-new-entity-metadata-errors-count' | fluent: { count: errors.length } }}
+                  {{
+                    'k_create-new-entity-metadata-errors-count' | fluent: { count: errors.length }
+                  }}
                 </button>
                 <mat-menu #errorMenu>
                   @for (error of errors; track $index) {
                     <button
                       mat-menu-item
                       (click)="entityComponent.jumpToError(error)"
-                      [matTooltip]="'create-new-entity-metadata-errors-tooltip-jump' | fluent"
+                      [matTooltip]="'k_create-new-entity-metadata-errors-tooltip-jump' | fluent"
                       matTooltipPosition="after"
                       matTooltipShowDelay="500"
                     >
@@ -276,11 +282,11 @@
 
             @if (serverEntityFinished()) {
               <button mat-stroked-button matStepperPrevious (click)="closeWindow()">
-                {{ 'button-cancel' | fluent }}
+                {{ 'k_button-cancel' | fluent }}
               </button>
             } @else {
               <button mat-stroked-button matStepperPrevious>
-                {{ 'button-back' | fluent }}
+                {{ 'k_button-back' | fluent }}
               </button>
             }
             <button
@@ -291,9 +297,9 @@
               [disabled]="!isDigitalEntityValid()"
             >
               @if (stepMetadata | isLastStep: stepper) {
-                {{ 'button-save' | fluent }}
+                {{ 'k_button-save' | fluent }}
               } @else {
-                {{ 'button-next' | fluent }}
+                {{ 'k_button-next' | fluent }}
               }
             </button>
           </div>
@@ -302,7 +308,7 @@
       @if (showVisibilityStep()) {
         <mat-step #stepVisibility>
           <ng-template matStepLabel>
-            {{ 'create-new-entity-step-visibility' | fluent }}
+            {{ 'k_create-new-entity-step-visibility' | fluent }}
           </ng-template>
           <ng-template matStepContent>
             @if (serverEntity(); as serverEntity) {
@@ -314,7 +320,7 @@
 
               <div class="wizard-step-buttons">
                 <button mat-stroked-button matStepperPrevious>
-                  {{ 'button-back' | fluent }}
+                  {{ 'k_button-back' | fluent }}
                 </button>
                 <button
                   mat-flat-button
@@ -322,7 +328,7 @@
                   matStepperNext
                   (click)="tryFinish(stepper, visiblityDialogComponent)"
                 >
-                  {{ 'button-save' | fluent }}
+                  {{ 'k_button-save' | fluent }}
                 </button>
               </div>
             }
@@ -341,7 +347,7 @@
     </mat-horizontal-stepper>
   } @else {
     <div class="metadata-nested">
-      <h3>{{ 'create-new-entity-login-required-message' | fluent }}</h3>
+      <h3>{{ 'k_create-new-entity-login-required-message' | fluent }}</h3>
     </div>
   }
 </div>

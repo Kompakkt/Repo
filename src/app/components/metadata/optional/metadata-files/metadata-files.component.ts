@@ -5,11 +5,11 @@ import { MatIconModule } from '@angular/material/icon';
 import { IFile, isPhysicalEntity } from '@kompakkt/common';
 import { AnyEntity, emptyFileTuple } from 'src/app/metadata';
 import { FilesizePipe } from 'src/app/pipes/filesize.pipe';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-metadata-files',
-  imports: [FilesizePipe, MatDividerModule, MatButtonModule, MatIconModule, NgxFluentPipe],
+  imports: [FilesizePipe, MatDividerModule, MatButtonModule, MatIconModule, FluentPipe],
   templateUrl: './metadata-files.component.html',
   styleUrl: './metadata-files.component.scss',
 })

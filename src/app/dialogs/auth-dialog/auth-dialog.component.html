@@ -1,7 +1,7 @@
 <div class="loginDialog">
   <div class="titleAndClose">
     <h3>
-      {{ concern() !== '' ? (concern() | fluent: concernArgs()) : ('button-login' | fluent) }}
+      {{ concern() !== '' ? (concern() | fluent: concernArgs()) : ('k_button-login' | fluent) }}
     </h3>
     <button
       mat-icon-button
@@ -15,14 +15,14 @@
   </div>
 
   <app-outlined-input
-    [label]="'auth-dialog-username-label' | fluent"
+    [label]="'k_auth-dialog-username-label' | fluent"
     autofillHint="username"
     type="text"
     [formField]="authForm.username"
   />
 
   <app-outlined-input
-    [label]="'auth-dialog-password-label' | fluent"
+    [label]="'k_auth-dialog-password-label' | fluent"
     autofillHint="current-password password"
     type="password"
     [formField]="authForm.password"
@@ -33,10 +33,10 @@
   <div class="help">
     <div class="help-row">
       <a href="javascript:void(0)" (click)="openForgotUsernameDialog()">{{
-        'auth-dialog-forgot-username-link' | fluent
+        'k_auth-dialog-forgot-username-link' | fluent
       }}</a>
       <a href="javascript:void(0)" (click)="openForgotPasswordDialog()">{{
-        'auth-dialog-forgot-password-link' | fluent
+        'k_auth-dialog-forgot-password-link' | fluent
       }}</a>
     </div>
   </div>
@@ -50,14 +50,14 @@
       (click)="trySubmit()"
       [disabled]="authForm().submitting()"
     >
-      {{ 'button-login' | fluent }}
+      {{ 'k_button-login' | fluent }}
     </button>
   </div>
 
   <p>
-    {{ 'auth-dialog-no-account-hint' | fluent }}
+    {{ 'k_auth-dialog-no-account-hint' | fluent }}
     <a href="javascript:void(0)" (click)="openRegistrationDialog()">{{
-      'button-register' | fluent
+      'k_button-register' | fluent
     }}</a>
   </p>
 </div>
@@ -65,7 +65,7 @@
 <div class="alternative-auth-providers" [class.has-auth-methods]="hasAuthMethods()">
   <div class="auth-divider-pre-slot">
     <div class="line"></div>
-    <div class="text">{{ 'auth-dialog-or-label' | fluent }}</div>
+    <div class="text">{{ 'k_auth-dialog-or-label' | fluent }}</div>
     <div class="line"></div>
   </div>
 

@@ -7,7 +7,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatProgressBarModule } from '@angular/material/progress-bar';
 import { firstValueFrom } from 'rxjs';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { FilterArrayByStringPipe } from 'src/app/pipes/filter-array-by-string.pipe';
 import { ICompilation, IEntity, isCompilation } from '@kompakkt/common';
 import { IsAnyEntityInCompilationPipe } from './is-any-entity-in-compilation.pipe';
@@ -32,7 +32,7 @@ type CompilationChangeLogEntry = {
   selector: 'app-add-to-compilation',
   imports: [
     OutlinedInputComponent,
-    NgxFluentPipe,
+    FluentPipe,
     MatButtonModule,
     MatIconModule,
     MatDialogModule,

@@ -23,7 +23,7 @@ import {
   isEntity,
   IStrippedUserData,
 } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
 import { ExtenderTransformer } from '@kompakkt/plugins/extender';
 import { toObservable } from '@angular/core/rxjs-interop';
@@ -50,7 +50,7 @@ export type ChangedVisibilitySettings = Pick<IEntity, 'access' | 'options' | 'on
     MatButtonModule,
     MatIconModule,
     MatTooltipModule,
-    NgxFluentPipe,
+    FluentPipe,
     MatDividerModule,
     MatSelectModule,
     MatDialogModule,
@@ -141,8 +141,8 @@ export class VisibilityAndAccessDialogComponent {
   searchForm = form(this.searchModel);
 
   roleOptions = signal<Array<{ value: string; label: string }>>([
-    { value: EntityAccessRole.editor, label: 'visibility-and-access-member-role-editor' },
-    { value: EntityAccessRole.viewer, label: 'visibility-and-access-member-role-viewer' },
+    { value: EntityAccessRole.editor, label: 'k_visibility-and-access-member-role-editor' },
+    { value: EntityAccessRole.viewer, label: 'k_visibility-and-access-member-role-viewer' },
   ]);
 
   accessPersons = computed(() => {
@@ -330,7 +330,7 @@ export class VisibilityAndAccessDialogComponent {
   async save() {
     if (this.data()) {
       const loginData = await this.#helper.verifyAuthentication(
-        'visibility-and-access-validate-login-message',
+        'k_visibility-and-access-validate-login-message',
       );
       if (!loginData) return;
     }

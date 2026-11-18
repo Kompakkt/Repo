@@ -31,10 +31,10 @@ export class IsAnyEntityInCompilationPipe implements PipeTransform {
         disabled: all,
         icon: all ? 'library_add_check' : some ? 'indeterminate_check_box' : 'library_add',
         tooltip: all
-          ? 'add-to-compilation-tooltip-all-in-collection'
+          ? 'k_add-to-compilation-tooltip-all-in-collection'
           : some
-            ? 'add-to-compilation-tooltip-some-in-collection'
-            : 'add-to-compilation-tooltip-none-in-collection',
+            ? 'k_add-to-compilation-tooltip-some-in-collection'
+            : 'k_add-to-compilation-tooltip-none-in-collection',
       };
     } else {
       const firstEntity = entities.at(0);
@@ -44,7 +44,7 @@ export class IsAnyEntityInCompilationPipe implements PipeTransform {
           type: 'single',
           disabled: true,
           icon: 'library_add_check',
-          tooltip: 'add-to-compilation-tooltip-no-objects-selected',
+          tooltip: 'k_add-to-compilation-tooltip-no-objects-selected',
         };
       }
       const isInCompilation = Object.hasOwn(value.entities, firstEntity._id);
@@ -54,8 +54,8 @@ export class IsAnyEntityInCompilationPipe implements PipeTransform {
         disabled: isInCompilation,
         icon: isInCompilation ? 'library_add_check' : 'library_add',
         tooltip: isInCompilation
-          ? 'add-to-compilation-tooltip-object-in-collection'
-          : 'add-to-compilation-tooltip-object-not-in-collection',
+          ? 'k_add-to-compilation-tooltip-object-in-collection'
+          : 'k_add-to-compilation-tooltip-object-not-in-collection',
       };
     }
   }

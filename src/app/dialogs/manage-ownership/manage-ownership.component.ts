@@ -19,7 +19,7 @@ import {
   ProfileType,
   isEntity,
 } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
 import { getServerUrl } from 'src/app/util/get-server-url';
 import { form, FormField } from '@angular/forms/signals';
@@ -39,7 +39,7 @@ import { SnackbarService } from 'src/app/services/snackbar.service';
     MatAutocompleteModule,
     MatSelectModule,
     MatTooltipModule,
-    NgxFluentPipe,
+    FluentPipe,
     OutlinedInputComponent,
     RouterLink,
   ],
@@ -132,14 +132,14 @@ export class ManageOwnershipComponent {
 
   public profileTypeLabel(profile: IPublicProfile): string {
     return profile.type === ProfileType.organization
-      ? 'manage-ownership-profile-type-organization'
-      : 'manage-ownership-profile-type-user';
+      ? 'k_manage-ownership-profile-type-organization'
+      : 'k_manage-ownership-profile-type-user';
   }
 
   public profileOptionLabel(profile: IPublicProfile): string {
     return profile.type === ProfileType.organization
-      ? 'manage-ownership-profile-option-organization'
-      : 'manage-ownership-profile-option-user';
+      ? 'k_manage-ownership-profile-option-organization'
+      : 'k_manage-ownership-profile-option-user';
   }
 
   async #resolveTargetUserId(profile: IPublicProfile): Promise<string | undefined> {
@@ -164,7 +164,7 @@ export class ManageOwnershipComponent {
     if (!targetProfile || !targetUserId) return;
 
     const loginData = await this.#helper.verifyAuthentication(
-      'manage-ownership-validate-login-message',
+      'k_manage-ownership-validate-login-message',
     );
     if (!loginData) return;
 

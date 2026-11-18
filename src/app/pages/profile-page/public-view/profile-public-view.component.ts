@@ -4,7 +4,7 @@ import { MatTooltipModule } from '@angular/material/tooltip';
 import { type ICompilation, type IEntity, type IPublicProfile } from '@kompakkt/common';
 import { SearchBarComponent } from 'src/app/components/search-bar/search-bar.component';
 import { Tab, TabsComponent } from 'src/app/components/tabs/tabs.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SidenavService } from 'src/app/services/sidenav.service';
 import { ExploreFilterOption } from '../../explore/explore-filter-option/explore-filter-option.component';
 import { ExploreFilterSidenavToggleComponent } from '../../explore/explore-filter-sidenav-toggle/explore-filter-sidenav-toggle.component';
@@ -49,7 +49,7 @@ type FilterableProfileItem = {
   imports: [
     MatIconModule,
     MatTooltipModule,
-    NgxFluentPipe,
+    FluentPipe,
     GridElementComponent,
     ProfilePageHeaderComponent,
     SearchBarComponent,
@@ -78,8 +78,8 @@ export class ProfilePublicViewComponent {
   );
 
   availableTabs = [
-    { label: 'profile-public-view-tab-objects', value: 'objects' },
-    { label: 'profile-public-view-tab-collections', value: 'collections' },
+    { label: 'k_profile-public-view-tab-objects', value: 'objects' },
+    { label: 'k_profile-public-view-tab-collections', value: 'collections' },
   ] as const satisfies Tab[];
 
   isOwnProfile = computed(() => {

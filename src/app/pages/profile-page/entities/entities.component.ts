@@ -29,7 +29,7 @@ import {
   Pagination,
   PaginationComponent,
 } from 'src/app/components/pagination/pagination.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SelectionService } from 'src/app/services/selection.service';
 import { Collection, IEntity, isEntity, isMetadataEntity } from '@kompakkt/common';
 import { SelectionContainerComponent } from 'src/app/components/selection/selection-container.component';
@@ -75,7 +75,7 @@ const getAnnotationCount = (entity: IEntity): number => {
     MatDividerModule,
     MatSlideToggleModule,
     GridElementComponent,
-    NgxFluentPipe,
+    FluentPipe,
     SelectionContainerComponent,
     MatCheckboxModule,
     PaginationComponent,
@@ -272,7 +272,7 @@ export class ProfileEntitiesComponent implements AfterViewInit {
   async singleRemoveEntity(entity: IEntity) {
     const loginData = await this.#helper.confirmWithAuth(
       `Do you really want to delete ${entity.name}?`,
-      'profile-entities-validate-login-delete-message',
+      'k_profile-entities-validate-login-delete-message',
       { name: entity.name },
     );
     if (!loginData) return;
@@ -282,7 +282,7 @@ export class ProfileEntitiesComponent implements AfterViewInit {
   async multiRemoveEntities() {
     const loginData = await this.#helper.confirmWithAuth(
       `Do you really want to delete these ${this.selectionService().selectedElements().length} items?`,
-      'profile-entities-validate-login-delete-many-message',
+      'k_profile-entities-validate-login-delete-many-message',
     );
     if (!loginData) return;
     this.selectionService()

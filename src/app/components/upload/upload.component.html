@@ -1,19 +1,19 @@
 @if (!browserSupport.isWebkitDirSupported) {
   <div id="compatibility-warning">
-    <h3>{{ 'upload-compatibility-directories-hint' | fluent }}</h3>
+    <h3>{{ 'k_upload-compatibility-directories-hint' | fluent }}</h3>
     <h3>
-      {{ 'upload-compatibility-technologies-hint' | fluent }}
+      {{ 'k_upload-compatibility-technologies-hint' | fluent }}
     </h3>
-    <h3>{{ 'upload-compatibility-browser-hint' | fluent }}</h3>
+    <h3>{{ 'k_upload-compatibility-browser-hint' | fluent }}</h3>
   </div>
 }
 
 <div id="uploadHints" #uploadHints [style.--header-height]="uploadHintsHeader.clientHeight + 'px'">
   <div class="header" (click)="uploadHints.classList.toggle('collapsed')" #uploadHintsHeader>
     <span>
-      <b>{{ 'upload-hints-recommended-types-heading' | fluent }}</b
+      <b>{{ 'k_upload-hints-recommended-types-heading' | fluent }}</b
       ><b class="hide-on-collapse"> | </b
-      ><span class="hide-on-collapse">{{ 'upload-hints-also-supported-label' | fluent }}</span>
+      ><span class="hide-on-collapse">{{ 'k_upload-hints-also-supported-label' | fluent }}</span>
     </span>
 
     <mat-icon class="toggle-icon material-symbols-filled">expand_more</mat-icon>
@@ -23,7 +23,7 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isModel()">
       <div>
         <mat-icon class="material-symbols-filled">language</mat-icon>
-        <span>{{ 'upload-format-objects-label' | fluent }}</span>
+        <span>{{ 'k_upload-format-objects-label' | fluent }}</span>
       </div>
       <span> <b>.glb</b></span>
       <span>
@@ -33,8 +33,8 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isSplat()">
       <div>
         <mat-icon>panorama_photosphere_select</mat-icon>
-        <span [matTooltip]="'upload-format-splat-tooltip' | fluent">{{
-          'upload-format-splat-label' | fluent
+        <span [matTooltip]="'k_upload-format-splat-tooltip' | fluent">{{
+          'k_upload-format-splat-label' | fluent
         }}</span>
       </div>
       <span><b>.spz</b></span>
@@ -43,7 +43,7 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isCloud()">
       <div>
         <mat-icon>grain</mat-icon>
-        <span>{{ 'upload-format-cloud-label' | fluent }}</span>
+        <span>{{ 'k_upload-format-cloud-label' | fluent }}</span>
       </div>
       <span><b>.laz</b></span>
       <span>.las</span>
@@ -51,7 +51,7 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isImage()">
       <div>
         <mat-icon>image</mat-icon>
-        <span>{{ 'upload-format-images-label' | fluent }}</span>
+        <span>{{ 'k_upload-format-images-label' | fluent }}</span>
       </div>
       <span>
         <b>.jpg, .png</b>
@@ -63,7 +63,7 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isAudio()">
       <div>
         <mat-icon>audiotrack</mat-icon>
-        <span>{{ 'upload-format-audio-label' | fluent }}</span>
+        <span>{{ 'k_upload-format-audio-label' | fluent }}</span>
       </div>
       <span>
         <b>.mp3, .wav </b>
@@ -75,7 +75,7 @@
     <div class="file-format-line" [class.disabled]="isDetermined() && !isVideo()">
       <div>
         <mat-icon>movie</mat-icon>
-        <span>{{ 'upload-format-video-label' | fluent }}</span>
+        <span>{{ 'k_upload-format-video-label' | fluent }}</span>
       </div>
       <span>
         <b>.mp4</b>
@@ -91,16 +91,16 @@
     style="display: flex; flex-flow: row wrap; justify-content: space-between; padding-top: 16px"
   >
     <span>
-      {{ 'upload-limit-max-file-size-label' | fluent }}
-      <b>{{ 'upload-limit-per-file-label' | fluent: { size: uploadHandler.maxFileSizeGB } }}</b>
+      {{ 'k_upload-limit-max-file-size-label' | fluent }}
+      <b>{{ 'k_upload-limit-per-file-label' | fluent: { size: uploadHandler.maxFileSizeGB } }}</b>
     </span>
     <span>
-      {{ 'upload-hints-file-too-large-hint' | fluent }}
+      {{ 'k_upload-hints-file-too-large-hint' | fluent }}
       <a
         href="https://nfdi4culture.gitlab.io/semantic-kompakkt/auxiliary-service-repositories/semantic-kompakkt-documentation/user-guide/optimizing-models/"
         rel="noopener noreferer"
         target="_blank"
-        >{{ 'upload-hints-guide-link' | fluent }}</a
+        >{{ 'k_upload-hints-guide-link' | fluent }}</a
       >
     </span>
   </div>
@@ -111,7 +111,7 @@
     <mat-divider />
 
     <span
-      ><b>{{ 'upload-queue-heading' | fluent }}</b></span
+      ><b>{{ 'k_upload-queue-heading' | fluent }}</b></span
     >
     <div class="stacked">
       @if (uploadHandler.processingProgress(); as progress) {
@@ -121,11 +121,11 @@
         >
           @if (uploadHandler.mediaType(); as mediaType) {
             @if (mediaType === 'cloud') {
-              <p>{{ 'upload-queue-processing-cloud' | fluent }}</p>
+              <p>{{ 'k_upload-queue-processing-cloud' | fluent }}</p>
             } @else if (mediaType === 'model' || mediaType === 'entity') {
-              <p>{{ 'upload-queue-processing-model' | fluent }}</p>
+              <p>{{ 'k_upload-queue-processing-model' | fluent }}</p>
             } @else {
-              <p>{{ 'upload-queue-processing-generic' | fluent }}</p>
+              <p>{{ 'k_upload-queue-processing-generic' | fluent }}</p>
             }
           }
 
@@ -183,23 +183,23 @@
         @if (uploadHandler.queueHasFilesizeErrors()) {
           <div>
             <mat-icon class="material-symbols-filled error-icon">warning</mat-icon>
-            <h3>{{ 'upload-errors-filesize-heading' | fluent }}</h3>
+            <h3>{{ 'k_upload-errors-filesize-heading' | fluent }}</h3>
           </div>
-          <p>{{ 'upload-errors-filesize-message' | fluent }}</p>
+          <p>{{ 'k_upload-errors-filesize-message' | fluent }}</p>
           <p>
-            {{ 'upload-errors-guide-hint' | fluent }}
+            {{ 'k_upload-errors-guide-hint' | fluent }}
             <a
               href="https://nfdi4culture.gitlab.io/semantic-kompakkt/auxiliary-service-repositories/semantic-kompakkt-documentation/user-guide/optimizing-models/"
               rel="noopener noreferer"
               target="_blank"
-              >{{ 'upload-hints-guide-link' | fluent }}</a
+              >{{ 'k_upload-hints-guide-link' | fluent }}</a
             >
           </p>
           <p>
-            {{ 'upload-errors-guide-message' | fluent }}
+            {{ 'k_upload-errors-guide-message' | fluent }}
           </p>
         } @else {
-          <p>{{ 'upload-errors-unknown-message' | fluent }}</p>
+          <p>{{ 'k_upload-errors-unknown-message' | fluent }}</p>
         }
       </div>
     }
@@ -207,7 +207,7 @@
     <mat-divider />
 
     <span>
-      <b>{{ 'upload-file-input-heading' | fluent }}</b></span
+      <b>{{ 'k_upload-file-input-heading' | fluent }}</b></span
     >
     <div id="uploadButton" [class.disabled]="disableFileInput()">
       @if (browserSupport.isWebkitDirSupported) {
@@ -218,8 +218,8 @@
           (drop)="handleDragDrop($event)"
         >
           <div class="dropzone-content">
-            <p>{{ 'upload-dropzone-hint' | fluent }}</p>
-            <p>{{ 'upload-dropzone-or-label' | fluent }}</p>
+            <p>{{ 'k_upload-dropzone-hint' | fluent }}</p>
+            <p>{{ 'k_upload-dropzone-or-label' | fluent }}</p>
             <div class="button-row">
               <input
                 hidden
@@ -233,10 +233,10 @@
                 mat-flat-button
                 color="primary"
                 (click)="fileRef.click()"
-                [matTooltip]="'upload-select-files-tooltip' | fluent"
+                [matTooltip]="'k_upload-select-files-tooltip' | fluent"
               >
                 <mat-icon class="material-symbols-filled">description</mat-icon>
-                {{ 'upload-select-files-button' | fluent }}
+                {{ 'k_upload-select-files-button' | fluent }}
               </button>
 
               <input
@@ -251,10 +251,10 @@
                 mat-flat-button
                 color="primary"
                 (click)="fileInput.click()"
-                [matTooltip]="'upload-select-folder-tooltip' | fluent"
+                [matTooltip]="'k_upload-select-folder-tooltip' | fluent"
               >
                 <mat-icon class="material-symbols-filled">folder</mat-icon>
-                {{ 'upload-select-folder-button' | fluent }}
+                {{ 'k_upload-select-folder-button' | fluent }}
               </button>
             </div>
           </div>

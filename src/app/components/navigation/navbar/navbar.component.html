@@ -1,9 +1,9 @@
 <mat-toolbar id="navbar">
   <a id="logo-link" routerLink="/home">
     @if (customLogoAsset(); as asset) {
-      <img id="applogo" src="{{ asset }}" [alt]="'logo-custom-alt' | fluent" />
+      <img id="applogo" src="{{ asset }}" [alt]="'k_logo-custom-alt' | fluent" />
     } @else {
-      <img id="applogo" src="assets/kompakkt-logo.svg" [alt]="'logo-alt' | fluent" />
+      <img id="applogo" src="assets/kompakkt-logo.svg" [alt]="'k_logo-alt' | fluent" />
     }
   </a>
 
@@ -15,10 +15,10 @@
         routerLink="/explore"
         [queryParams]="{ options: undefined }"
         queryParamsHandling="merge"
-        >{{ 'explore-heading' | fluent }}</a
+        >{{ 'k_explore-heading' | fluent }}</a
       >
       <a class="navbar-link" routerLinkActive="active" routerLink="/annotate">{{
-        'button-annotate' | fluent
+        'k_button-annotate' | fluent
       }}</a>
     </div>
   </div>
@@ -34,12 +34,12 @@
           [disabled]="!canCreateInCurrentProfile()"
         >
           <mat-icon class="material-symbols-filled">deployed_code</mat-icon>
-          {{ 'button-new-object' | fluent }}
+          {{ 'k_button-new-object' | fluent }}
         </button>
       }
       @if (selectHistory.history.length > 0) {
         <button
-          [matTooltip]="'navbar-history-tooltip' | fluent"
+          [matTooltip]="'k_navbar-history-tooltip' | fluent"
           [disabled]="selectHistory.history.length === 0"
           mat-icon-button
           [matMenuTriggerFor]="selectionHistory"
@@ -56,7 +56,7 @@
               <img
                 class="account-image account-image-small"
                 [src]="imageUrl"
-                [alt]="'navbar-profile-image-alt' | fluent"
+                [alt]="'k_navbar-profile-image-alt' | fluent"
               />
             }
           </div>
@@ -66,9 +66,9 @@
     <div class="nav-group">
       @if (!account.isAuthenticated()) {
         <a class="navbar-link" id="login" (click)="openLoginDialog()">
-          {{ 'button-login' | fluent }}
+          {{ 'k_button-login' | fluent }}
         </a>
-        <a class="navbar-link" (click)="openRegisterDialog()">{{ 'button-register' | fluent }}</a>
+        <a class="navbar-link" (click)="openRegisterDialog()">{{ 'k_button-register' | fluent }}</a>
       }
     </div>
   </div>
@@ -91,12 +91,12 @@
       @if (element | isEntity) {
         <mat-icon
           class="material-symbols-filled"
-          [matTooltip]="'navbar-history-view-object-tooltip' | fluent"
+          [matTooltip]="'k_navbar-history-view-object-tooltip' | fluent"
         >
           deployed_code
         </mat-icon>
       } @else if (element | isCompilation) {
-        <mat-icon [matTooltip]="'navbar-history-view-collection-tooltip' | fluent">
+        <mat-icon [matTooltip]="'k_navbar-history-view-collection-tooltip' | fluent">
           collections
         </mat-icon>
       }
@@ -112,15 +112,15 @@
     @if (profile) {
       <div class="account-preview">
         @if (currentProfileImageUrl(); as imgUrl) {
-          <img class="account-image" [src]="imgUrl" [alt]="'navbar-profile-image-alt' | fluent" />
+          <img class="account-image" [src]="imgUrl" [alt]="'k_navbar-profile-image-alt' | fluent" />
         }
 
         <div class="account-info">
           <span class="account-name">{{ profile.displayName }}</span>
           @if (profile._id === account.userProfile()?._id) {
-            <span class="account-type">{{ 'navbar-profile-type-user' | fluent }}</span>
+            <span class="account-type">{{ 'k_navbar-profile-type-user' | fluent }}</span>
           } @else {
-            <span class="account-type">{{ 'navbar-profile-type-organization' | fluent }}</span>
+            <span class="account-type">{{ 'k_navbar-profile-type-organization' | fluent }}</span>
           }
         </div>
 
@@ -129,14 +129,14 @@
           color="primary"
           routerLink="/profile/{{ profile.type }}/{{ profile._id }}"
         >
-          {{ 'navbar-profile-view-button' | fluent }}
+          {{ 'k_navbar-profile-view-button' | fluent }}
         </button>
       </div>
     }
   }
 
   <p style="text-align: center; margin: 0">
-    <b>{{ 'navbar-other-profiles-heading' | fluent }}</b>
+    <b>{{ 'k_navbar-other-profiles-heading' | fluent }}</b>
   </p>
 
   @for (profile of otherProfiles(); track profile._id) {
@@ -159,19 +159,19 @@
   @if (account.flags().testingCanManageOrganizations) {
     <button mat-menu-item class="menu-create-organization" (click)="editProfile()">
       <mat-icon color="primary">add</mat-icon>
-      <span>{{ 'navbar-create-organization-button' | fluent }}</span>
+      <span>{{ 'k_navbar-create-organization-button' | fluent }}</span>
     </button>
   }
 
   @if (account.roles().isAdmin) {
     <button mat-menu-item routerLink="/admin">
       <mat-icon>admin_panel_settings</mat-icon>
-      <span>{{ 'admin-heading' | fluent }}</span>
+      <span>{{ 'k_admin-heading' | fluent }}</span>
     </button>
   }
 
   <button mat-menu-item (click)="logout()" color="warn">
     <mat-icon>logout</mat-icon>
-    <span>{{ 'button-logout' | fluent }}</span>
+    <span>{{ 'k_button-logout' | fluent }}</span>
   </button>
 </mat-menu>

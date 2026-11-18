@@ -13,7 +13,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
 import { AnimatedImageDirective } from 'src/app/directives/animated-image.directive';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { BackendService } from 'src/app/services/backend.service';
 import { getServerUrl } from 'src/app/util/get-server-url';
 import {
@@ -45,7 +45,7 @@ type MemberRow = {
     MatSelectModule,
     MatIconModule,
     MatDividerModule,
-    NgxFluentPipe,
+    FluentPipe,
     AnimatedImageDirective,
     OutlinedInputComponent,
   ],
@@ -90,7 +90,7 @@ export class ProfilePageEditComponent {
   });
 
   roleOptions = [
-    { value: ProfileMemberRole.editor, label: 'profile-page-edit-member-role-member' },
+    { value: ProfileMemberRole.editor, label: 'k_profile-page-edit-member-role-member' },
   ] as const;
 
   searchModel = model('');

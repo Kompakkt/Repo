@@ -11,17 +11,17 @@ import {
   isPerson,
   isPhysicalEntity,
 } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { DetailInstitutionComponent } from '../detail-institution/detail-institution.component';
 import { DetailPersonComponent } from '../detail-person/detail-person.component';
 import { MatDividerModule } from '@angular/material/divider';
 import { MatIconModule } from '@angular/material/icon';
 
 const creationLabels = Object.entries({
-  technique: 'detail-entity-creation-technique-label',
-  program: 'detail-entity-creation-program-label',
-  equipment: 'detail-entity-creation-equipment-label',
-  date: 'detail-entity-creation-date-label',
+  technique: 'k_detail-entity-creation-technique-label',
+  program: 'k_detail-entity-creation-program-label',
+  equipment: 'k_detail-entity-creation-equipment-label',
+  date: 'k_detail-entity-creation-date-label',
 } satisfies Record<keyof ICreationTuple, string>) as [keyof ICreationTuple, string][];
 
 @Component({
@@ -34,7 +34,7 @@ const creationLabels = Object.entries({
     MatIconModule,
     DetailPersonComponent,
     DetailInstitutionComponent,
-    NgxFluentPipe,
+    FluentPipe,
   ],
 })
 export class DetailEntityComponent {

@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-notfound',
   templateUrl: './notfound.component.html',
   styleUrls: ['./notfound.component.scss'],
-  imports: [NgxFluentPipe],
+  imports: [FluentPipe],
 })
 export class NotFoundComponent {}

@@ -11,32 +11,32 @@ export const isExploreCategory = (value: string): value is ExploreCategory => {
 
 export const AvailableSortByOptions = {
   newest: {
-    label: 'explore-filter-option-sort-by-newest',
+    label: 'k_explore-filter-option-sort-by-newest',
     value: SortOrder.newest,
     default: true,
     exclusive: true,
     category: 'sortBy',
   },
   popularity: {
-    label: 'explore-filter-option-sort-by-most-popular',
+    label: 'k_explore-filter-option-sort-by-most-popular',
     value: SortOrder.popularity,
     exclusive: true,
     category: 'sortBy',
   },
   annotations: {
-    label: 'explore-filter-option-sort-by-most-annotations',
+    label: 'k_explore-filter-option-sort-by-most-annotations',
     value: SortOrder.annotations,
     exclusive: true,
     category: 'sortBy',
   },
   nameAsc: {
-    label: 'explore-filter-option-sort-by-alphabetical-ascending',
+    label: 'k_explore-filter-option-sort-by-alphabetical-ascending',
     value: SortOrder.name,
     exclusive: true,
     category: 'sortBy',
   },
   nameDesc: {
-    label: 'explore-filter-option-sort-by-alphabetical-descending',
+    label: 'k_explore-filter-option-sort-by-alphabetical-descending',
     value: SortOrder.name + '-reversed',
     exclusive: true,
     category: 'sortBy',
@@ -46,37 +46,37 @@ export const SortByOptions: ExploreFilterOption[] = Object.values(AvailableSortB
 
 export const AvailableMediaTypeOptions = {
   model: {
-    label: 'explore-filter-option-media-type-model',
+    label: 'k_explore-filter-option-media-type-model',
     value: 'model',
     exclusive: false,
     category: 'mediaType',
   },
   cloud: {
-    label: 'explore-filter-option-media-type-cloud',
+    label: 'k_explore-filter-option-media-type-cloud',
     value: 'cloud',
     exclusive: false,
     category: 'mediaType',
   },
   splat: {
-    label: 'explore-filter-option-media-type-splat',
+    label: 'k_explore-filter-option-media-type-splat',
     value: 'splat',
     exclusive: false,
     category: 'mediaType',
   },
   image: {
-    label: 'explore-filter-option-media-type-image',
+    label: 'k_explore-filter-option-media-type-image',
     value: 'image',
     exclusive: false,
     category: 'mediaType',
   },
   video: {
-    label: 'explore-filter-option-media-type-video',
+    label: 'k_explore-filter-option-media-type-video',
     value: 'video',
     exclusive: false,
     category: 'mediaType',
   },
   audio: {
-    label: 'explore-filter-option-media-type-audio',
+    label: 'k_explore-filter-option-media-type-audio',
     value: 'audio',
     exclusive: false,
     category: 'mediaType',
@@ -86,13 +86,13 @@ export const MediaTypeOptions: ExploreFilterOption[] = Object.values(AvailableMe
 
 export const AvailableAnnotationOptions = {
   withAnnotations: {
-    label: 'explore-filter-option-annotation-with',
+    label: 'k_explore-filter-option-annotation-with',
     value: 'with-annotations',
     category: 'annotation',
     exclusive: false,
   },
   withoutAnnotations: {
-    label: 'explore-filter-option-annotation-without',
+    label: 'k_explore-filter-option-annotation-without',
     value: 'without-annotations',
     category: 'annotation',
     exclusive: false,
@@ -101,15 +101,15 @@ export const AvailableAnnotationOptions = {
 export const AnnotationOptions: ExploreFilterOption[] = Object.values(AvailableAnnotationOptions);
 
 export const AvailableAccessOptions = {
-  owner: { label: 'explore-filter-option-access-owner', value: 'owner', category: 'access' },
-  editor: { label: 'explore-filter-option-access-editor', value: 'editor', category: 'access' },
-  viewer: { label: 'explore-filter-option-access-viewer', value: 'viewer', category: 'access' },
+  owner: { label: 'k_explore-filter-option-access-owner', value: 'owner', category: 'access' },
+  editor: { label: 'k_explore-filter-option-access-editor', value: 'editor', category: 'access' },
+  viewer: { label: 'k_explore-filter-option-access-viewer', value: 'viewer', category: 'access' },
 } satisfies Record<string, ExploreFilterOption>;
 export const AccessOptions: ExploreFilterOption[] = Object.values(AvailableAccessOptions);
 
 export const AvailableMiscOptions = {
   downloadable: {
-    label: 'explore-filter-option-misc-downloadable',
+    label: 'k_explore-filter-option-misc-downloadable',
     value: 'downloadable',
     category: 'misc',
   },
@@ -117,24 +117,24 @@ export const AvailableMiscOptions = {
 export const MiscOptions: ExploreFilterOption[] = Object.values(AvailableMiscOptions);
 
 export const AvailableLicenceOptions = {
-  cc0: { label: 'explore-filter-option-licence-cc0', value: 'CC0', category: 'licence' },
-  pdm: { label: 'explore-filter-option-licence-pdm', value: 'PDM', category: 'licence' },
-  by4: { label: 'explore-filter-option-licence-by', value: 'BY', category: 'licence' },
-  bysa4: { label: 'explore-filter-option-licence-by-sa', value: 'BYSA', category: 'licence' },
-  bynd4: { label: 'explore-filter-option-licence-by-nd', value: 'BYND', category: 'licence' },
-  bync4: { label: 'explore-filter-option-licence-by-nc', value: 'BYNC', category: 'licence' },
+  cc0: { label: 'k_explore-filter-option-licence-cc0', value: 'CC0', category: 'licence' },
+  pdm: { label: 'k_explore-filter-option-licence-pdm', value: 'PDM', category: 'licence' },
+  by4: { label: 'k_explore-filter-option-licence-by', value: 'BY', category: 'licence' },
+  bysa4: { label: 'k_explore-filter-option-licence-by-sa', value: 'BYSA', category: 'licence' },
+  bynd4: { label: 'k_explore-filter-option-licence-by-nd', value: 'BYND', category: 'licence' },
+  bync4: { label: 'k_explore-filter-option-licence-by-nc', value: 'BYNC', category: 'licence' },
   byncsa4: {
-    label: 'explore-filter-option-licence-by-nc-sa',
+    label: 'k_explore-filter-option-licence-by-nc-sa',
     value: 'BYNCSA',
     category: 'licence',
   },
   byncnd4: {
-    label: 'explore-filter-option-licence-by-nc-nd',
+    label: 'k_explore-filter-option-licence-by-nc-nd',
     value: 'BYNCND',
     category: 'licence',
   },
   ar: {
-    label: 'explore-filter-option-licence-all-rights-reserved',
+    label: 'k_explore-filter-option-licence-all-rights-reserved',
     value: 'AR',
     category: 'licence',
   },

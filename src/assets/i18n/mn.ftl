@@ -1,74 +1,73 @@
 k_home-hero-subtitle = потому что мир — многомерен.
 
-k_home-hero-iiif-tagline = IIIF ᠵᠢᠨ ᠲᠣᠭᠲᠠᠭᠠᠯ ۶ᠳᠤ ᠨᠡᠢᠴᠡᠬᠦ ۶ᠪᠡᠷ ᠠᠵᠢᠯᠯᠠᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠨᠡᠭᠡᠭᠡᠯᠲᠡᠲᠦ ᠰᠤᠷᠪᠤᠯᠵᠢ ۶ᠶᠢᠨ 3D ᠦᠵᠡᠭᠴᠢ
+k_home-hero-iiif-tagline = 3D-просмотрщик с открытым исходным кодом, разрабатываемый в соответствии с стандартами IIIF
 
-k_home-features-formats = ᠥᠷᠭᠡᠨ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠣᠯᠠᠨ ᠵᠦᠢᠯ
+k_home-features-formats = Разнообразие форматов широкого формата
 
-k_home-features-formats-text = ᠪᠢᠳᠡ 3D ᠮᠣᠳᠧᠯᠲᠤ ᠮ᠋ᠢᠺᠰ ᠂ ᠴᠡᠭ ۶ᠦ۰ᠨ ᠡᠭᠦᠯᠡ ᠪᠣᠯᠤᠨ ᠭᠣᠸᠠᠨ ᠢᠶᠣᠣ ᠰᠲ۰ ᠪᠲ۰ ᠮᠣᠳᠧᠯᠲᠤ ᠮ᠋ᠢᠺᠰ ᠪᠠᠭᠲᠠᠨ۳ᠠ ᠃
+k_home-features-formats-text = Мы поддерживаем широкий спектр форматов, включая 3D-модели, облака точек и модели Gaussian splatting.
+k_home-features-explore = Исследовать, примечать, сотрудничать
 
-k_home-features-explore = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ ᠂ ᠨᠠᠷᠢᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ ᠂ ᠬᠠᠮᠲᠤᠷᠠᠨ ᠠᠵᠢᠯᠯᠠᠬᠤ
+k_home-features-explore-text = Исследуйте и аннотируйте объекты в 3D, создавайте собственные коллекции и сотрудничайте внутри своего сообщества.
 
-k_home-features-explore-text = 3D ᠳᠣᠲᠣᠷ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠵᠦ ᠂ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠬᠠᠮᠲᠤᠪᠠᠷ ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠪᠠ ᠨᠡᠢᠭᠡᠮ ᠳᠣᠲᠣᠷ۳ᠠ ᠬᠠᠮᠵᠢᠯᠴᠠᠨ ᠠᠵᠢᠯᠯᠠᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
+k_home-features-open-source = Открытый исходный код
 
-k_home-features-open-source = ᠨᠡᠭᠡᠭᠡᠯᠲᠡ ᠰᠤᠳᠤᠯᠤᠯ
+k_home-features-open-source-text = Kompakkt — это бесплатный и с открытым исходным кодом проект. Всех приглашаем внести свой вклад и помочь нам создать будущее 3D-просмотра.
 
-k_home-features-open-source-text = Kompakkt ᠪᠣᠯ ᠰᠦᠢᠳᠬᠡᠯ ᠥᠬᠡᠢ ᠪᠠ ᠨᠡᠭᠡᠭᠡᠯᠲᠡᠲᠦ ᠰᠤᠳᠤᠯᠭᠠᠨ ۶ᠤ۰ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠮᠥᠨ ᠃ ᠬᠥᠮᠦᠨ ᠪᠣᠯᠭᠠᠨ 3D ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠢᠷᠡᠭᠡᠳᠦᠢ ۶ᠶ۰ᠢ ᠪᠠᠢᠭᠤᠯᠬᠤ ۶ᠳ۰ᠤ۱ ᠬᠤᠪᠢ ᠨᠡᠮᠡᠷᠢ ᠦᠵᠡᠭᠦᠯᠵᠦ ᠬᠠᠪᠰᠤᠷᠬᠤ ۶ᠶ۰ᠢ ᠤᠷᠢᠶᠠᠯᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃
+k_home-news = Последние обновления и посты в блоге
 
-k_home-news = ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ ᠰᠢᠨᠡᠳᠬᠡᠯᠲᠡ ᠪᠣᠯᠤᠨ ᠬᠡᠪᠯᠡᠯ ۶ᠦᠨ ᠪᠢᠴᠢᠮᠡᠯ ᠵᠣᠬᠢᠶᠠᠯᠲᠠᠨ
+k_home-news-add = Додати новини
 
-k_home-news-add = ᠰᠣᠨᠢᠨ ᠨᠡᠮᠡᠬᠦ
+k_home-news-unpublished-hide = Скрыть непропущенные новости
 
-k_home-news-unpublished-hide = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ
+k_home-news-unpublished-show = Покажи непропущенные новости
 
-k_home-news-unpublished-show = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ
+k_explore-heading = Исследовать
 
-k_explore-heading = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ
+k_explore-filters-active = Вы активировали фильтры, изменив результаты поиска
 
-k_explore-filters-active = ᠲᠠ ᠫᠿᠷ ᠲ۰ᠦᠭᠡᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠂ ᠨᠡᠩᠵᠢᠯᠲᠡ ۶ᠶᠢᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_explore-loading-hint = Загружаются результаты. Иногда на это может уйти некоторое время.
 
-k_explore-loading-hint = ᠦᠷ۳ᠡ ᠲᠦᠩ ۶ᠢ ᠰᠠᠪᠠᠯᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃ ᠵᠠᠷᠢᠮ ᠦᠶ۳ᠡ ᠨᠢ ᠵᠢᠭᠠᠬᠠᠨ ᠴᠠᠭ ᠬᠡᠷᠡᠭᠰᠡᠬᠦ ᠮᠠᠭᠠᠳ ᠃
+k_explore-no-results = Резултатов не найдено
 
-k_explore-no-results = ᠰᠲ۰ᠣᠺ ᠡᠷᠢᠵᠦ ᠣᠯᠤᠭᠰᠠᠨ ᠥᠬᠡᠢ
+k_explore-clear-filters-hint = Попробуйте удалить некоторые фильтры или изменить текст поиска, чтобы найти больше результатов.
 
-k_explore-clear-filters-hint = ᠨᠡᠩ ᠣᠯᠠᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ᠣᠯᠬᠤ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠵᠠᠷᠯᠢᠭ ᠵᠢᠭᠠᠬᠠᠨ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠪᠤᠶᠤ ᠡᠷᠢᠯᠲᠡ ۶ᠶ۰ᠢᠨ ᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠵᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
+k_explore-paginator = Страница { $currentPage } из { $totalPages }
 
-k_explore-paginator = ᠬᠣᠭᠣᠯᠠ ᠱᠢ { $totalPages } ᠶᠢᠨ { $currentPage }
+k_explore-paginator-results = Результаты { $fromItem } – { $toItem } из { $totalItems } результата
 
-k_explore-paginator-results = ᠦᠷ۳ᠡ ᠲᠦᠩ { $fromItem } - { $toItem } ᠂ ᠨᠡᠶᠢᠲᠡ { $totalItems } ᠦᠷ۳ᠡ ᠲᠦᠩ
+k_explore-filter-option-sort-by-newest = Самое недавнее
 
-k_explore-filter-option-sort-by-newest = ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ
+k_explore-filter-option-sort-by-most-popular = Самый популярный
 
-k_explore-filter-option-sort-by-most-popular = ᠬᠠᠮᠤᠭ ᠲᠣᠭᠣᠳᠠᠭ
+k_explore-filter-option-sort-by-most-annotations = Більшість приміток
 
-k_explore-filter-option-sort-by-most-annotations = ᠣᠯᠠᠩᠬᠢ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
+k_explore-filter-option-sort-by-alphabetical-ascending = По алфавиту (А–З)
 
-k_explore-filter-option-sort-by-alphabetical-ascending = ᠰᠢᠰᠲ۰ᠧᠮ ۶ᠦᠨ ᠵᠢᠭᠰᠠᠯ (A-Z)
+k_explore-filter-option-sort-by-alphabetical-descending = По алфавиту (З-А)
 
-k_explore-filter-option-sort-by-alphabetical-descending = ᠰᠢᠰᠲ۰ᠧᠮ ۶ᠦᠨ ᠵᠢᠭᠰᠠᠨ (Z-A)
+k_explore-filter-option-media-type-model = 3D модели
 
-k_explore-filter-option-media-type-model = 3D ᠮᠣᠳᠧᠯ
+k_explore-filter-option-media-type-cloud = Облака точек
 
-k_explore-filter-option-media-type-cloud = ᠲᠣᠭᠯᠠᠭᠠᠮ ۶ᠤ۰ᠨ ᠡᠭᠦᠯᠡᠨ
+k_explore-filter-option-media-type-splat = 3D Гауссовы пятна
 
-k_explore-filter-option-media-type-splat = 3D ᠭᠣᠸᠠᠨ ᠰᠲ۰ ᠪᠳᠦᠷᠢᠮ
+k_explore-filter-option-media-type-image = Изображения
 
-k_explore-filter-option-media-type-image = ᠵᠢᠷᠤᠭ
+k_explore-filter-option-media-type-video = Видео
 
-k_explore-filter-option-media-type-video = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ
+k_explore-filter-option-media-type-audio = Аудио
 
-k_explore-filter-option-media-type-audio = ᠳᠠᠭᠤᠨ
+k_explore-filter-option-annotation-with = С примечаниями
 
-k_explore-filter-option-annotation-with = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠢᠭᠠᠪᠤᠷᠢ᠙ᠳᠠᠭ ᠃
+k_explore-filter-option-annotation-without = Без примечаний
 
-k_explore-filter-option-annotation-without = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠦᠭᠡ ᠥᠬᠡᠶ
+k_explore-filter-option-access-owner = власник
 
-k_explore-filter-option-access-owner = ᠥᠮᠴᠢᠲᠡᠨ
+k_explore-filter-option-access-editor = Редактор
 
-k_explore-filter-option-access-editor = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠴᠢ
+k_explore-filter-option-access-viewer = Зритель
 
-k_explore-filter-option-access-viewer = ᠦᠵᠡᠭᠴᠢ
-
-k_explore-filter-option-misc-downloadable = ᠳᠡᠯᠭᠡᠨ ᠤᠭᠰᠠᠷᠠᠵᠤ ᠪᠣᠯᠬᠤ
+k_explore-filter-option-misc-downloadable = Можно скачать
 
 k_explore-filter-option-licence-cc0 = CC0
 
@@ -86,1119 +85,1119 @@ k_explore-filter-option-licence-by-nc-sa = CC BY-NC-SA 4.0
 
 k_explore-filter-option-licence-by-nc-nd = CC BY-NC-ND 4.0
 
-k_explore-filter-option-licence-all-rights-reserved = ᠡᠷᠬᠡ ᠪᠦᠬᠦᠨ ۶ᠢ۰ ᠬᠠᠮᠠᠭᠠᠯᠠᠨ۳ᠠ
+k_explore-filter-option-licence-all-rights-reserved = Все права защищены
 
-k_footer-user-documentation-link = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠦᠨ ᠮᠡᠳᠡᠭᠡᠯᠡᠯ
+k_footer-user-documentation-link = Документация для пользователя
 
-k_footer-github-landing-alt = Kompakkt ᠨᠢ Github ᠳᠡᠭᠡᠷ۳ᠡ — ᠭᠠᠷᠬᠤ ᠬᠥᠩᠭᠡᠨ ᠬᠠᠭᠤᠳᠠᠰᠤ
+k_footer-github-landing-alt = Kompakkt на Github — стартовая страница
 
-k_footer-about-link = ᠲᠤᠬᠠᠢ
+k_footer-about-link = О
 
-k_footer-imprint-link = ᠲᠠᠷᠬᠠᠭᠠᠭᠰᠠᠨ ᠮᠡᠳᠡᠭᠡ
+k_footer-imprint-link = Информация об издании
 
-k_footer-privacy-policy-link = ᠨᠢᠭᠤᠴᠠ ۶ᠶ۰ᠢ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ ᠲᠥᠷᠥᠯ ᠵᠦᠢᠯ
+k_footer-privacy-policy-link = Политика конфиденциальности
 
-k_footer-terms-of-use-link = ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠨᠥᠬᠥᠴᠡᠯ
+k_footer-terms-of-use-link = Условия использования
 
-k_footer-consortium-link = ᠬᠠᠮᠲᠤᠷᠠᠯᠴᠠᠭᠠᠨ
+k_footer-consortium-link = Консорциум
 
-k_confirmation-dialog-no-button = ᠥᠬᠡᠢ
+k_confirmation-dialog-no-button = Нээ
 
-k_confirmation-dialog-yes-button = ᠵᠠ
+k_confirmation-dialog-yes-button = Да
 
-k_forgot-username-dialog-title = ᠲᠠᠨ ᠤ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷ۳ᠡ ۶ᠶ۰ᠢ ᠮᠠᠷᠲᠠᠪᠠᠯ �?
+k_forgot-username-dialog-title = Забыли логин?
 
-k_forgot-username-dialog-hint = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠨ ᠴᠢᠮ۳ᠠ ۶ᠶᠢᠨ ᠡᠮᠬᠢᠳᠭᠡᠯ ᠬᠠᠶᠢᠭ ۶ᠢᠶᠠᠷ ᠭᠤᠶᠤᠴᠢᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ !
+k_forgot-username-dialog-hint = Вы можете запросить своё имя пользователя с помощью адреса электронной почты!
 
-k_forgot-username-dialog-submit = ᠡᠮᠬᠢᠳᠭᠡᠭᠰᠡᠨ ᠡᠮᠬᠢᠳᠭᠡᠯ ᠶᠠᠪᠤᠭᠤᠯᠬᠤ
+k_forgot-username-dialog-submit = Отправить электронное письмо
 
-k_forgot-password-dialog-title = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠦᠭᠡᠰ ۶ᠢ ᠮᠠᠷᠲᠠᠴᠢᠬᠠᠵᠠᠢ ᠤᠤ ?
+k_forgot-password-dialog-title = Забыли пароль?
 
-k_forgot-password-dialog-hint = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠨᠢ ᠨᠢᠭᠤᠴᠠ ᠨᠣᠮᠧᠷ ᠭᠤᠶᠤᠵᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠺᠠᠷᠲ ᠣᠯᠬᠤ ᠪᠣᠯᠤᠨ۳ᠠ !
+k_forgot-password-dialog-hint = Вы можете запросить свой пароль, используя свое имя пользователя, и получите письмо!
 
-k_forgot-password-dialog-username-label = ᠲᠠᠨ ᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠨᠡᠷ۳ᠡ ۶ᠶᠢ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
+k_forgot-password-dialog-username-label = Введите своё имя пользователя
 
-k_forgot-password-dialog-submit = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠭᠤᠶᠤᠴᠢᠯᠠᠯ ᠬᠦᠷᠭᠡᠬᠦ
+k_forgot-password-dialog-submit = Подать запрос на пароль
 
-k_reset-password-dialog-title = ᠱᠢᠨ۳ᠡ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠃
+k_reset-password-dialog-title = Выберите новый пароль
 
-k_reset-password-dialog-submit = ᠴᠢᠨᠦ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠰ ۶ᠢ ᠰᠣᠯᠢᠵᠤ ᠃
+k_reset-password-dialog-submit = Измените свой пароль
 
-k_button-explore = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ
+k_button-explore = Исследовать
 
-k_button-open = ᠨᠡᠭᠡᠭᠡᠬᠦ
+k_button-open = Откройте
 
-k_button-add = ᠨᠡᠮᠡᠵᠦ
+k_button-add = Додай
 
-k_button-add-to-collection = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ۶ᠳᠤ ᠨᠡᠮᠡᠨ۳ᠡ
+k_button-add-to-collection = Додати до колекції
 
-k_button-annotate = ᠨᠠᠷᠢᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
+k_button-annotate = Приметки
 
-k_button-visibility-and-access = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
+k_button-visibility-and-access = Видимость и доступ
 
-k_button-transfer-ownership = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶᠢ ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ
+k_button-transfer-ownership = Передача владения
 
-k_button-delete = ᠬᠠᠰᠤᠬᠤ
+k_button-delete = Удалить
 
-k_button-cancel = ᠬᠦᠴᠦᠨ ᠬᠦᠢᠪᠡᠯᠡᠬᠦ
+k_button-cancel = Отмена
 
-k_button-save = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ
+k_button-save = Сохранить
 
-k_button-next = ᠳᠠᠷᠠᠭ۳ᠠ
+k_button-next = Следующий
 
-k_button-back = ᠬᠣᠢᠱᠢ
+k_button-back = Зад</center>
 
-k_button-ok = ᠵᠠ ᠃
+k_button-ok = Ок
 
-k_button-login = ᠨᠡᠷᠡᠢᠳᠦᠨ ᠣᠷᠣᠬᠤ
+k_button-login = Вход
 
-k_button-register = ᠨᠣᠮᠧᠷ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
+k_button-register = Регистрация
 
-k_button-logout = ᠭᠠᠷᠬᠤ
+k_button-logout = Выход
 
-k_button-new-object = ᠱᠢᠨ۳ᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ
+k_button-new-object = Новый объект
 
-k_notfound-message-missing-resource = ᠲᠠ ᠭᠤᠶᠤᠴᠢᠭᠰᠠᠨ ᠡᠬᠢ ᠪᠠᠶᠠᠯᠢᠭ ᠣᠷᠣᠰᠢᠵᠤ ᠦᠭᠡᠢ ᠃
+k_notfound-message-missing-resource = Ресурс, который вы запросили, не существует.
 
-k_grid-element-tooltip-view-object = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠯᠠᠨ ᠦᠵᠡᠭᠡᠷᠡᠢ
+k_grid-element-tooltip-view-object = Нажмите, чтобы просмотреть объект
 
-k_grid-element-tooltip-view-collection = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠦᠵᠡᠬᠦ ۶ᠳ۰ᠦ۲ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠳᠠᠮᠵᠢᠭᠤᠯᠤᠨ ᠬᠠᠷᠢᠭᠤᠯᠵᠤ ᠃
+k_grid-element-tooltip-view-collection = Нажмите, чтобы просмотреть коллекцию
 
-k_grid-element-badge-private = ᠬᠤᠪᠢ ۶ᠶ۰ᠢᠨ
+k_grid-element-badge-private = частный
 
-k_uploaded-by-heading = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠨᠢ
+k_uploaded-by-heading = Опубликовано издательством
 
-k_profile-image-alt = { $name } ᠭᠡᠳᠡᠭ ᠬᠥᠮᠦᠨ ۶ᠦ۱ ᠭᠡᠷᠡᠯ ᠵᠢᠷᠤᠭ
+k_profile-image-alt = Портретный снимок { $name }
 
-k_logo-custom-alt = ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ Kompakkt ᠲᠣᠭᠲᠠᠭᠠᠯ
+k_logo-custom-alt = Индивидуальный логотип Kompakkt
 
-k_logo-alt = Kompakkt ᠲᠥᠰᠦᠪ
+k_logo-alt = Компакт Лого
 
-k_search-bar-placeholder = ᠡᠷᠢᠬᠦ
+k_search-bar-placeholder = Поиск
 
-k_news-card-badge-unpublished = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ
+k_news-card-badge-unpublished = Неопубликовано
 
-k_news-card-tooltip-edit = ᠵᠠᠰᠠᠬᠤ
+k_news-card-tooltip-edit = Редагувати
 
-k_news-card-tooltip-delete = ᠬᠠᠰᠤᠬᠤ
+k_news-card-tooltip-delete = Удалить
 
-k_news-card-preview-title = ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ ᠭᠠᠷᠴᠠᠭ
+k_news-card-preview-title = Назва предварительного просмотра
 
-k_news-card-preview-content = ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ ᠠᠭᠤᠯᠠᠨ۳ᠠ ۶ᠶᠢᠨ ᠢᠯᠡᠳᠭᠡᠯ ...
+k_news-card-preview-content = Текст содержимого предварительного просмотра...
 
-k_remove-from-compilation-dialog-title = ᠬᠠᠮᠲᠤᠪᠠᠷ ᠴᠤᠭᠯᠠᠭᠠᠨ ۶ᠠᠴᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
+k_remove-from-compilation-dialog-title = Удалить объекты из коллекции
 
-k_remove-from-compilation-dialog-hint = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠠᠴᠠ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠭᠡᠵᠦ ᠪᠠᠶᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠭᠠᠷᠭᠠᠭᠠᠷᠠᠢ᠃
+k_remove-from-compilation-dialog-hint = Выберите объекты, которые вы хотите удалить из этого сборника.
 
-k_remove-from-compilation-dialog-submit = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
+k_remove-from-compilation-dialog-submit = Удалить выбранное
 
-k_selection-tab-count-selected = { $count } ᠰᠣᠩᠭᠣᠭᠳᠠᠪᠠ
+k_selection-tab-count-selected = { $count } выбрано
 
-k_selection-tab-button-multi-select = ᠣᠯᠠᠨ ᠰᠣᠩᠭᠣᠬᠤ
+k_selection-tab-button-multi-select = Выбор нескольких
 
-k_explore-filter-sidenav-sort-by-label = ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_explore-filter-sidenav-sort-by-label = Сортировка по
 
-k_explore-filter-sidenav-media-types-label = ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ۶ᠤ۰ᠨ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
+k_explore-filter-sidenav-media-types-label = Типы медиа
 
-k_explore-filter-sidenav-annotations-label = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
+k_explore-filter-sidenav-annotations-label = Примечания
 
-k_explore-filter-sidenav-access-label = ᠣᠷᠣᠵᠤ ᠨᠡᠪᠲᠡᠯᠡᠬᠦ
+k_explore-filter-sidenav-access-label = Доступ
 
-k_explore-filter-sidenav-licences-label = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
+k_explore-filter-sidenav-licences-label = лицензии
 
-k_explore-filter-sidenav-misc-label = ᠪᠤᠰᠤ
+k_explore-filter-sidenav-misc-label = Другие
 
-k_explore-filter-sidenav-show-results-button = ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠨᠡᠶᠢᠲᠡᠯᠡᠬᠦ
+k_explore-filter-sidenav-show-results-button = Покажи результаты
 
-k_explore-filter-sidenav-clear-all-button = ᠪᠦᠬᠦᠨ ۶ᠢ ᠴᠡᠪᠡᠷᠯᠡᠬᠦ
+k_explore-filter-sidenav-clear-all-button = Очистить всё
 
-k_explore-filter-sidenav-title = ᠫᠿᠸᠷ ᠯᠡᠬᠦ ᠪᠠ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_explore-filter-sidenav-title = Фильтрація та сортування
 
-k_home-heading = ᠭᠡᠷ
+k_home-heading = Домашняя страница
 
-k_contact-heading = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ
+k_contact-heading = Контакты
 
-k_admin-heading = ᠵᠠᠰᠠᠭᠴᠢ
+k_admin-heading = Администратор
 
-k_sidenav-list-title = ᠨᠠᠭᠠᠳᠤᠵᠠᠬ۳ᠠ
+k_sidenav-list-title = Навигация
 
-k_register-dialog-title = ᠨᠥᠬᠥᠵᠦ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
+k_register-dialog-title = Регистрация
 
-k_register-dialog-mail-label = ᠡᠯᠧᠺᠲ۰ᠷᠣᠨ ᠵᠠᠬᠢᠳᠠᠯ ۶ᠤᠨ ᠬᠠᠶᠢᠭ
+k_register-dialog-mail-label = Адрес эл. почты
 
-k_register-dialog-prename-label = ᠨᠡᠷ۳ᠡ
+k_register-dialog-prename-label = Имя
 
-k_register-dialog-surname-label = ᠪᠡᠷᠭᠡ ᠨᠡᠷ۳ᠡ
+k_register-dialog-surname-label = Фамилия
 
-k_register-dialog-username-label = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_register-dialog-username-label = Имя пользователя
 
-k_register-dialog-password-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
+k_register-dialog-password-label = Пароль
 
-k_register-dialog-password-repeat-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ ۶ᠶᠢ ᠳᠠᠬᠢᠨ ᠳᠠᠪᠲᠠᠯᠭᠠᠬᠤ
+k_register-dialog-password-repeat-label = Повторить пароль
 
-k_register-dialog-submit = ᠱᠢᠨ۳ᠡ ᠳᠠᠩᠰᠠ ᠡᠭᠦᠳᠬᠦ
+k_register-dialog-submit = Создать новый аккаунт
 
-k_register-dialog-has-account-hint = ᠨᠢᠭᠡᠨᠲᠡ ᠳᠠᠩᠰᠠ ᠪᠠᠢᠨ۳ᠠ ᠤᠤ ?
+k_register-dialog-has-account-hint = Уже есть учётная запись?
 
-k_register-dialog-login-link = ᠨᠡᠷᠡᠢᠳᠦᠨ ᠣᠷᠣᠬᠤ
+k_register-dialog-login-link = Войти
 
-k_profile-page-edit-title-profile = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠵᠠᠰᠠᠬᠤ
+k_profile-page-edit-title-profile = Редагувати профіль
 
-k_profile-page-edit-title-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠲᠣᠪᠴᠢ ᠢᠷᠡᠬᠦ
+k_profile-page-edit-title-organization = Редагувати профіль організації
 
-k_profile-page-edit-change-picture = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠵᠢᠰᠦ ᠭᠣᠶᠣᠯᠠᠬᠤ
+k_profile-page-edit-change-picture = Изменить изображение профиля
 
-k_profile-page-edit-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_profile-page-edit-name-label = Имя
 
-k_profile-page-edit-organization-name-placeholder = ᠲᠠᠨ ᠤ ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ۶ᠢ ᠳᠠᠭᠤᠳᠠᠨ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
+k_profile-page-edit-organization-name-placeholder = Введите название вашей организации
 
-k_profile-page-edit-display-name-label = ᠭᠠᠷᠭᠠᠬᠤ ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_profile-page-edit-display-name-label = Имя для отображения
 
-k_profile-page-edit-display-name-placeholder = ᠲᠠᠨ ᠤ ᠬᠦᠷᠭᠡᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠢ ᠨᠡᠷ۳ᠡ ۶ᠶᠢ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤᠨ ᠬᠠᠭᠤᠳᠠᠰᠤᠨ ۶ᠳᠤ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
+k_profile-page-edit-display-name-placeholder = Введите имя, которое вы хотите увидеть на странице вашего профиля.
 
-k_profile-page-edit-location-label = ᠪᠠᠢᠷᠢ
+k_profile-page-edit-location-label = Местоположение
 
-k_profile-page-edit-location-placeholder = ᠲᠠᠨ ᠤ ᠪᠠᠶᠭ۳ᠠ ᠭᠠᠵᠠᠷ ۶ᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ ᠃
+k_profile-page-edit-location-placeholder = Введите своё местоположение
 
-k_profile-page-edit-website-label = ᠰᠦᠯᠵᠢᠶ۳ᠡ
+k_profile-page-edit-website-label = Веб-сайт
 
-k_profile-page-edit-website-placeholder = ᠲᠠᠨ ᠤ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠥᠷᠲᠡᠭᠡ ۶ᠶᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_profile-page-edit-website-placeholder = Ввести ваш веб-сайт
 
-k_profile-page-edit-description-label = ᠲᠣᠳᠣᠷᠬᠠᠶᠢᠯᠠᠯ
+k_profile-page-edit-description-label = Описание
 
-k_profile-page-edit-description-placeholder = ᠣᠬᠣᠷ ᠳᠦᠷᠰᠦ ᠨᠡᠮᠡᠵᠦ ᠃
+k_profile-page-edit-description-placeholder = Додайте короткий опис
 
-k_profile-page-edit-member-label = ᠭᠡᠱᠢᠭᠦᠨ
+k_profile-page-edit-member-label = Член
 
-k_profile-page-edit-add-person-placeholder = ᠬᠥᠮᠦᠰ ۶ᠢ ᠨᠡᠮᠡᠵᠦ
+k_profile-page-edit-add-person-placeholder = Додати особи
 
-k_profile-page-edit-members-loading = ᠳᠠᠩᠰᠠᠨ ᠡᠷᠦᠬᠡ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
+k_profile-page-edit-members-loading = Загружаются счёты...
 
-k_profile-page-edit-members-load-failed = ᠭᠡᠱᠢᠭᠦᠨᠺᠣᠮᠢᠰ ۶ᠢ۰ ᠳᠠᠭᠤᠯᠵᠤ ᠳᠠᠢᠯᠠᠬᠤ ᠦᠭᠡᠢ ᠪᠠᠢᠨ۳ᠠ᠃
+k_profile-page-edit-members-load-failed = Членов не удалось загрузить.
 
-k_profile-page-edit-member-role-admin = ᠵᠠᠰᠠᠭᠴᠢ
+k_profile-page-edit-member-role-admin = Администратор
 
-k_profile-page-edit-member-role-member = ᠭᠡᠱᠢᠭᠦᠨ
+k_profile-page-edit-member-role-member = Член
 
-k_entity-tab-general = ᠨᠡᠢᠲᠡ ᠮᠡᠳᠡᠯᠭᠡ
+k_entity-tab-general = Общая информация
 
-k_entity-tab-licence = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
+k_entity-tab-licence = лицензия
 
-k_entity-tab-related-agents = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
+k_entity-tab-related-agents = Связанные лица и учреждения
 
-k_entity-tab-creation = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
+k_entity-tab-creation = Создание
 
-k_entity-tab-identifiers = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠠᠨᠢᠬᠤ ᠬᠡᠮᠵᠢᠭᠦᠯᠦᠯᠲᠡᠺᠳ۰ᠣᠺᠲ۰ᠣᠷ
+k_entity-tab-identifiers = Внешние идентификаторы
 
-k_entity-tab-links = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠳᠦᠷᠰᠦ
+k_entity-tab-links = Внешние ссылки
 
-k_entity-tab-biblio-refs = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
+k_entity-tab-biblio-refs = Библиографические ссылки
 
-k_entity-tab-metadata-files = ᠮᠧᠳᠠᠯ ᠰᠣᠷᠪᠢᠶᠠᠨ ᠫᠠᠶᠢᠰᠠ
+k_entity-tab-metadata-files = Файлы метаданных
 
-k_entity-tab-reference-object = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
+k_entity-tab-reference-object = Объект-ориентир
 
-k_entity-optional-metadata-heading = ᠰᠠᠶᠢᠨ ᠪᠣᠯᠬᠤ ᠮᠧᠳᠠᠯ ᠵᠦᠶᠯᠡᠰ ᠄
+k_entity-optional-metadata-heading = Необов’язкові метадані:
 
-k_entity-tooltip-required-fields = ᠬᠡᠰᠡᠭ ۶ᠲᠦ ᠴᠢᠬᠤᠯᠠ ᠬᠦᠷᠢᠶᠡᠨ ۶ᠲᠡᠶ ᠃
+k_entity-tooltip-required-fields = Раздел содержит обязательные поля
 
-k_entity-validation-title-required = ᠭᠠᠷᠴᠠᠭ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_entity-validation-title-required = Требуется заголовок
 
-k_entity-validation-description-required = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠴᠢᠬᠤᠯᠠᠲᠠᠢ
+k_entity-validation-description-required = Требуется описание.
 
-k_entity-validation-licence-required = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ᠴᠢᠬᠤᠯᠠᠲᠠᠢ
+k_entity-validation-licence-required = Требуется лицензия
 
-k_entity-validation-licence-attribution-required = ᠡᠨᠡ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ۶ᠳᠦ ᠬᠠᠷᠢᠭᠤ ᠨᠡᠷᠡᠢᠳᠬᠦ ۶ᠶᠢ ᠱᠠᠭᠠᠷᠳᠠᠳᠠᠭ
+k_entity-validation-licence-attribution-required = Данная лицензия требует указания источника.
 
-k_entity-validation-agents-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠲᠤᠰᠢᠶᠠᠯᠲᠠᠨ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_entity-validation-agents-required = Требується принаймні один агент.
 
-k_entity-validation-rights-owner-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠡᠷᠬᠡ ۶ᠶᠢᠨ ᠡᠵᠡᠳ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
+k_entity-validation-rights-owner-required = Требуется как минимум один владелец прав.
 
-k_entity-validation-contact-person-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ᠨᠢᠭᠡ ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_entity-validation-contact-person-required = Требуется как минимум один контактный человек.
 
-k_entity-validation-place-name-required = ᠭᠠᠵᠠᠷ ᠨᠢ ᠠᠳᠠᠭ ۶ᠲᠠᠭᠠᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
+k_entity-validation-place-name-required = Месту необходимо как минимум название.
 
-k_agents-related-heading = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
+k_agents-related-heading = Связанные лица и учреждения
 
-k_agents-person-tab = ᠬᠥᠮᠦᠨ
+k_agents-person-tab = человек
 
-k_agents-institution-tab = ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢ
+k_agents-institution-tab = Институт
 
-k_agents-prename-label = ᠨᠡᠷ۳ᠡ
+k_agents-prename-label = Имя
 
-k_agents-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_agents-name-label = Имя
 
-k_agents-mail-label = ᠡᠯᠧᠺᠲ۰ᠷᠣᠨ ᠵᠠᠬᠢᠳᠠᠯ ۶ᠤᠨ ᠬᠠᠶᠢᠭ
+k_agents-mail-label = Адрес эл. почты
 
-k_agents-phone-label = ᠤᠲᠠᠰᠤᠨ ᠨᠣᠮᠧᠷ
+k_agents-phone-label = Номер телефона
 
-k_agents-department-label = ᠰᠠᠯᠠᠭ۳ᠠ
+k_agents-department-label = департамент
 
-k_agents-country-label = ᠤᠯᠤᠰ
+k_agents-country-label = Страна
 
-k_agents-postal-code-label = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_agents-postal-code-label = Поштовый индекс
 
-k_agents-city-label = ᠬᠣᠲᠠ
+k_agents-city-label = Город
 
-k_agents-street-label = ᠵᠡᠭᠡᠯᠢ
+k_agents-street-label = улица
 
-k_agents-number-label = ᠲᠣᠭ۳ᠠ
+k_agents-number-label = Число
 
-k_agents-building-label = ᠪᠠᠷᠢᠯᠭ۳ᠠ
+k_agents-building-label = Зграда
 
-k_agents-autocomplete-you-hint = (ᠴᠢ)
+k_agents-autocomplete-you-hint = (ты)
 
-k_agents-autocomplete-already-added-hint = (ᠨᠢᠭᠡᠨᠲᠡ ᠨᠡᠮᠡᠵᠦ ᠠᠪᠤᠭᠰᠠᠨ ᠂ ᠵᠠᠰᠠᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠣᠣᠷᠠᠬᠢᠨ ۶ᠢ ᠦᠵᠡᠭᠡᠷᠡᠢ)
+k_agents-autocomplete-already-added-hint = (уже добавлено, см. ниже для редактирования)
 
-k_agents-role-selection-heading = ᠲᠣᠭᠲᠠᠭᠠᠭᠰᠠᠨ ᠡᠭᠦᠷᠭᠡ
+k_agents-role-selection-heading = Приданая роль(и)
 
-k_agents-custom-role-placeholder = ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠭᠦᠷᠭᠡ
+k_agents-custom-role-placeholder = Персонализованная роль
 
-k_agents-clear-button = ᠴᠡᠪᠡᠷ
+k_agents-clear-button = Чисто
 
-k_agents-update-button = ᠱᠢᠨᠡᠳᠭᠡᠬᠦ
+k_agents-update-button = Обновление
 
-k_agents-add-button = ᠨᠡᠮᠡᠬᠦ
+k_agents-add-button = Додай
 
-k_agents-role-default-rights-owner = ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠬᠥᠮᠦᠨ
+k_agents-role-default-rights-owner = Власник прав
 
-k_agents-role-default-contact-person = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ
+k_agents-role-default-contact-person = Персона, с которой можно связаться
 
-k_agent-list-rights-owner-heading = ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠬᠥᠮᠦᠨ：*
+k_agent-list-rights-owner-heading = Владелец прав:*
 
-k_agent-list-contact-person-heading = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ *
+k_agent-list-contact-person-heading = Контактная особа:*
 
 k_agent-list-custom-role-heading = { $role }:
 
-k_address-country-label = ᠤᠯᠤᠰ
+k_address-country-label = Страна
 
-k_address-country-placeholder = ᠤᠯᠤᠰ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_address-country-placeholder = Ввести страну
 
-k_address-postal-code-label = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_address-postal-code-label = Поштовый индекс
 
-k_address-postal-code-placeholder = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
+k_address-postal-code-placeholder = Введите почтовый индекс
 
-k_address-city-label = ᠬᠣᠲᠠ
+k_address-city-label = город
 
-k_address-city-placeholder = ᠬᠣᠲᠠ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_address-city-placeholder = Ввести город
 
-k_address-street-label = ᠵᠡᠭᠡᠯᠢ
+k_address-street-label = улица
 
-k_address-street-placeholder = ᠵᠡᠭᠡᠯᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_address-street-placeholder = Ввести улицу
 
-k_address-number-label = ᠲᠣᠭ۳ᠠ
+k_address-number-label = Число
 
-k_address-number-placeholder = ᠲᠣᠭᠠᠨ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_address-number-placeholder = Введіть число
 
-k_address-building-label = ᠪᠠᠷᠢᠯᠭ۳ᠠ
+k_address-building-label = Здание
 
-k_address-building-placeholder = ᠠᠰᠠᠷ ۶ᠲᠤ۱ ᠣᠷᠣᠨ۳ᠠ
+k_address-building-placeholder = Войдите в здание
 
-k_dimension-heading = ᠬᠡᠮᠵᠢᠶ۳ᠡ
+k_dimension-heading = Размер
 
-k_dimension-unit-description-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶ۰ᠢᠨ ᠳᠦᠷᠰᠦ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠰᠠᠭᠤᠷᠢᠨ ۶ᠤ۰ ᠥᠷᠭᠡᠨ)
+k_dimension-unit-description-label = Описание единицы (например, ширина основания)
 
-k_dimension-unit-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠪᠢᠴᠢᠬᠦ
+k_dimension-unit-description-placeholder = Введите описание
 
-k_dimension-unit-value-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶᠢᠨ ᠥᠷᠲᠡᠭ
+k_dimension-unit-value-label = Ціна за екземпляр
 
-k_dimension-unit-value-placeholder = ᠨᠣᠷᠮ۳ᠠ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
+k_dimension-unit-value-placeholder = Введите значение
 
-k_dimension-unit-type-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶᠢᠨ ᠬᠡᠯᠪᠡᠷᠢ
+k_dimension-unit-type-label = Тип единицы
 
-k_dimension-unit-type-placeholder = ᠲᠥᠷᠥᠯ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_dimension-unit-type-placeholder = Введите тип
 
-k_phys-obj-reference-object-heading = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
+k_phys-obj-reference-object-heading = Объект ссылки
 
-k_phys-obj-place-heading = ᠭᠠᠵᠠᠷ
+k_phys-obj-place-heading = место
 
-k_phys-obj-place-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_phys-obj-place-name-label = Имя
 
-k_phys-obj-place-name-placeholder = ᠨᠡᠷ۳ᠡ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_phys-obj-place-name-placeholder = Введите имя
 
-k_phys-obj-place-geopolitical-area-label = ᠭᠠᠵᠠᠷ ᠰᠡᠷᠭᠡᠶᠢᠯᠡᠯᠲᠡ ۶ᠶᠢᠨ ᠪᠠᠢᠷᠢ
+k_phys-obj-place-geopolitical-area-label = Геополитический регион
 
-k_phys-obj-place-geopolitical-area-placeholder = ᠭᠠᠵᠠᠷ ᠰᠡᠳᠦᠪᠲᠦ ᠪᠠᠢᠷᠢ ۶ᠶ۰ᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_phys-obj-place-geopolitical-area-placeholder = Ввести геополитический регион
 
-k_phys-obj-place-name-required = ᠭᠠᠵᠠᠷ ۶ᠤᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_phys-obj-place-name-required = Требуется название места.
 
-k_creation-heading = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
+k_creation-heading = Создание
 
-k_creation-technique-label = ᠮᠡᠷᠭᠡᠵᠢᠯ ᠨᠡᠮᠡᠬᠦ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ Laserscan ᠪᠤᠶᠤ Modelling)
+k_creation-technique-label = Додайте техніку (напр., Laserscan або Моделювання)
 
-k_creation-software-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠨᠡᠮᠡᠬᠦ
+k_creation-software-label = Додати програму
 
-k_creation-equipment-label = ᠲᠣᠨᠣᠭ ᠨᠡᠮᠡᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_creation-equipment-label = Додати обладнання
 
-k_creation-date-range-label = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠬᠤᠭᠤᠴᠠᠭᠠᠨ ۶ᠤ ᠬᠡᠪᠴᠢᠶ۳ᠡ ۶ᠶᠢ ᠨᠡᠮᠡᠵᠦ ᠃
+k_creation-date-range-label = Додати діапазон дати створення
 
-k_links-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠧᠲᠬᠣᠯᠪᠣᠭ۳ᠠ
+k_links-heading = Внешние ссылки
 
-k_links-description-label = ᠲᠣᠳᠣᠷᠬᠠᠶᠢᠯᠠᠯ
+k_links-description-label = Описание
 
-k_links-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠬᠡᠯᠡᠯᠭᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_links-description-placeholder = Введите описание
 
 k_links-url-label = URL
 
-k_links-url-placeholder = URL ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_links-url-placeholder = Ввести URL
 
-k_metadata-files-heading = ᠮᠧᠳᠠᠯ ᠰᠣᠯᠢᠭᠤᠷ ۶ᠤ۰ᠨ ᠫᠠᠢᠰᠠ
+k_metadata-files-heading = Файлы метаданных
 
-k_metadata-files-hint = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠮᠧᠳᠠᠯ ۶ᠤᠨ ᠰᠤᠷᠪᠤᠯᠵᠢ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠨᠡᠮᠡᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃ ᠡᠳᠡᠭᠡᠷ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠪᠠᠭᠤᠯᠭᠠᠨ ᠠᠪᠬᠤ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
+k_metadata-files-hint = Додайте зовнішні файли метаданих. Ці файли будуть доступні для завантаження.
 
-k_biblio-ref-heading = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
+k_biblio-ref-heading = Библиографические ссылки
 
-k_biblio-ref-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ
+k_biblio-ref-description-label = Описание
 
-k_biblio-ref-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠬᠡᠯᠡᠯᠭᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_biblio-ref-description-placeholder = Введите описание
 
-k_biblio-ref-reference-label = ᠰᠣᠩᠭᠣᠮᠠᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠭᠠᠷᠴᠠᠭ ᠂ ᠵᠣᠬᠢᠶᠠᠭᠴᠢ ᠂ ᠵᠢᠯ)
+k_biblio-ref-reference-label = Справка (например, называние, автор, год)
 
-k_biblio-ref-reference-placeholder = ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_biblio-ref-reference-placeholder = Ввести значение
 
-k_biblio-ref-clear-button = ᠴᠡᠪᠡᠷ
+k_biblio-ref-clear-button = Чисто
 
-k_biblio-ref-update-button = ᠱᠢᠨᠡᠳᠭᠡᠬᠦ
+k_biblio-ref-update-button = Обновление
 
-k_external-ids-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ
+k_external-ids-heading = Внешние идентификаторы
 
-k_external-ids-type-label = ᠲᠥᠷᠥᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ DOI)
+k_external-ids-type-label = Тип (напр., DOI)
 
-k_external-ids-type-placeholder = ᠲᠥᠷᠥᠯ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_external-ids-type-placeholder = Ввести тип
 
-k_external-ids-value-label = ᠥᠷᠲᠡᠭ
+k_external-ids-value-label = ценность
 
-k_external-ids-value-placeholder = ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_external-ids-value-placeholder = Введіть значення
 
-k_licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
+k_licence-heading = лицензия
 
-k_licence-attribution-label = ᠨᠥᠬᠥᠴᠡᠯ*
+k_licence-attribution-label = Атрибуция*
 
-k_licence-attribution-placeholder = ᠡᠭᠦᠰᠭᠡᠭᠴᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_licence-attribution-placeholder = Ввести создателя
 
-k_licence-info-heading = ᠮᠡᠳᠡᠭᠡ
+k_licence-info-heading = ИНФОРМАЦИЯ
 
-k_licence-info-message = ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠪᠥᠭᠡᠳ Creative-Commons ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠲᠡᠢ ᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳ۰ᠤ۱ ᠂ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠳ۰ᠦ۲ ᠥᠭᠡᠷᠡᠴᠢᠯᠡᠨ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠭᠰᠠᠨ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠪᠣᠯ ᠤᠸᠯ ᠵᠣᠬᠢᠶᠠᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠨᠡᠷ۳ᠡ ۶ᠶ۰ᠢ ᠬᠡᠯᠡᠵᠦ ᠥᠭᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
+k_licence-info-message = Контент, защищённый авторским правом или лицензированный по лицензии Creative Commons, требует указания имени оригинального автора, если лицензия не предусматривает иного.
 
-k_licence-info-more-information-link = ᠨᠡᠩ ᠣᠯᠠᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
+k_licence-info-more-information-link = Більше информации
 
-k_entity-download-dialog-licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠦ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
+k_entity-download-dialog-licence-heading = Информация об лицензировании
 
-k_entity-download-dialog-licence-learn-more = ᠨᠡᠩ ᠣᠯᠵᠤ ᠰᠤᠷᠴᠤ ᠃
+k_entity-download-dialog-licence-learn-more = Узнайте больше
 
-k_entity-download-dialog-downloads-heading = ᠨᠠᠭᠠᠵᠤ ᠠᠪᠬᠤ ۶ᠳ۰ᠤ۱ ᠪᠣᠯᠬᠤ
+k_entity-download-dialog-downloads-heading = Доступны загрузки
 
-k_entity-download-dialog-raw-files-heading = ᠰᠠᠶᠢᠨ ᠫᠠᠢᠰᠠ
+k_entity-download-dialog-raw-files-heading = Необработанные файлы
 
-k_entity-download-dialog-processed-files-heading = ᠰᠢᠶᠳᠪᠦᠷᠢᠯᠡᠭᠰᠡᠨ ᠫᠠᠶᠢᠰᠠ
+k_entity-download-dialog-processed-files-heading = Обработанные файлы
 
-k_entity-download-dialog-size-uncompressed = ᠲᠣᠪᠴᠢᠯᠠᠭᠰᠠᠨ ᠥᠬᠡᠶ ᠬᠡᠮᠵᠢᠶ۳ᠡ
+k_entity-download-dialog-size-uncompressed = Размер без сжатия
 
-k_entity-download-dialog-size-compressed = ᠲᠣᠪᠴᠢᠯᠠᠭᠰᠠᠨ ᠬᠡᠮᠵᠢᠶ۳ᠡ
+k_entity-download-dialog-size-compressed = Размер после сжатия
 
-k_entity-download-dialog-size-not-compressed = ᠪᠠᠰᠠ ᠲᠥᠪᠯᠡᠷᠡᠭᠦᠯᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ
+k_entity-download-dialog-size-not-compressed = Ещё не сжато
 
-k_entity-download-dialog-file-types = ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
+k_entity-download-dialog-file-types = Типы файлов
 
-k_entity-download-dialog-download-archive-button = ᠰᠠᠩᠬᠦᠷᠡᠭ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
+k_entity-download-dialog-download-archive-button = Скачать архив
 
-k_entity-download-dialog-prepare-archive-button = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ᠪᠡᠯᠡᠳᠬᠡᠨ۳ᠡ
+k_entity-download-dialog-prepare-archive-button = Подготовить архив
 
-k_entity-download-dialog-preparing-archive-button = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ᠪᠡᠯᠡᠳᠬᠡᠬᠦ
+k_entity-download-dialog-preparing-archive-button = Подготовка архива
 
-k_pagination-page = ᠬᠣᠭᠣᠯᠠ { $totalPages } ۶ᠶᠢᠨ ᠨᠢᠭᠤᠷ { $currentPage }
+k_pagination-page = Страница { $currentPage } из { $totalPages }
 
-k_pagination-results = ᠦᠷ۳ᠡ ᠲᠦᠩ { $fromItem } - { $toItem } ᠂ { $totalItems } ᠦᠷ۳ᠡ ᠲᠦᠩ
+k_pagination-results = Результаты { $fromItem } – { $toItem } из { $totalItems } результата
 
-k_annotate-heading = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯᠲᠠ ᠬᠢᠨ۳ᠡ
+k_annotate-heading = Примечать
 
-k_annotate-help-what-heading = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠭᠡᠳᠡᠭ ᠨᠢ ᠶᠠᠭᠤ ᠪᠣᠢ ?
+k_annotate-help-what-heading = Шэн юу анотаціон?
 
-k_annotate-help-what-text = ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠭᠡᠳᠡᠭ ᠨᠢ Kompakkt ᠳᠣᠲᠣᠷᠠᠬᠢ 3D ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠺᠠᠮᠧᠷ ᠢᠺ ۶ᠦᠨ ᠣᠨᠣᠪᠴᠢᠲᠠᠢ ᠲᠠᠯᠠᠪᠠᠢ ۶ᠶᠢᠨ ᠴᠡᠭ᠙ᠳᠡᠭᠡᠨ ۶ᠳᠦ ᠳᠦᠷᠰᠦᠯᠡᠨ ᠲᠠᠨᠢᠯᠴᠠᠭᠤᠯᠬᠤ ᠪᠤᠶᠤ ᠰᠣᠩᠭᠣᠬᠤ ᠠᠷᠭ۳ᠠ ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠵᠠᠯᠭᠠᠯᠲᠠ ۶ᠲᠠᠢ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠲᠦ ᠠᠳᠠᠯᠢ ᠪᠤᠰᠤ ᠣᠨᠣᠪᠴᠢᠲᠠᠢ ᠲᠠᠯᠠᠪᠠᠢ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠂ ᠡᠭᠦᠨ ۶ᠢᠶᠡᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ ᠰᠠᠭᠤᠵᠤ ᠦᠵᠡᠬᠦ ᠵᠢᠷᠤᠭ ۶ᠢ ᠪᠦᠲᠦᠭᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠲᠦ ᠪᠢᠴᠢᠮᠡᠯ ᠪᠢᠴᠢᠭ ᠂ ᠵᠢᠷᠤᠭ ᠂ AV ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ᠂ URL ᠪᠠ ᠡᠭᠦᠨ ۶ᠡᠴᠡ ᠭᠠᠳᠠᠨᠠᠬᠢ ᠪᠤᠰᠤᠳ ᠡᠳᠡᠭᠡᠷ ۶ᠢ ᠠᠭᠤᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠪᠦᠷᠢᠮᠦᠰᠦᠨ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠬᠤ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠨᠠᠭᠠᠯᠳᠤᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ ᠂ ᠡᠨᠡ ᠨᠢ ᠪᠤᠰᠤᠳ ᠬᠥᠮᠦᠨ ᠪᠦᠬᠦᠨ ۶ᠳᠦ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠬᠤᠪᠢ ۶ᠶᠢᠨ ᠨᠢᠭᠤᠴᠠ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠪᠣᠢ ᠪᠣᠯᠭᠠᠵᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠂ ᠨᠥᠬᠥᠴᠡᠯ ᠪᠦᠷᠢᠯᠳᠦᠭᠦᠯᠵᠦ ᠂ ᠲᠡᠭᠦᠨ ۶ᠦ ᠳᠣᠲᠣᠷ۳ᠠ ᠬᠠᠮᠢᠶᠠᠷᠴᠤ ᠪᠠᠢᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠨᠠᠭᠠᠳᠴᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠪᠤᠰᠤᠳ ᠬᠥᠮᠦᠰ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠴᠦ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠨᠠᠭᠠᠳᠴᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
+k_annotate-help-what-text = Аннотации — это мультимедийные контейнеры, которые позволяют добавлять описания или ссылки на точки в пространстве с выбранной точки зрения камеры к 3D-объектам в Kompakkt. Выбирая разные точки зрения для последовательных аннотаций, можно создать видеопрогулку. Аннотации могут содержать текст, изображения, аудио/видеоматериалы, URL-адреса и многое другое. Вы можете добавлять аннотации к собственным объектам с использованием стандартных аннотаций, видимых для всех остальных. Также можно создавать собственные приватные аннотации или аннотировать объекты других людей, создав коллекцию и затем добавляя аннотации к объектам, включённым в эту коллекцию.
 
-k_annotate-help-how-heading = Kompakkt ᠳᠣᠲᠣᠷ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠬᠡᠷᠬᠢᠨ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ ᠪᠣᠢ？
+k_annotate-help-how-heading = Как добавлять аннотации к объектам в Kompakkt?
 
-k_annotate-help-how-text = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠳᠣᠲᠣᠷ۳ᠠ 《Edit》 ᠮᠧᠳᠠᠯ ۶ᠢᠶᠠᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ 《Annotate》 ᠬᠡᠯᠪᠡᠷᠢᠲᠦ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠰᠠᠭᠤᠵᠤ ᠂ ᠡᠰᠡᠬᠦᠯ۳ᠡ 《Collection》 ᠨᠢᠭᠤᠷ ۶ᠤᠨ 《Edit》 ᠮᠧᠳᠠᠯ ۶ᠢᠶᠠᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ 《Annotate》 ᠬᠡᠯᠪᠡᠷᠢᠲᠦ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠰᠠᠭᠤᠵᠤ ᠪᠣᠳᠠᠲᠠᠶᠢᠯᠠᠬᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
+k_annotate-help-how-text = Вы можете начать добавлять аннотации к объектам, перейдя в режим Аннотация через меню «Редактировать» у самих объектов, или при доступе к режиму Аннотация из меню «Редактировать» на странице коллекции.
 
-k_annotate-help-demo-button = ᠬᠠᠷᠢᠯᠴᠠᠨ ᠬᠥᠳᠡᠯᠦᠯᠴᠡᠬᠦ ᠵᠢᠱ۱ᠢᠶ۳ᠡ
+k_annotate-help-demo-button = Интерактивная демонстрация
 
-k_annotate-annotations-heading = ᠲᠠᠨ ᠤ ᠱᠢᠭᠦᠮᠵᠢᠯᠡᠯ
+k_annotate-annotations-heading = Ваши примечания
 
-k_annotate-annotations-message = ᠲᠠ ᠳᠣᠣᠷᠠᠬᠢ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠪᠠ/ᠪᠤᠶᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶᠢᠨ ᠳᠣᠲᠣᠷ۳ᠠ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠭᠡᠵᠦ ᠥᠭᠴᠡᠢ ᠃
+k_annotate-annotations-message = Вы создали аннотации в следующих объектах и/или коллекциях:
 
-k_annotate-annotations-loading = ᠲᠠᠨ ᠤ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠪᠠ ᠬᠠᠮᠲᠤᠪᠦᠷᠢᠯᠡᠯᠲᠡᠺᠣᠳ۰ ۶ᠢ ᠰᠠ᠉ᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
+k_annotate-annotations-loading = Загружаются ваши объекты и коллекции...
 
-k_annotate-annotations-empty = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠮᠡᠯ ᠶᠠᠭᠤᠮ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃ ᠣᠳᠣᠬᠠᠨ ᠣᠷᠣᠰᠢᠵᠤ ᠪᠠᠶᠭ۳ᠠ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠪᠠ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠨ ۶ᠳᠦ ᠣᠷᠣᠵᠤ ᠂ ᠡᠰᠡᠬᠦᠯ۳ᠡ ᠱᠢᠨ۳ᠡ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠡᠭᠦᠳᠴᠦ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠮᠡᠯ ᠪᠠᠢᠭᠤᠯᠵᠤ ᠡᠬᠢᠯᠡᠭᠦᠯᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
+k_annotate-annotations-empty = У вас пока нет никаких аннотаций. Начните создавать аннотации, обратившись к существующим объектам и коллекциям или создав новые:
 
-k_annotate-manage-profile-button = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠬᠠᠮᠢᠶᠠᠷᠬᠤ
+k_annotate-manage-profile-button = Управление профилем
 
-k_annotate-account-loading = ᠲᠠᠨ ᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠰᠠ᠉ᠢᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
+k_annotate-account-loading = Загружаем вашу учётную запись...
 
-k_annotate-login-required-message = ᠲᠠᠨ ᠤ ᠨᠠᠷᠢᠨ ᠳᠠᠩᠰᠠᠯᠠᠯᠲᠠ ۶ᠶᠢ ᠦᠵᠡᠬᠦ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠡᠷᠬᠡᠪᠰᠢ ᠣᠷᠣᠵᠤ ᠨᠡᠷᠡᠢᠳᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
+k_annotate-login-required-message = Чтобы увидеть свои примечания, необходимо войти в систему.
 
-k_privacy-heading = ᠨᠢᠭᠤᠴᠠ ۶ᠶ۰ᠢ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ ᠲᠥᠷᠥᠯ ᠵᠦᠢᠯ
+k_privacy-heading = Политика конфиденциальности
 
-k_detail-page-last-edited-label = ᠬᠠᠮᠤᠭ ᠰᠡᠭᠦᠯᠴᠢ ۶ᠶ۰ᠢᠨ ᠵᠠᠰᠠᠯᠲᠠ
+k_detail-page-last-edited-label = Последнее редактирование
 
-k_detail-page-appears-in-heading = ᠢᠯᠡᠷᠡᠳᠡᠭ
+k_detail-page-appears-in-heading = Появляется в
 
-k_detail-page-appears-in-view-all = ᠪᠦᠬᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ({ $count })
+k_detail-page-appears-in-view-all = Просмотреть все ({ $count })
 
-k_detail-page-no-permission-message = ᠲᠠᠨ ۶ᠳᠤ ᠡᠨᠡ ᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ ᠃ ᠣᠷᠣᠵᠤ ᠦᠵᠡᠬᠦ ۶ᠶᠢ ᠭᠤᠶᠤᠴᠢᠯᠠᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠥᠮᠴᠢᠲᠡᠨ ۶ᠲᠡᠶ ᠬᠠᠷᠢᠯᠴᠠᠵᠤ ᠃
+k_detail-page-no-permission-message = У вас немает разрешения на просмотр этого объекта. Свяжитесь с владельцем, чтобы запросить доступ.
 
-k_general-heading = ᠨᠡᠢᠲᠡ ᠮᠡᠳᠡᠯᠭᠡ
+k_general-heading = Общая информация
 
-k_general-title-label = ᠨᠡᠷᠡᠢᠳᠦᠯ *
+k_general-title-label = Заголовок *
 
-k_general-title-placeholder = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_general-title-placeholder = Введите заголовок
 
-k_general-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ *
+k_general-description-label = Описание *
 
-k_general-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_general-description-placeholder = Введите описание
 
-k_general-collection-label = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
+k_general-collection-label = Колекція
 
-k_general-collection-placeholder = ᠬᠠᠮᠲᠤᠯᠢᠭ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_general-collection-placeholder = Ввести колекцию
 
-k_general-tags-label = ᠲᠡᠮᠳᠡᠭᠲᠦ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠤ۰ᠨ ᠲᠥᠷᠥᠯ ᠂ ᠰᠠᠯᠠᠭ۳ᠠ ᠮᠥᠴᠢᠷ ᠂ ... )
+k_general-tags-label = Теги (например, тип объекта, дисциплина,...)
 
-k_general-tags-placeholder = ᠱᠢᠨ۳ᠡ ᠪᠤᠶᠤ ᠣᠷᠣᠱᠢᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠲᠡᠮᠳᠡᠭ ᠨᠡᠮᠡᠨ۳ᠡ
+k_general-tags-placeholder = Додати нову або існуючу тег
 
-k_general-tags-hint = ᠣᠯᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ ۶ᠶᠢ ᠰᠠᠯᠭᠠᠬᠤ ۶ᠳᠤ ᠺᠣᠮᠫᠠᠨᠢ ᠪᠤᠶᠤ Enter/Return ᠳᠠᠷᠤᠭᠠᠷᠠᠢ
+k_general-tags-hint = Чтобы разделить несколько тегов, используйте запятую или Enter/Return.
 
-k_profile-page-loading-message = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠳᠣᠲᠣᠭᠠᠳᠤ ᠵᠠᠳᠠᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢ ᠰᠠ᠉ᠬᠤ ᠪᠣᠯᠤᠯ۳ᠠ...
+k_profile-page-loading-message = Загрузка данных профиля...
 
-k_profile-page-filters-active-tooltip = ᠲᠠ ᠫᠿᠸᠷᠲ۰ ᠢ ᠬᠡᠷᠡᠭᠵᠢᠭᠦᠯᠵᠦ ᠂ ᠨᠡᠭᠡᠭᠡᠨ ᠡᠷᠢᠬᠦ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_profile-page-filters-active-tooltip = Вы активировали фильтры, изменив результаты поиска
 
-k_profile-page-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
+k_profile-page-tab-objects = Объекты
 
-k_profile-page-tab-drafts = ᠬᠠᠭᠤᠯᠪᠤᠷᠢ
+k_profile-page-tab-drafts = Наброски
 
-k_profile-page-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
+k_profile-page-tab-collections = Колекції
 
-k_profile-compilations-edit-collection-button = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_profile-compilations-edit-collection-button = Редагувати колекцію
 
-k_profile-compilations-remove-objects-button = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
+k_profile-compilations-remove-objects-button = Удалить объекты
 
-k_profile-compilations-empty-no-match = ᠲᠠᠨ ᠤ ᠫᠿᠶᠢᠯᠢ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ ۶ᠳᠤ ᠨᠡᠶᠢᠴᠡᠬᠦ ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶᠢᠯᠠᠯ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
+k_profile-compilations-empty-no-match = Не найдено никаких коллекций, соответствующих критериям фильтрации.
 
-k_profile-compilations-empty-none = ᠲᠠᠨ ᠳᠡᠮᠡᠶ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠮᠥᠷᠲᠡᠭᠡᠨ ᠪᠤᠰᠤᠳ ۶ᠤᠨ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠣᠷᠣᠯᠴᠠᠵᠤ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ
+k_profile-compilations-empty-none = У вас нет никаких коллекций, и вы не участвуете в чужих коллекциях.
 
-k_profile-entities-empty-no-match = ᠲᠠᠨ ᠤ ᠫᠿᠶᠢᠯᠢ ᠪᠠᠷᠢ᠚ᠳᠦᠯᠭᠠᠷᠭᠠᠭᠰᠠᠨ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ ۶ᠳᠤ ᠨᠡᠶᠢᠴᠡᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
+k_profile-entities-empty-no-match = Не найдено объектов, соответствующих критериям фильтрации.
 
-k_profile-entities-empty-none = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠶᠠᠭᠤᠮ۳ᠠ ᠦᠭᠡᠢ ᠪᠠᠢᠨ۳ᠠ
+k_profile-entities-empty-none = У вас пока нет объектов.
 
-k_profile-entities-continue-upload-button = ᠳᠠᠬᠢᠨ ᠰᠠᠪᠠᠯᠠᠵᠤ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ
+k_profile-entities-continue-upload-button = Продолжить загрузку
 
-k_profile-entities-edit-viewer-settings-button = 3D ᠳᠦᠷᠰᠦ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢ ᠵᠠᠰᠠᠬᠤ
+k_profile-entities-edit-viewer-settings-button = Изменить настройки 3D
 
-k_profile-entities-edit-metadata-button = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_profile-entities-edit-metadata-button = Редагувати метадані
 
-k_profile-page-header-edit-button = ᠵᠠᠰᠠᠬᠤ
+k_profile-page-header-edit-button = Редагувати
 
-k_profile-public-view-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
+k_profile-public-view-tab-objects = Объекты
 
-k_profile-public-view-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
+k_profile-public-view-tab-collections = Колекції
 
-k_profile-public-view-filters-active = ᠲᠠ ᠫᠿᠸᠷᠲ۰ ᠢ ᠬᠡᠷᠡᠭᠵᠢᠭᠦᠯᠵᠦ ᠂ ᠨᠡᠩᠵᠢᠯᠲᠡ ۶ᠶᠢᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_profile-public-view-filters-active = Вы активировали фильтры, изменив результаты поиска
 
-k_profile-public-view-objects-empty = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠥᠬᠡᠢ
+k_profile-public-view-objects-empty = Пока нет опубликованных объектов
 
-k_profile-public-view-collections-empty = ᠬᠡᠪᠯᠡᠭᠰᠡᠨ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠲᠦ ᠪᠣᠳᠠᠰ ᠥᠬᠡᠢ
+k_profile-public-view-collections-empty = Поки що немає опублікованих збірок
 
-k_navbar-history-tooltip = ᠲᠠᠨ ᠤ ᠲᠡᠦᠬᠡ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
+k_navbar-history-tooltip = Просмотреть историю.
 
-k_navbar-history-view-object-tooltip = ᠡᠳ۰ ᠰᠣᠯᠢᠬᠤ ᠃
+k_navbar-history-view-object-tooltip = Просмотр объекта.
 
-k_navbar-history-view-collection-tooltip = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ ۶ᠶ۰ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠃
+k_navbar-history-view-collection-tooltip = Просмотр компиляции.
 
-k_navbar-profile-image-alt = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤᠨ ᠰᠡᠢᠯᠦᠮᠡᠯ
+k_navbar-profile-image-alt = Изображение профиля
 
-k_navbar-profile-type-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ ۶ᠶᠢᠨ ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_navbar-profile-type-user = Профиль пользователя
 
-k_navbar-profile-type-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢᠨ ᠲᠣᠪᠴᠢ
+k_navbar-profile-type-organization = Организационный профиль
 
-k_navbar-profile-view-button = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ
+k_navbar-profile-view-button = Просмотр профиля
 
-k_navbar-other-profiles-heading = ᠲᠠᠨ ᠤ ᠪᠤᠰᠤᠳ ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_navbar-other-profiles-heading = Ваши другие профили
 
-k_navbar-create-organization-button = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠪᠠᠢᠭᠤᠯᠬᠤ
+k_navbar-create-organization-button = Создать профиль организации
 
-k_admin-page-title = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠵᠠᠰᠠᠭᠵᠠᠬᠢᠷᠭᠠᠨ
+k_admin-page-title = Администрирование пользователей
 
-k_admin-page-description = ᠡᠨᠡ ᠬᠠᠭᠤᠳᠠᠰᠤ ᠨᠢ ᠲᠠᠨ ۶ᠢ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠬᠠᠮᠢᠶᠠᠷᠬᠤ ۶ᠶᠢ ᠪᠡᠶᠡᠯᠡᠭᠦᠯᠳᠡᠭ ᠃ ᠲᠠ ᠪᠦᠬᠦ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠣᠯᠵᠤ ᠦᠵᠡᠵᠦ ᠂ ᠲᠡᠳᠡᠨ ᠣᠨ ᠡᠭᠦᠷᠭᠡ ۶ᠶᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠵᠤ ᠂ ᠲᠡᠳᠡᠨ ᠣᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠪᠠ ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶᠢᠯᠠᠯᠲᠠ ۶ᠶᠢ ᠣᠯᠵᠤ ᠦᠵᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
+k_admin-page-description = Эта страница позволяет управлять пользователями. Вы можете видеть всех пользователей, менять их роли, а также просматривать их объекты и коллекции.
 
-k_admin-page-search-hint = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ ᠂ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷ۳ᠡ ᠪᠤᠶᠤ ᠰᠦᠯᠵᠢᠶ۳ᠡ ۶ᠪᠡᠷ ᠫ�íᠰᠲ۰ ᠧᠷᠯᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠣᠣᠷᠠᠬᠢ ᠡᠷᠢᠯᠲᠡ ۶ᠶ۰ᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠥᠭᠭᠦᠨ۳ᠡ ᠃
+k_admin-page-search-hint = Используйте поиск ниже, чтобы отфильтровать по полному имени пользователя, логину или электронной почте.
 
-k_admin-page-filter-users-placeholder = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠱᠢᠭᠱᠢᠨ۳ᠡ
+k_admin-page-filter-users-placeholder = Фільтрувати користувачів
 
-k_admin-page-role-filter-all = ᠪᠦᠬᠦ ᠡᠭᠦᠷᠭᠡ
+k_admin-page-role-filter-all = Все роли
 
-k_admin-page-role-filter-admin = ᠵᠠᠰᠠᠭᠴᠢ
+k_admin-page-role-filter-admin = Администратор
 
-k_admin-page-role-filter-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ
+k_admin-page-role-filter-user = пользователь
 
-k_admin-page-role-filter-upload-requested = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠭᠤᠶᠤᠴᠢᠯᠠᠪᠠ
+k_admin-page-role-filter-upload-requested = Запрошується завантаження
 
-k_admin-page-role-filter-uploader = ᠳᠡᠯᠭᠡᠨ ᠰᠠᠩᠭᠠᠬᠤ ᠬᠥᠮᠦᠨ
+k_admin-page-role-filter-uploader = Аплодатор
 
-k_admin-page-column-full-name = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ
+k_admin-page-column-full-name = Полное имя
 
-k_admin-page-column-full-name-sort = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_admin-page-column-full-name-sort = Сортировка по полному имени
 
-k_admin-page-column-username = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_admin-page-column-username = Имя пользователя
 
-k_admin-page-column-username-sort = ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_admin-page-column-username-sort = Сортировка по имени пользователя
 
-k_admin-page-column-mail = ᠰᠢᠸᠳᠠᠨ
+k_admin-page-column-mail = Пошта
 
-k_admin-page-column-mail-sort = ᠰᠢᠸᠳᠠᠨ ۶ᠢᠶᠠᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_admin-page-column-mail-sort = Сортировка по почте
 
-k_admin-page-column-role = ᠡᠭᠦᠷᠭᠡ
+k_admin-page-column-role = Роль
 
-k_admin-page-column-role-sort = ᠡᠭᠦᠷᠭᠡ ᠪᠠᠢᠷᠢ ᠪᠠᠷᠢᠮᠲᠠᠯᠠᠨ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_admin-page-column-role-sort = Сортировка по роли
 
-k_admin-page-column-created-at = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠨᠢ
+k_admin-page-column-created-at = Создано в
 
-k_admin-page-column-created-at-sort = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠴᠠᠭ ᠪᠠᠷᠢᠮᠲᠠ ᠶᠣᠰᠣᠭᠠᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
+k_admin-page-column-created-at-sort = Сортировка по дате создания
 
-k_admin-page-column-actions = ᠠᠵᠢᠯᠯᠠᠭ۳ᠠ
+k_admin-page-column-actions = Действия
 
-k_admin-page-show-details-button = ᠨᠠᠷᠢᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠦᠵᠡᠭᠦᠯᠬᠦ
+k_admin-page-show-details-button = Покажи детали
 
-k_admin-page-user-heading = { $name } ᠲᠤᠬᠠᠢ ᠮᠡᠳᠡᠭᠡ ᠵᠢᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-user-heading = Показ информации о { $name }
 
-k_admin-page-full-name-value = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ : { $value }
+k_admin-page-full-name-value = Полное имя: { $value }
 
-k_admin-page-username-value = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ ᠨᠡᠷᠡᠢᠳᠦᠯ : { $value }
+k_admin-page-username-value = Псевдоним: { $value }
 
-k_admin-page-mail-value = ᠰᠢᠸᠳᠠᠨ ᠄ { $value }
+k_admin-page-mail-value = Почта: { $value }
 
 k_admin-page-id-value = ID: { $value }
 
-k_admin-page-role-value = ᠡᠭᠦᠷᠭᠡ ᠄ { $value }
+k_admin-page-role-value = Роль: { $value }
 
-k_admin-page-role-option-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ
+k_admin-page-role-option-user = потребитель
 
-k_admin-page-role-option-uploader = ᠳᠡᠭᠡᠭᠱᠢ ᠲᠠᠲᠠᠬᠤ ᠬᠥᠮᠦᠨ
+k_admin-page-role-option-uploader = Аплодер
 
-k_admin-page-change-role-button = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠡᠭᠡᠯᠵᠢ ۶ᠶ۰ᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠬᠤ
+k_admin-page-change-role-button = Изменить роль пользователя
 
-k_admin-page-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
+k_admin-page-tab-objects = Объекты
 
-k_admin-page-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
+k_admin-page-tab-collections = Колекції
 
-k_admin-page-tab-tags = ᠲᠡᠮᠳᠡᠭᠲᠦ
+k_admin-page-tab-tags = Теги
 
-k_admin-page-tab-persons = ᠬᠥᠮᠦᠰ
+k_admin-page-tab-persons = лица
 
-k_admin-page-tab-institutions = ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
+k_admin-page-tab-institutions = Институции
 
-k_admin-page-tab-annotations = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
+k_admin-page-tab-annotations = Примечания
 
-k_admin-page-tab-metadata = ᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
+k_admin-page-tab-metadata = Метаданные
 
-k_admin-page-objects-count = { $count } ᠡᠳ۰ ᠰᠣᠨᠢᠷᠬᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-objects-count = Показано { $count } объектов
 
-k_admin-page-collections-count = { $count } ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-collections-count = Показано { $count } колекций
 
-k_admin-page-tags-count = { $count } ᠲᠡᠮᠳᠡᠭ ۶ᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-tags-count = Показываются теги { $count }
 
-k_admin-page-persons-count = { $count } ᠬᠥᠮᠦᠨ ᠨᠡᠢᠲᠡᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-persons-count = Показано { $count } человека
 
-k_admin-page-institutions-count = { $count } ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢ ۶ᠶᠢ ᠨᠡᠢᠲᠡᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-institutions-count = Показано { $count } учреждений
 
-k_admin-page-annotations-count = { $count } ᠨᠣᠮᠧᠷᠲᠦ ᠢᠯᠡᠷᠬᠡᠶᠢᠯᠡᠯᠲᠡ ۶ᠶᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
+k_admin-page-annotations-count = Показ үчэн { $count } аннотаций
 
-k_admin-page-metadata-count = { $count } ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶᠢᠨ ᠨᠣᠷᠮ۳ᠠ ۶ᠶᠢ ᠨᠠᠶᠢᠷᠠᠭᠤᠯᠵᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ
+k_admin-page-metadata-count = Показано { $count } записей метаданных
 
-k_admin-page-title-value = ᠭᠠᠷᠴᠠᠭ ᠄ { $value }
+k_admin-page-title-value = Заголовок: { $value }
 
-k_admin-page-type-value = ᠲᠥᠷᠥᠯ ᠄ { $value }
+k_admin-page-type-value = Тип: { $value }
 
-k_admin-page-finished-yes = ᠳᠠᠭᠤᠰᠴᠠᠢ ᠄ ᠲᠡᠶᠢᠮᠦ
+k_admin-page-finished-yes = Завершено: Да
 
-k_admin-page-finished-no = ᠳᠠᠭᠤᠰᠴᠠᠢ ᠄ ᠥᠬᠡᠶ
+k_admin-page-finished-no = Завершено: Нет
 
-k_admin-page-online-yes = ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠄ ᠲᠡᠢ
+k_admin-page-online-yes = Онлайн: Да
 
-k_admin-page-online-no = ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠄ ᠥᠬᠡᠢ
+k_admin-page-online-no = Онлайн: Не
 
-k_admin-page-description-value = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠄ { $value }
+k_admin-page-description-value = Описание: { $value }
 
-k_admin-page-compilation-entity-count = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠲᠣᠭᠠᠨ : { $count }
+k_admin-page-compilation-entity-count = # объектов: { $count }
 
-k_admin-page-compilation-annotation-count = # ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠲᠣᠭ۳ᠠ : { $count }
+k_admin-page-compilation-annotation-count = # кількість приміток: { $count }
 
-k_admin-page-tag-value = ᠥᠷᠲᠡᠭ: { $value }
+k_admin-page-tag-value = Значение: { $value }
 
-k_admin-page-person-name-value = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠄ { $prename } { $name }
+k_admin-page-person-name-value = Имя: { $prename } { $name }
 
-k_admin-page-name-value = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠄ { $value }
+k_admin-page-name-value = Имя: { $value }
 
-k_admin-page-university-value = ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ : { $value }
+k_admin-page-university-value = Университет: { $value }
 
-k_admin-page-target-object-value = ᠬᠠᠷᠠᠯᠲᠠ ᠡᠳ۰ ᠄ { $value }
+k_admin-page-target-object-value = Целевой объект: { $value }
 
-k_admin-page-target-collection-value = ᠬᠠᠷᠠᠯᠲᠠᠲᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ : { $value }
+k_admin-page-target-collection-value = Целевой набор: { $value }
 
-k_admin-page-validated-yes = ᠬᠦᠴᠦᠨ ᠬᠢᠨᠠᠭᠰᠠᠨ ᠄ ᠲᠡᠢ
+k_admin-page-validated-yes = Подтверждено: Да
 
-k_admin-page-validated-no = ᠬᠦᠴᠦᠨ ᠬᠦᠢ ᠪᠣᠯᠤᠭᠰᠠᠨ ᠄ ᠥᠬᠡᠢ
+k_admin-page-validated-no = Подтверждено: Нет
 
-k_admin-page-ranking-value = ᠰᠠᠮᠪᠠᠷᠢ ᠄ { $value }
+k_admin-page-ranking-value = Рейтинг: { $value }
 
-k_admin-page-digest-heading = ᠱᠢᠩᠭᠡᠭᠡᠯᠲᠡ
+k_admin-page-digest-heading = Печенье
 
-k_admin-page-digest-hint = ᠰᠠᠨᠠᠭᠤᠯᠤᠮᠵᠢ ᠄ ᠠᠩᠬᠠᠳᠠᠭᠴᠢ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ۰ 2019 ᠣᠨ ۶ᠤ۰ ᠨᠠᠢ۲ᠮᠠᠳᠤᠭᠠᠷ ᠰᠠᠷ۳ᠠ ۶ᠠ۰ᠴᠠ ᠡᠬᠢᠯᠡᠨ ᠳᠡᠮᠵᠢᠵᠡᠢ ᠃
+k_admin-page-digest-hint = Совет: Первые объекты были загружены с августа 2019 года.
 
-k_admin-page-digest-year-label = ᠵᠢᠯ
+k_admin-page-digest-year-label = Год
 
-k_admin-page-digest-month-label = ᠰᠠᠷ۳ᠠ
+k_admin-page-digest-month-label = Місяць
 
-k_admin-page-digest-only-finished = ᠵᠥᠪᠬᠡᠨ ᠳᠠᠭᠤᠰᠤᠭᠰᠠᠨ ۶ᠢ ᠨᠢ ᠬᠠᠷᠠᠭᠤᠯᠬᠤ ᠃
+k_admin-page-digest-only-finished = Только готово
 
-k_admin-page-digest-only-offline = ᠵᠥᠪᠬᠡᠨ ᠰᠦᠯᠵᠢᠶᠡᠨ ۶ᠡᠴᠡ ᠭᠠᠳᠠᠭᠰᠠᠨ ۶ᠢ ᠬᠠᠷᠠᠭᠤᠯᠬᠤ ᠃
+k_admin-page-digest-only-offline = Только офлайн
 
-k_admin-page-digest-no-creator = ᠡᠭᠦᠰᠭᠡᠨ ᠪᠠᠢᠭᠤᠯᠤᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠮᠡᠳᠡᠭᠡ ᠦᠭᠡᠢ
+k_admin-page-digest-no-creator = Информации об авторе нет
 
-k_admin-page-digest-empty = ᠬᠡᠷᠡᠭ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ
+k_admin-page-digest-empty = Жодних сутностей
 
-k_news-dialog-title-edit = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_news-dialog-title-edit = Редагувати новину
 
-k_news-dialog-title-create = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ ᠡᠭᠦᠳᠬᠦ
+k_news-dialog-title-create = Создать новость
 
-k_news-dialog-form-title-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_news-dialog-form-title-label = Заголовок
 
-k_news-dialog-form-title-placeholder = ᠰᠣᠨᠢᠨ ۶ᠤ ᠭᠠᠷᠴᠠᠭ
+k_news-dialog-form-title-placeholder = Заголовок новости
 
-k_news-dialog-form-content-label = ᠠᠭᠤᠯᠠᠨ۳ᠠ
+k_news-dialog-form-content-label = Содержимое
 
-k_news-dialog-form-content-placeholder = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡᠨ ۶ᠦ ᠠᠭᠤᠯᠠᠨ۳ᠠ (ᠬᠠᠮᠤᠭ ᠣᠷᠬᠢ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ { $maxLength } ᠦᠰᠦᠭ)
+k_news-dialog-form-content-placeholder = Текст новости (максимум { $maxLength } символов)
 
-k_news-dialog-form-link-label = ᠨᠣᠴᠣᠭᠠᠬᠤ ᠣᠷᠣᠨ
+k_news-dialog-form-link-label = Ссылка
 
-k_news-dialog-form-image-label = ᠵᠢᠷᠤᠭ
+k_news-dialog-form-image-label = Изображение
 
-k_news-dialog-form-image-placeholder = ᠵᠢᠷᠤᠭ ۶ᠤᠨ URL ᠪᠤᠶᠤ ᠫᠠᠷᠺ ᠰᠠᠪᠠᠯᠠᠬᠤ
+k_news-dialog-form-image-placeholder = URL-ий хамар цахилцоо нь ороогоон цахилцоо.
 
-k_news-dialog-form-image-clear-tooltip = ᠲᠣᠳᠣᠷᠬᠠᠢ ᠵᠢᠷᠤᠭ
+k_news-dialog-form-image-clear-tooltip = Чистое изображение
 
-k_news-dialog-form-date-label = ᠡᠳᠦᠷᠬᠤᠭᠤᠴᠠᠭ۳ᠠ
+k_news-dialog-form-date-label = Дата
 
-k_news-dialog-form-date-placeholder = ᠰᠣᠨᠢᠨ ۶ᠤ ᠬᠤᠭᠤᠴᠠᠭ۳ᠠ
+k_news-dialog-form-date-placeholder = Дата новин
 
-k_news-dialog-form-published-label = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ
+k_news-dialog-form-published-label = Опубликовано
 
-k_news-dialog-preview-heading = ᠰᠢᠭᠤᠳ ᠨᠡᠪᠲᠡᠷᠡᠭᠦᠯᠬᠦ
+k_news-dialog-preview-heading = Предварительный просмотр в реальном времени
 
-k_auth-dialog-username-label = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_auth-dialog-username-label = Имя пользователя
 
-k_auth-dialog-password-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
+k_auth-dialog-password-label = Пароль
 
-k_auth-dialog-forgot-username-link = ᠨᠡᠷ۳ᠡ ᠲᠣᠭᠲᠠᠭᠠᠬᠤ ۶ᠶᠢ ᠮᠠᠷᠲᠠᠯᠠᠵᠠᠢ?
+k_auth-dialog-forgot-username-link = Забыли логин?
 
-k_auth-dialog-forgot-password-link = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠢ ᠪᠣᠯᠤᠯ۳ᠠ ᠤᠤ ?
+k_auth-dialog-forgot-password-link = Забыли пароль?
 
-k_auth-dialog-no-account-hint = ᠳᠠᠩᠰᠠ ᠦᠭᠡᠢ ᠤᠤ ?
+k_auth-dialog-no-account-hint = У вас нет учётной записи?
 
-k_auth-dialog-or-label = ᠡᠰᠡᠬᠦᠯ۳ᠡ
+k_auth-dialog-or-label = или
 
-k_auth-dialog-username-required = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
+k_auth-dialog-username-required = Требуется логин.
 
-k_auth-dialog-password-required = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠦᠭᠡᠢ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ
+k_auth-dialog-password-required = Требуется пароль.
 
-k_auth-dialog-error-invalid-credentials = ᠬᠦᠴᠦᠨ ᠥᠬᠡᠢ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠪᠤᠶᠤ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
+k_auth-dialog-error-invalid-credentials = Неверное имя пользователя или пароль
 
-k_manage-ownership-title = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ
+k_manage-ownership-title = Власничество
 
-k_manage-ownership-multi-objects-count = { $count } ᠡᠳ۰ᠪᠣᠳ
+k_manage-ownership-multi-objects-count = { $count } объектов
 
-k_manage-ownership-multi-collections-count = { $count } ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
+k_manage-ownership-multi-collections-count = { $count } колекції
 
-k_manage-ownership-warning-heading = ᠰᠡᠷᠡᠮᠵᠢᠯᠡᠭᠦᠯᠬᠦ ᠮᠡᠳᠡᠭᠡ
+k_manage-ownership-warning-heading = Предупреждение
 
-k_manage-ownership-warning-message = ᠬᠡᠷᠪᠡ ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠪᠡᠨ ᠥᠭᠡᠷ۳ᠡ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠳᠠᠭᠠᠭᠰᠠᠨ ᠪᠣᠯ ᠬᠠᠰᠤᠬᠤ ᠪᠠ ᠥᠮᠴᠢᠲᠡᠨ ۶ᠢ۰ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠬᠤ ᠱᠢᠭᠰᠡᠨ ᠪᠣᠢ ᠪᠦᠬᠦᠢ ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶ۰ᠢ ᠠᠯᠳᠠᠨ۳ᠠ ᠃
+k_manage-ownership-warning-message = Если вы перенесете владение на другой профиль, вы потеряете все права владельца, такие как удаление и изменение владельца.
 
-k_manage-ownership-transfer-heading = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶᠢ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ ᠄
+k_manage-ownership-transfer-heading = Передать право собственности на:
 
-k_manage-ownership-profile-search-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠡᠷᠢᠬᠦ
+k_manage-ownership-profile-search-label = Поиск профиля
 
-k_manage-ownership-profiles-loading = ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠡᠷᠢᠬᠦ ...
+k_manage-ownership-profiles-loading = Поиск профиля...
 
-k_manage-ownership-empty = ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠬᠤ ᠲᠣᠭ۳ᠠ ᠪᠠᠷᠢᠮᠲᠠ ᠦᠭᠡᠢ
+k_manage-ownership-empty = Данные отсутствуют
 
-k_manage-ownership-profile-image-alt = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠵᠢᠷᠤᠭ
+k_manage-ownership-profile-image-alt = Изображение профиля
 
-k_manage-ownership-open-profile-tooltip = ᠱᠢᠨ۳ᠡ ᠳᠡᠪᠲᠡᠷ ۶ᠲᠦ۲ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ۰ ᠨᠡᠭᠡᠭᠡᠨ ᠃
+k_manage-ownership-open-profile-tooltip = Открыть профиль в новой вкладке
 
-k_manage-ownership-no-description = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠥᠬᠡᠢ
+k_manage-ownership-no-description = Жодного опису
 
-k_manage-ownership-transfer-button = ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ
+k_manage-ownership-transfer-button = Перевод
 
-k_manage-ownership-profile-type-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_manage-ownership-profile-type-user = Профиль пользователя
 
-k_manage-ownership-profile-type-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ
+k_manage-ownership-profile-type-organization = Организация
 
-k_manage-ownership-profile-option-user = { $name } (ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ ᠫᠷᠤᠭ۲ᠷᠠᠮ)
+k_manage-ownership-profile-option-user = { $name } (Профиль пользователя)
 
-k_manage-ownership-profile-option-organization = { $name } (ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ)
+k_manage-ownership-profile-option-organization = { $name } (Организация)
 
-k_manage-ownership-validate-login-message = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶ۰ᠢ ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ ۶ᠡᠴᠡ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠲᠠᠭᠠᠯᠲᠠ ۶ᠶ۰ᠢ ᠬᠦᠴᠦᠨ ᠪᠣᠯᠭᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_manage-ownership-validate-login-message = Подтвердите вход, прежде чем передавать право собственности
 
-k_visibility-and-access-validate-login-message = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ ۶ᠠ۰ᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠵᠤ ᠲᠣᠭᠲᠠᠬᠤ ۶ᠶ۰ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠬᠦ
+k_visibility-and-access-validate-login-message = Подтвердите вход перед сохранением
 
-k_admin-page-validate-login-message = ᠵᠠᠰᠠᠭ ᠴᠢᠨ ۶ᠤ ᠰᠠᠨᠠᠯ ᠵᠥᠪᠯᠡᠯᠭᠡ ۶ᠶᠢ ᠬᠦᠯᠢᠶᠡᠬᠦ ۶ᠡᠴᠡ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠠᠴᠠᠨ ᠣᠷᠣᠬᠤ ۶ᠶᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ
+k_admin-page-validate-login-message = Подтвердите вход, прежде чем получить данные администратора
 
-k_profile-compilations-validate-login-delete-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠵᠤ ᠰᠢᠯᠭᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ : { $name }
+k_profile-compilations-validate-login-delete-message = Подтвердите вход перед удалением: { $name }
 
-k_profile-compilations-validate-login-delete-many-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠ۰ᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠠᠴᠠᠬᠤ ۶ᠶ۰ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
+k_profile-compilations-validate-login-delete-many-message = Подтвердите вход перед удалением.
 
-k_profile-entities-validate-login-delete-message = { $name } ۶ᠶᠢ ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠭᠰᠠᠨ ۶ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ
+k_profile-entities-validate-login-delete-message = Подтвердите вход, прежде чем удалять { $name }
 
-k_profile-entities-validate-login-delete-many-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠭᠰᠠᠨ ۶ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
+k_profile-entities-validate-login-delete-many-message = Подтвердите вход перед удалением.
 
-k_create-or-edit-compilation-title-edit = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_create-or-edit-compilation-title-edit = Редагувати колекцію
 
-k_create-or-edit-compilation-title-create = ᠱᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡ ᠡᠭᠦᠳᠬᠦ
+k_create-or-edit-compilation-title-create = Создать новый сборник
 
-k_create-or-edit-compilation-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
+k_create-or-edit-compilation-name-label = Имя
 
-k_create-or-edit-compilation-name-placeholder = … ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶ
+k_create-or-edit-compilation-name-placeholder = Сборник …
 
-k_create-or-edit-compilation-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ
+k_create-or-edit-compilation-description-label = Описание
 
-k_create-or-edit-compilation-description-placeholder = ᠡᠨᠡ ᠬᠠᠮᠲᠤᠯᠢᠭ …
+k_create-or-edit-compilation-description-placeholder = Этот сборник …
 
-k_create-new-entity-title-edit = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_create-new-entity-title-edit = Редагувати метадані
 
-k_create-new-entity-title-create = ᠱᠢᠨ۳ᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ
+k_create-new-entity-title-create = Новый объект
 
-k_create-new-entity-step-upload = ᠳᠡᠭᠡᠭᠱᠢ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ
+k_create-new-entity-step-upload = Загрузка
 
-k_create-new-entity-step-settings = ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ
+k_create-new-entity-step-settings = Настройки
 
-k_create-new-entity-step-metadata = ᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
+k_create-new-entity-step-metadata = Метаданные
 
-k_create-new-entity-step-visibility = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
+k_create-new-entity-step-visibility = Видимость и доступ
 
-k_create-new-entity-tab-upload = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠳᠡᠯᠭᠡᠨ ᠰᠠ᠉ᠵᠢᠪᠠ
+k_create-new-entity-tab-upload = Загрузить файл(ы) или папку
 
-k_create-new-entity-tab-external = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠰᠦᠯᠵᠢᠶ۳ᠡ
+k_create-new-entity-tab-external = Внешний сервер
 
-k_create-new-entity-tab-sketchfab = Sketchfab (Beta) ۶ᠡᠴᠡ ᠭᠠᠷᠭᠠᠬᠤ
+k_create-new-entity-tab-sketchfab = Импорт из Sketchfab (Beta)
 
-k_create-new-entity-upload-reset-button = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠰᠢᠨᠡᠳᠬᠡᠬᠦ
+k_create-new-entity-upload-reset-button = Сброс загрузки
 
-k_create-new-entity-upload-begin-button = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠡᠬᠢᠯᠡᠭᠦᠯᠬᠦ
+k_create-new-entity-upload-begin-button = Начать загрузку
 
-k_create-new-entity-external-intro-message = ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠭᠡᠵᠦ ᠰᠠᠨᠠᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠮᠣᠳᠧᠯ ᠨᠢᠭᠡᠨᠲᠡ ᠥᠭᠡᠷ۳ᠡ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠺᠣᠮᠫᠠᠨᠢᠲᠤ ᠳᠡᠭᠡᠷ۳ᠡ ᠰᠠᠭᠤᠵᠤ ᠪᠠᠢᠪᠠᠯ ᠂ ᠪᠣᠳᠠᠲᠠᠢ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠲᠡᠨᠳᠡ ᠦᠯᠡᠳᠡᠭᠡᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠢ ᠪᠣᠯ ᠂ ᠡᠨᠳᠡ ᠭᠠᠳᠠᠨᠠᠬᠢ URL ᠨᠢᠭᠡ ᠪᠠᠢᠭᠤᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
+k_create-new-entity-external-intro-message = Если модель, которую вы хотите использовать, уже размещена на другом сервере, и вы хотите сохранить сам файл там, вы можете указать здесь внешний URL.
 
-k_create-new-entity-external-unavailable-message = ᠲᠤᠰᠬᠠᠶ ᠵᠢᠭᠠᠯᠲᠠ ᠭᠠᠷᠭᠠᠭᠰᠠᠨ URL ᠳᠡᠭᠡᠷ۳ᠡ ᠮᠣᠳᠧᠯ ᠨᠢ ᠶᠠᠮᠠᠷ ᠰᠢᠯᠲᠠᠭ ۶ᠠᠴᠠ ᠪᠣᠯᠵᠤ ᠲᠦᠷ ᠴᠠᠭ ۶ᠢᠶᠠᠷ ᠪᠤᠶᠤ ᠡᠭᠦᠷᠢᠳᠡ ᠬᠥᠳᠡᠯᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ ᠪᠣᠯ ᠂ ᠲᠠ ᠲᠡᠭᠦᠨ ۶ᠢ ᠮᠠᠨ ۶ᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ ᠪᠠᠭᠠᠵᠢᠮᠧᠬᠠᠨᠢᠭ ۶ᠲᠤ ᠨᠡᠭᠡᠭᠡᠵᠦ ᠴᠢᠳᠠᠬᠤ ᠥᠬᠡᠶ ᠭᠡᠵᠦ ᠣᠶᠢᠵᠢᠨ ᠃
+k_create-new-entity-external-unavailable-message = Обратите внимание, что если модель по тем или иным причинам временно или навсегда недоступна по указанному URL, вы не сможете открыть её в нашем просмотрщике.
 
-k_create-new-entity-external-file-types-message = ᠨᠡᠢᠯᠡᠮᠡᠯ ᠴᠢᠨᠠᠷ ۶ᠤ۰ᠨ ᠱᠢᠯᠲᠠᠭᠠᠨ ۶ᠠ۰ᠴᠠ ᠪᠣᠯᠵᠤ ᠂ ᠭᠠᠳᠠᠨᠠᠬᠢ ᠮᠣᠳᠧᠯᠲᠣᠭ۳ᠠ ۶ᠶ۰ᠢ ᠳᠣᠣᠷᠠᠬᠢ ᠫᠠᠢᠰᠠ ᠵᠦᠢᠯ ۶ᠦ۰ᠳ ۶ᠲᠦ۲ ᠬᠢᠵᠠᠭᠠᠷᠯᠠᠨ۳ᠠ ᠃
+k_create-new-entity-external-file-types-message = По причинам совместимости внешние модели ограничиваются следующими типами файлов:
 
 k_create-new-entity-url-label = URL
 
-k_create-new-entity-external-continue-button = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠫᠠᠢᠰᠠ ۶ᠶᠢ ᠦᠷᠭᠦᠯᠵᠢᠯᠡᠨ ᠬᠡᠷᠡᠭᠯᠡᠨ۳ᠡ
+k_create-new-entity-external-continue-button = Продолжите использовать внешний файл
 
-k_create-new-entity-sketchfab-token-hint = ᠲᠠ ᠲᠤᠰ ᠲᠠᠸᠠᠷ ۶ᠢ ᠰᠧᠺᠧ ᠹᠠᠪ ᠬᠠᠮᠢᠶᠠᠷᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠢᠭᠤᠷ ᠳᠡᠭᠡᠷ۳ᠡ ᠡᠷᠢᠵᠦ ᠣᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ :
+k_create-new-entity-sketchfab-token-hint = Вы можете найти свой токен на странице настроек Sketchfab:
 
-k_create-new-entity-sketchfab-token-label = ᠲᠠᠰᠤᠭ
+k_create-new-entity-sketchfab-token-label = Токен
 
-k_create-new-entity-sketchfab-preview-label = ᠨᠠᠷᠢᠨ ᠵᠢᠭᠰᠠᠨ ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ
+k_create-new-entity-sketchfab-preview-label = Предварительный просмотр деталей
 
-k_create-new-entity-sketchfab-thumbnail-alt = Sketchfab ᠮ᠋ᠢᠺ ۶ᠤᠨ ᠪᠢᠴᠢᠭᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
+k_create-new-entity-sketchfab-thumbnail-alt = Урезок модели из Sketchfab
 
-k_create-new-entity-sketchfab-licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
+k_create-new-entity-sketchfab-licence-heading = лицензия
 
-k_create-new-entity-sketchfab-licence-unknown = Kompakkt ᠳᠣᠲᠣᠷ۳ᠠ ᠵᠣᠬᠢᠴᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ
+k_create-new-entity-sketchfab-licence-unknown = В Kompakkt немає еквівалентної ліцензії
 
-k_create-new-entity-sketchfab-licence-missing = ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠥᠭᠭᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ
+k_create-new-entity-sketchfab-licence-missing = Дозволу не надано
 
-k_create-new-entity-sketchfab-downloadable-heading = ᠪᠠᠭᠤᠯᠭᠠᠵᠤ ᠠᠪᠴᠢᠷᠠᠵᠤ ᠪᠣᠯᠬᠤ
+k_create-new-entity-sketchfab-downloadable-heading = Можно скачать
 
-k_create-new-entity-sketchfab-downloadable-yes = ᠵᠠ
+k_create-new-entity-sketchfab-downloadable-yes = Да
 
-k_create-new-entity-sketchfab-downloadable-no = ᠥᠬᠡᠢ
+k_create-new-entity-sketchfab-downloadable-no = Нээ
 
-k_create-new-entity-sketchfab-downloadable-hint = ᠡᠨᠡ ᠮᠣᠳᠧᠯ ۶ᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠂ ᠲᠠᠨ ᠦᠰ ᠺᠧ Sketchfab ᠳᠡᠭᠡᠷᠡᠬᠢ ᠲᠤᠰᠬᠠᠶᠢᠯᠠᠨ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢ ᠵᠠᠰᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠂ ᠬᠤᠪᠢᠷᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠥᠯᠥᠭᠡ ᠭᠠᠷᠬᠤ ۶ᠳᠤ 24 ᠴᠠᠭ ᠬᠡᠲᠦᠷᠡᠬᠦ ᠮᠠᠭᠠᠳ ᠃
+k_create-new-entity-sketchfab-downloadable-hint = Чтобы импортировать эту модель, необходимо изменить настройки загрузки в Sketchfab; для того чтобы изменения вступили в силу, может потребоваться до 24 часов.
 
-k_create-new-entity-sketchfab-preview-empty = ᠬᠦᠴᠦᠨᠲᠡᠢ Sketchfab ᠮ᠋ᠣ ᠺ ۶ᠤᠨ URL ᠪᠠ ᠲᠠᠨ ᠤ ᠲᠩᠷᠢ ᠣᠯᠭᠣᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
+k_create-new-entity-sketchfab-preview-empty = Введите действительный URL модели Sketchfab и свой токен.
 
-k_create-new-entity-sketchfab-import-button = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ Sketchfab ᠮᠾᠧᠲ۰ᠧᠷ ۶ᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
+k_create-new-entity-sketchfab-import-button = Импортировать выбранный модель Sketchfab
 
-k_create-new-entity-metadata-errors-tooltip-show = ᠠᠯᠳᠠᠭ۳ᠠ ۶ᠶ۰ᠢ ᠦᠵᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ ᠬᠢ᠃
+k_create-new-entity-metadata-errors-tooltip-show = Нажмите, чтобы показать ошибки
 
 k_create-new-entity-metadata-errors-count = { $count ->
-        [one] { $count } ᠭᠡᠮ ᠣᠯᠵᠠᠶ
-        *[other] { $count } ᠠᠯᠳᠠᠭ۳ᠠ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ
+        [one] { $count } Обнаружена ошибка
+        *[other] Обнаружено { $count } ошибок
     }
 
-k_create-new-entity-metadata-errors-tooltip-jump = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠡᠰᠡᠭ ۶ᠲᠦ۲ ᠱᠢᠯᠵᠢᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ ᠬᠢᠭᠡᠷᠡᠢ
+k_create-new-entity-metadata-errors-tooltip-jump = Нажмите, чтобы перейти к соответствующему разделу
 
-k_create-new-entity-login-required-message = ᠵᠥᠪᠬᠡᠨ ᠳᠠᠩᠰᠠᠯᠠᠭᠰᠠᠨ Kompakkt ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠲᠦ۲ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃
+k_create-new-entity-login-required-message = Только для залогинённых пользователей Kompakkt.
 
-k_create-new-entity-external-url-protocol = ᠰᠤᠷᠪᠤᠯᠵᠢ ᠨᠢ https:// ᠪᠣᠯᠤᠨ ᠡᠬᠢᠯᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ᠃
+k_create-new-entity-external-url-protocol = Источник должен начинаться с https://
 
-k_create-new-entity-external-url-extension = ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠨᠥᠬᠥᠴᠡᠯ ۶ᠢ۰ ᠳᠡᠮᠵᠢᠬᠦ ᠦᠭᠡᠢ ᠃ URL ᠨᠢ ᠴᠡᠪᠡᠷ ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠨᠥᠬᠥᠴᠡᠯ ۶ᠲᠡᠢ ᠪᠠᠢᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠂ ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠄ https://example.com/public/model.glb
+k_create-new-entity-external-url-extension = Расширение файла не поддерживается. URL должен содержать корректное расширение файла, например: https://example.com/public/model.glb
 
-k_create-new-entity-sketchfab-token-required = Token ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_create-new-entity-sketchfab-token-required = Требуется токен.
 
-k_create-new-entity-sketchfab-token-length = Token ᠨᠢ 32 ᠭᠧᠷᠭᠠᠷ ᠺᠣᠳ۰ ᠪᠠᠢᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_create-new-entity-sketchfab-token-length = Токен должен состоять из 32 шестнадцатеричных символов
 
-k_create-new-entity-sketchfab-url-required = Model URL ᠨᠢ ᠴᠢᠬᠤᠯᠠ ᠪᠠᠢᠳᠠᠭ
+k_create-new-entity-sketchfab-url-required = Требуется URL модели.
 
-k_create-new-entity-sketchfab-url-protocol = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ URL ᠨᠢ https:// ᠪᠠᠷ ᠡᠬᠢᠯᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ
+k_create-new-entity-sketchfab-url-protocol = URL моделі должен начинаться с https://
 
-k_create-new-entity-sketchfab-url-pattern = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ URL ᠨᠢ ᠵᠠᠪᠠᠯ Sketchfab ۶ᠡᠴᠡ ᠢᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ : https://sketchfab.com/...
+k_create-new-entity-sketchfab-url-pattern = URL модели должен быть с Sketchfab: https://sketchfab.com/...
 
-k_create-new-entity-metadata-plugin-error-kind = Plugin ᠭᠡᠮ
+k_create-new-entity-metadata-plugin-error-kind = Ошибка плагина
 
-k_create-new-entity-metadata-plugin-error-message = ᠮᠧᠳᠠᠯ ۶ᠤ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢᠨ ᠬᠦᠰᠦᠨᠦᠭᠲᠦ ۶ᠶ۰ᠢ ᠨᠡᠮᠡᠯᠲᠡ ᠫᠷᠣᠭᠷᠠᠮ ۶ᠢ۰ᠶ۰ᠠᠷ ᠵᠠᠰᠠᠵᠤ ᠂ ᠲᠤᠰ ᠨᠡᠮᠡᠯᠲᠡ ᠫᠷᠣᠭᠷᠠᠮ ᠣᠳᠣᠬᠠᠨ ۶ᠤ۰ ᠮᠧᠳᠠᠯ ۶ᠤ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠬᠦᠴᠦᠨ ᠥᠬᠡᠢ ᠪᠣᠯᠭᠠᠵᠠᠢ ᠃ ᠠᠯᠢᠪᠠ ᠰᠠᠮᠪᠠᠷ۳ᠠ ۶ᠶ۰ᠢ ᠭᠠᠷᠴᠤ ᠭᠠᠷᠭᠠᠨ ᠪᠠᠢᠴᠠᠭᠠᠵᠤ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
+k_create-new-entity-metadata-plugin-error-message = Форма метаданных была изменена плагином, и плагин отметил текущие метаданные как недействительные. Пожалуйста, вручную проверьте все вкладки.
 
-k_create-new-entity-confirm-close-title-upload = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠵᠣᠭᠰᠣᠭᠠᠷᠠᠢ
+k_create-new-entity-confirm-close-title-upload = Закрыть загрузку
 
-k_create-new-entity-confirm-close-title-metadata = Metadata ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠬᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ۰ ᠬᠠᠭᠠᠬᠤ
+k_create-new-entity-confirm-close-title-metadata = Закрыть редактор метаданных
 
-k_create-new-entity-confirm-close-message-upload = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠪᠢᠲᠡᠭᠦᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠶ ᠤᠤ ?
+k_create-new-entity-confirm-close-message-upload = Хочете завершити загрузку?
 
-k_create-new-entity-confirm-close-message-metadata = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶᠢᠨ ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠭᠴᠢ ۶ᠶᠢ ᠬᠠᠭᠠᠬᠤ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠶ ᠤᠤ ?
+k_create-new-entity-confirm-close-message-metadata = Хотите закрыть редактор метаданных?
 
-k_embed-object-dialog-title = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠢ ᠨᠠᠭᠠᠯᠳᠤᠭᠤᠯᠬᠤ
+k_embed-object-dialog-title = Встроить этот объект
 
-k_embed-object-dialog-copy-embed-button = ᠬᠠᠭᠤᠯᠬᠤ
+k_embed-object-dialog-copy-embed-button = Копируйте
 
-k_embed-object-dialog-copy-link-button = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠣᠣᠷᠠᠭ ۶ᠢ۰ ᠨ᠕ᠬᠡᠵᠦ ᠰᠠᠭᠤᠵᠤ ᠃
+k_embed-object-dialog-copy-link-button = Копируйте ссылку на модель
 
-k_compilation-detail-info-heading = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
+k_compilation-detail-info-heading = Информация о сборе
 
-k_compilation-detail-types-message = ᠳᠣᠣᠷᠠᠬᠢ ᠲᠥᠷᠥᠯᠵᠦᠢᠯᠡᠴᠢᠯᠡᠭᠡᠨ ۶ᠳᠦ { $count } ᠡᠳ۰ ᠪᠠᠢᠨ۳ᠠ：
+k_compilation-detail-types-message = Содержит { $count } объектов следующих типов:
 
-k_compilation-detail-type-image-tooltip = ᠵᠢᠷᠤᠭ
+k_compilation-detail-type-image-tooltip = Изображения
 
-k_compilation-detail-type-model-tooltip = 3D ᠮᠣᠳᠧᠯᠲᠤ ᠵᠢᠷᠤᠭ
+k_compilation-detail-type-model-tooltip = 3D модели
 
-k_compilation-detail-type-audio-tooltip = ᠳᠠᠭᠤ ᠫᠠᠢᠰᠠ
+k_compilation-detail-type-audio-tooltip = Файлы аудио
 
-k_compilation-detail-type-video-tooltip = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ ۶ᠶᠢᠨ ᠫᠠᠢᠰᠠ
+k_compilation-detail-type-video-tooltip = Файлы видео
 
-k_compilation-detail-annotations-label = ᠨᠡᠢᠲᠡ ᠱᠢᠭᠦᠮᠵᠢᠯᠡᠯ
+k_compilation-detail-annotations-label = Всего аннотаций
 
-k_compilation-detail-objects-heading = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠡᠳ۰ᠪᠣᠳᠠᠰ
+k_compilation-detail-objects-heading = Объекты коллекции
 
-k_compilation-detail-objects-label = ᠡᠨᠡ ᠬᠦ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶᠢᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠄
+k_compilation-detail-objects-label = Объекты в этой коллекции:
 
-k_visibility-and-access-title = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
+k_visibility-and-access-title = Видимость и доступ
 
-k_visibility-and-access-count-objects = { $count } ᠡᠳ۰ᠪᠣᠳ
+k_visibility-and-access-count-objects = { $count } объектов
 
-k_visibility-and-access-count-collections = { $count } ᠬᠠᠮᠰᠠᠯᠲᠠᠳ
+k_visibility-and-access-count-collections = { $count } колекции
 
-k_visibility-and-access-publish-label = Kompakkt ᠳᠡᠭᠡᠷ۳ᠡ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ
+k_visibility-and-access-publish-label = Опубликуйте в Kompakkt
 
-k_visibility-and-access-download-label = ᠪᠠᠭᠤᠯᠭᠠᠬᠤᠨᠢ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠨ۳ᠡ
+k_visibility-and-access-download-label = Разрешить загрузку
 
-k_visibility-and-access-empty-collection-message = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ᠨᠢ ᠬᠣᠭᠣᠰᠣᠨ ᠪᠠᠢᠵᠤ ᠂ ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠪᠣᠳᠠᠰ ᠠᠭᠤᠯᠬᠤ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠪᠤᠰᠤᠳ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠲᠦ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠥᠬᠡᠢ ᠃
+k_visibility-and-access-empty-collection-message = Этот сборник пуст и не будет виден другим пользователям, пока в нем не появится хотя бы один объект.
 
-k_visibility-and-access-access-heading = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ
+k_visibility-and-access-access-heading = Доступ для пользователей
 
-k_visibility-and-access-add-person-placeholder = ᠬᠥᠮᠦᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ
+k_visibility-and-access-add-person-placeholder = Додати осіб
 
-k_visibility-and-access-accounts-loading = ᠳᠠᠩᠰᠠᠨ ᠡᠷᠦᠬᠡ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
+k_visibility-and-access-accounts-loading = Загружаються счёты...
 
-k_visibility-and-access-member-role-owner = ᠥᠮᠴᠢᠲᠡᠨ
+k_visibility-and-access-member-role-owner = власник
 
-k_visibility-and-access-member-role-mixed = ᠬᠣᠯᠢᠮᠠᠭ ᠡᠭᠦᠷᠭᠡ
+k_visibility-and-access-member-role-mixed = Смешанные роли
 
-k_visibility-and-access-member-role-editor = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠴᠢ
+k_visibility-and-access-member-role-editor = Редактор
 
-k_visibility-and-access-member-role-viewer = ᠦᠵᠡᠭᠴᠢ
+k_visibility-and-access-member-role-viewer = зритель
 
-k_detail-entity-reference-object-heading = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
+k_detail-entity-reference-object-heading = Объект-ориентир
 
-k_detail-entity-dimensions-heading = ᠬᠡᠮᠵᠢᠶ۳ᠡ
+k_detail-entity-dimensions-heading = Размеры
 
-k_detail-entity-location-heading = ᠪᠠᠢᠷᠢ
+k_detail-entity-location-heading = Местоположение
 
-k_detail-entity-persons-institutions-heading = ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
+k_detail-entity-persons-institutions-heading = Люди та учреждения
 
-k_detail-entity-external-identifiers-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ
+k_detail-entity-external-identifiers-heading = Внешние идентификаторы
 
-k_detail-entity-external-links-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠧᠲ
+k_detail-entity-external-links-heading = Внешние ссылки
 
-k_detail-entity-biblio-refs-heading = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
+k_detail-entity-biblio-refs-heading = Библиографические ссылки
 
-k_detail-entity-attached-files-heading = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠫᠠᠷᠺ
+k_detail-entity-attached-files-heading = Приложенные файлы
 
-k_detail-entity-licence-heading = ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ
+k_detail-entity-licence-heading = лицензия
 
-k_detail-entity-attribution-label = ᠨᠥᠬᠥᠴᠡᠯ ᠥᠭᠴᠦᠨ ᠄ { $name }
+k_detail-entity-attribution-label = Автор: { $name }
 
-k_detail-entity-related-persons-institutions-heading = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
+k_detail-entity-related-persons-institutions-heading = Связанные лица и учреждения
 
-k_detail-entity-creation-heading = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
+k_detail-entity-creation-heading = Создание
 
-k_detail-entity-creation-technique-label = ᠮᠡᠷᠭᠡᠵᠢᠯ
+k_detail-entity-creation-technique-label = Техника
 
-k_detail-entity-creation-program-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ
+k_detail-entity-creation-program-label = Програма
 
-k_detail-entity-creation-equipment-label = ᠲᠣᠨᠣᠭ
+k_detail-entity-creation-equipment-label = Оборудование
 
-k_detail-entity-creation-date-label = ᠡᠳᠦᠷ
+k_detail-entity-creation-date-label = Дата
 
-k_actionbar-publish-tooltip-published = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠃ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ᠥᠬᠡᠢ ᠪᠣᠯᠭᠠᠬᠤ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠯᠠᠨ ᠱᠢᠪᠬᠠᠵᠤ !
+k_actionbar-publish-tooltip-published = Опубликовано. Нажмите, чтобы отменить публикацию!
 
-k_actionbar-publish-tooltip-unpublished = ᠨᠡᠢᠲᠡ ۶ᠳ۰ᠦ۲ ᠵᠠᠳᠠᠷᠠᠭᠤᠯᠬᠤ ᠦᠭᠡᠢ ᠃ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ !
+k_actionbar-publish-tooltip-unpublished = Не публично. Нажмите, чтобы опубликовать!
 
-k_actionbar-publish-button-updating = ᠰᠢᠨᠡᠳᠬᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ...
+k_actionbar-publish-button-updating = Обновление...
 
-k_actionbar-publish-button-unpublish = ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ᠥᠬᠡᠢ
+k_actionbar-publish-button-unpublish = Удалить публикацию
 
-k_actionbar-publish-button-publish = ᠨᠡᠢᠲᠡᠯᠡᠭᠦᠯᠬᠦ !
+k_actionbar-publish-button-publish = Опубликуйте!
 
-k_actionbar-switch-button-show-object = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠢ ᠦᠵᠡᠭᠦᠯᠬᠦ
+k_actionbar-switch-button-show-object = Покажи объект
 
-k_actionbar-switch-button-show-collection = ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠨᠡᠪᠲᠡᠷᠡᠭᠦᠯᠬᠦ
+k_actionbar-switch-button-show-collection = Покажи колекцию
 
-k_actionbar-annotate-tooltip-not-allowed = ᠲᠠ ᠣᠳᠣ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠭᠠᠶ ᠪᠢᠴᠢᠵᠦ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ ᠃
+k_actionbar-annotate-tooltip-not-allowed = Вам не разрешено делать примечания сейчас.
 
-k_actionbar-edit-tooltip-entity = ᠡᠨᠡ ᠬᠦ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠦᠨ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ᠂ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ᠪᠤᠶᠤ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ۶ᠢ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
+k_actionbar-edit-tooltip-entity = Наладьте настройки просмотра, метаданные или видимость этого объекта.
 
-k_actionbar-edit-tooltip-compilation = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠤᠨ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ۶ᠢ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
+k_actionbar-edit-tooltip-compilation = Наладьте видимость этого сборника.
 
-k_actionbar-remove-objects-tooltip-allowed = ᠬᠠᠮᠲᠤᠪᠠᠷ ᠣᠷᠣᠱᠢᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ۰ ᠠᠷᠢᠯᠭᠠᠬᠤ
+k_actionbar-remove-objects-tooltip-allowed = Удалить объекты из коллекции
 
-k_actionbar-remove-objects-tooltip-denied = ᠲᠠᠨ ۶ᠳᠤ ᠡᠨᠡ ᠬᠦ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠠᠴᠠ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ ᠃
+k_actionbar-remove-objects-tooltip-denied = У вас немает разрешения на удаление объектов из этой коллекции.
 
-k_actionbar-quick-add-tooltip = ᠡᠨᠡ ᠡᠳ۰ᠬᠦᠷᠢ ۶ᠶᠢ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠭᠡᠷᠡᠢ
+k_actionbar-quick-add-tooltip = Используйте этот объект в коллекции
 
-k_actionbar-used-in-collections-tooltip-empty = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠢ ᠶᠠᠮᠠᠷᠪᠠ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃
+k_actionbar-used-in-collections-tooltip-empty = Этот объект не используется ни в одном сборнике.
 
-k_actionbar-used-in-collections-tooltip-explore = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠲᠡᠢ ᠬᠠᠮᠰᠠᠭᠰᠠᠨ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠨ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
+k_actionbar-used-in-collections-tooltip-explore = Исследуйте коллекции, содержащие этот объект.
 
-k_actionbar-download-tooltip-unavailable = ᠪᠠᠭᠤᠯᠭᠠᠬᠤ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ
+k_actionbar-download-tooltip-unavailable = Загрузка недоступна
 
-k_actionbar-download-model-button = ᠮᠣᠳᠧᠯ ۶ᠢ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
+k_actionbar-download-model-button = Скачать модель
 
-k_actionbar-download-metadata-button = Metadata ᠨᠢ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
+k_actionbar-download-metadata-button = Скачать метаданные
 
-k_actionbar-embed-model-button = ᠮᠣᠳᠧᠯ ᠨᠥᠬᠥᠪᠥᠷᠢᠯᠡᠬᠦ
+k_actionbar-embed-model-button = Встроить модель
 
-k_actionbar-embed-collection-button = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ
+k_actionbar-embed-collection-button = Встроить коллекцию
 
-k_actionbar-cite-tooltip-coming-soon = ᠤᠳᠠᠯ ᠦᠭᠡᠢ ᠬᠦᠷᠴᠦ ᠢᠷᠡᠨ۳ᠡ
+k_actionbar-cite-tooltip-coming-soon = Скоро будет
 
-k_actionbar-cite-button = ᠭᠠᠷᠭᠠᠬᠤ
+k_actionbar-cite-button = Цитата
 
-k_actionbar-used-in-collections-view-tooltip = ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ
+k_actionbar-used-in-collections-view-tooltip = Просмотр коллекции
 
-k_actionbar-used-in-collections-annotated-recently-tooltip = ᠣᠳᠣᠬᠠᠨ ۶ᠤ ᠡᠳᠡᠭᠡᠷ ᠡᠬᠦ ᠡᠳ۰ ᠨᠢ ᠣᠢᠷ۳ᠠ ۶ᠳᠤ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠲᠡᠮᠳᠡᠭᠯᠡᠭᠰᠡᠨ ᠪᠠᠢᠨ۳ᠠ
+k_actionbar-used-in-collections-annotated-recently-tooltip = Текущий объект недавно был прокомментирован в этой коллекции.
 
-k_actionbar-used-in-collections-annotated-tooltip = ᠣᠳᠣᠬᠠᠨ ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠨᠢ ᠡᠨᠡ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠲᠡᠮᠳᠡᠭᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
+k_actionbar-used-in-collections-annotated-tooltip = Текущий объект отмечен в этом сборнике.
 
-k_actionbar-edit-menu-viewer-settings-button = 3D ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_actionbar-edit-menu-viewer-settings-button = Изменить настройки 3D
 
-k_actionbar-edit-menu-metadata-button = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
+k_actionbar-edit-menu-metadata-button = Редагувати метадані
 
-k_actionbar-info-object-count = { $count } ᠡᠳ۰ᠪᠣᠳ
+k_actionbar-info-object-count = { $count } объектов
 
-k_actionbar-info-creator-label = ᠡᠭᠦᠰᠭᠡᠭᠴᠢ: { $name }
+k_actionbar-info-creator-label = Творец: { $name }
 
 k_add-to-compilation-changelog-added-new = { $count ->
-        [one] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠨ ۶ᠳᠦ ᠨᠡᠮᠡᠪᠡ { $name }
-        *[other] { $count } ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠱᠢᠨ۳ᠡ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳ۰ᠤ۱ ᠨᠡᠮᠡᠵᠡᠢ { $name }
+        [one] { $count } объект добавлен в новый коллекцию { $name }
+        *[other] { $count } объектов добавлено в новый сборник { $name }
     }
 
 k_add-to-compilation-changelog-added = { $count ->
-        [one] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠪᠣᠯ ᠵᠤ { $name } ᠳᠠᠭᠠᠯᠳᠤᠭᠤᠯᠪᠠ
-        *[other] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠢ { $name } ᠳᠤᠮᠳᠠ ᠨᠡᠮᠡᠵᠡᠢ
+        [one] Объект { $count } добавлен в { $name }.
+        *[other] { $count } объектов добавлено в { $name }
     }
 
-k_add-to-compilation-changelog-no-changes = { $name } ᠳᠤᠮᠳᠠ ᠶᠠᠮᠠᠷᠪᠠ ᠬᠤᠪᠢᠷᠠᠯᠲᠠ ᠬᠢᠯᠭᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
+k_add-to-compilation-changelog-no-changes = В { $name } никаких изменений не внесено.
 
-k_add-to-compilation-collections-heading = ᠲᠠᠨ ᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠᠺᠣᠮᠢᠰ
+k_add-to-compilation-collections-heading = Ваши коллекции
 
-k_add-to-compilation-search-placeholder = ᠬᠠᠮᠰᠠᠯᠴᠢᠳ ۶ᠢ ᠡᠷᠢᠬᠦ
+k_add-to-compilation-search-placeholder = Поиск коллекций
 
-k_add-to-compilation-collections-empty = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠶᠠᠮᠠᠷᠪᠠ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃
+k_add-to-compilation-collections-empty = У вас пока нет никаких коллекций.
 
-k_add-to-compilation-collections-no-match = ᠬᠤᠷᠢᠶᠠᠩᠭᠤ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ᠃
+k_add-to-compilation-collections-no-match = Не найдено никаких коллекций.
 
-k_add-to-compilation-new-collection-button = ᠱᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡ
+k_add-to-compilation-new-collection-button = Новая коллекция
 
-k_add-to-compilation-tooltip-all-in-collection = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠪᠦᠬᠦ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ
+k_add-to-compilation-tooltip-all-in-collection = Все выбранные объекты уже находятся в этом сборнике.
 
-k_add-to-compilation-tooltip-some-in-collection = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠵᠠᠷᠢᠮ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠦᠯᠡᠳᠡᠭᠡᠭᠰᠡᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ ᠃
+k_add-to-compilation-tooltip-some-in-collection = Некоторые выбранные объекты уже находятся в этой коллекции. При их выборе будут добавлены оставшиеся объекты.
 
-k_add-to-compilation-tooltip-none-in-collection = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯᠲᠤ ᠳᠣᠲᠣᠷ۳ᠠ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠪᠦᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ ᠃
+k_add-to-compilation-tooltip-none-in-collection = В этом сборнике нет выбранных объектов. При его выборе будут добавлены все выбранные объекты.
 
-k_add-to-compilation-tooltip-no-objects-selected = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ
+k_add-to-compilation-tooltip-no-objects-selected = Не выбрано никаких объектов
 
-k_add-to-compilation-tooltip-object-in-collection = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯᠲᠠᠮᠧᠷᠢᠺᠠ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ
+k_add-to-compilation-tooltip-object-in-collection = Этот объект уже находится в этой коллекции.
 
-k_add-to-compilation-tooltip-object-not-in-collection = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠯ ᠨᠢ ᠡᠨᠡ ᠬᠠᠮᠲᠤᠷᠠᠯᠲᠠ ۶ᠳᠤ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠲᠡᠭᠦᠨ ۶ᠢ ᠨᠡᠮᠡᠬᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
+k_add-to-compilation-tooltip-object-not-in-collection = Этот объект отсутствует в этой коллекции. Его выбор добавит его.
 
-k_upload-compatibility-directories-hint = ᠨᠣᠮᠧᠷ᠄ ᠲᠠᠨ ᠤ ᠨᠣᠮᠧᠷᠲᠦ ᠬᠡᠷᠡᠭᠰᠡᠯ ᠨᠢ ᠳᠠᠩᠰᠠᠡᠪᠬᠡᠮᠡᠯ ᠰᠠᠲᠤᠯᠵᠤ ᠳᠡᠪᠱᠢᠭᠦᠯᠬᠦ ۶ᠶ۰ᠢ ᠳᠡᠮᠵᠢᠬᠦ ᠥᠬᠡᠢ ᠃
+k_upload-compatibility-directories-hint = Примечание: ваш браузер не поддерживает загрузку каталогов.
 
-k_upload-compatibility-technologies-hint = Kompakkt (ᠪᠣᠯᠤᠨ ᠲᠠ ᠰᠠᠪᠠᠭᠰᠠᠨ ᠠᠭᠤᠯᠭ۳ᠠ) ᠨᠢ ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ ᠸᠧᠢᠪᠦᠸᠧ ᠰᠢᠨᠵᠢᠯᠡᠭᠡ ᠮᠡᠷᠭᠡᠵᠢᠯᠳᠡᠭᠡᠷ۳ᠡ ᠬᠠᠮᠤᠭ ᠰᠠᠶᠢᠨ ᠠᠵᠢᠯᠯᠠᠳᠠᠭ
+k_upload-compatibility-technologies-hint = Kompakkt (и контент, который вы хотите загрузить), наилучшим образом работает с самыми современными веб-технологиями.
 
-k_upload-compatibility-browser-hint = ᠨᠠᠢᠳᠠᠯᠴᠠᠵᠤ ᠂ ᠥᠭᠡᠷ۳ᠡ ᠨᠣᠮᠧᠷᠲᠦ ᠬᠤᠯᠠᠭᠠᠢᠴᠢ ۶ᠶᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠣᠶᠢᠵᠢᠨ !
+k_upload-compatibility-browser-hint = Пожалуйста, рассмотрите возможность перейти на другой браузер!
 
-k_upload-hints-recommended-types-heading = ᠰᠠᠨᠠᠭᠤᠯᠬᠤ ᠫᠠᠶᠢᠰᠠ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
+k_upload-hints-recommended-types-heading = Рекомендуемые типы файлов
 
-k_upload-hints-also-supported-label = ᠪᠠᠰᠠ ᠳᠡᠮᠵᠢᠨ۳ᠡ ᠄
+k_upload-hints-also-supported-label = Также поддерживается:
 
-k_upload-hints-file-too-large-hint = ᠲᠠᠨ ᠤ ᠫᠠᠶᠢᠰᠠ ᠳᠡᠩᠳᠡᠭᠦᠦ ᠲᠣᠮᠣ ᠤᠤ ?
+k_upload-hints-file-too-large-hint = У вас файл слишком большой?
 
-k_upload-hints-guide-link = ᠮᠾᠧᠲ۰ᠷᠣᠨ ᠰᠢᠯᠢᠳᠡᠭᠵᠢᠭᠦᠯᠬᠦ ᠲᠤᠬᠠᠶ ᠮᠠᠨ ۶ᠤ ᠵᠢᠭᠠᠯᠲᠠ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭᠠᠷᠠᠢ
+k_upload-hints-guide-link = Посетите наш гид по оптимизации моделей
 
-k_upload-format-objects-label = 3D ᠡᠳ۰ᠪᠣᠳᠠᠰ
+k_upload-format-objects-label = 3D объекты
 
-k_upload-format-splat-tooltip = 3D ᠭᠣᠸᠠᠨ ᠰᠲ۰ ᠪᠲᠦ ᠲᠠᠷᠬᠠᠭᠠᠯᠲᠠ
+k_upload-format-splat-tooltip = 3D Гауссово рассеивание
 
 k_upload-format-splat-label = 3DGS
 
-k_upload-format-cloud-label = Pointcloud
+k_upload-format-cloud-label = Облако точек
 
-k_upload-format-images-label = ᠵᠢᠷᠤᠭ
+k_upload-format-images-label = Изображения
 
-k_upload-format-audio-label = ᠳᠠᠭᠤᠨ
+k_upload-format-audio-label = Аудио
 
-k_upload-format-video-label = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ
+k_upload-format-video-label = Видео
 
-k_upload-limit-max-file-size-label = ᠬᠠᠮᠤᠭ ᠶᠡᠬᠡ ᠫᠠᠢᠰᠠ ۶ᠶᠢᠨ ᠲᠣᠭᠠᠨ：
+k_upload-limit-max-file-size-label = Максимальный размер файла:
 
-k_upload-limit-per-file-label = ᠫᠠᠢᠰᠠ ᠪᠦᠷᠢ ۶ᠳᠡᠭᠡᠨ { $size } GB
+k_upload-limit-per-file-label = { $size } ГБ на файл
 
-k_upload-queue-heading = ᠵᠢᠭᠰᠠᠭᠠᠭᠰᠠᠨ ᠫᠠᠢᠰᠠ
+k_upload-queue-heading = Файлы в очереди
 
-k_upload-queue-processing-cloud = ᠲᠠᠨ ᠤ ᠲᠣᠭᠯᠠᠭᠠᠮ ۶ᠤᠨ ᠡᠭᠦᠯᠡ ᠨᠢ ᠰᠢᠯᠢᠳᠡᠭ ᠥᠷᠥᠭᠡᠰᠦ ᠮᠣᠳᠣ ᠪᠣᠯᠭᠠᠨ ᠪᠣᠳᠣᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃
+k_upload-queue-processing-cloud = Ваш облако точек преобразуется в оптимизированное дерево окт.
 
-k_upload-queue-processing-model = ᠲᠠᠨ ᠤ ᠲᠣᠸᠷᠰᠦᠯᠵᠢᠶ۳ᠡ ᠨᠢ ᠰᠦᠯᠵᠢᠶ۳ᠡ ۶ᠳᠦ ᠳᠣᠭᠢᠷᠬᠠᠰᠠᠨ ᠬᠡᠯᠪᠡᠷᠢᠮᠠᠶᠢᠭ ᠪᠣᠯᠭᠠᠨ ᠲᠥᠪᠯᠡᠷᠡᠭᠦᠯᠵᠦ ᠪᠠᠢᠨ۳ᠠ᠃
+k_upload-queue-processing-model = Ваши сетки сжимаются в формат, оптимизированный для веба.
 
-k_upload-queue-processing-generic = ᠲᠠᠨ ᠤ ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ۶ᠢ ᠰᠢᠶᠳᠪᠦᠷᠢᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ ᠃
+k_upload-queue-processing-generic = Ваше медиа обрабатывается.
 
-k_upload-errors-filesize-heading = ᠬᠠᠮᠤᠭ ᠶᠡᠬᠡ ᠫᠠᠢᠰᠠ ۶ᠶᠢᠨ ᠲᠣᠭᠠᠨ ᠨᠢ ᠬᠡᠲᠦᠷᠡᠪᠡ
+k_upload-errors-filesize-heading = Размер файла превысил максимум.
 
-k_upload-errors-filesize-message = ᠵᠠᠷᠢᠮ ᠫᠠᠶᠢᠰᠠ ᠨᠢ ᠬᠡᠲᠦᠷᠡᠭᠰᠡᠨ ᠬᠡᠮᠵᠢᠶᠡᠨ ۶ᠡᠴᠡ ᠳᠠᠪᠠᠵᠠᠶ ᠃
+k_upload-errors-filesize-message = Некоторые файлы превышают максимально допустимый размер файла.
 
-k_upload-errors-guide-hint = ᠡᠭᠦᠨ ۶ᠢ ᠰᠡᠷᠭᠡᠢᠬᠦ ᠃
+k_upload-errors-guide-hint = Чтобы этого избежать:
 
-k_upload-errors-guide-message = ᠬᠡᠷᠪᠡ ᠮᠠᠨ ۶ᠤ۰ ᠵᠢᠯᠣᠭᠣᠳᠬᠤ ᠪᠢᠴᠢᠭ ۶ᠲᠦ۲ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠭᠰᠠᠨ ᠠᠷᠭ۳ᠠ ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠨᠢ ᠪᠣᠯᠬᠤ ᠴᠢᠳᠠᠮᠵᠢ ᠦᠭᠡᠢ ᠪᠣᠯ ᠂ ᠳᠠᠷᠤᠢᠬᠠᠨ ᠪᠢᠳᠡᠨ ۶ᠲᠡᠢ ᠰᠢᠭᠤᠳ ᠬᠠᠷᠢᠯᠴᠠᠵᠤ ᠥᠭᠭᠦᠭᠡᠷᠡᠢ ᠃
+k_upload-errors-guide-message = Если шаги, описанные в нашем руководстве, не являются приемлемым вариантом, пожалуйста, свяжитесь с нами напрямую.
 
-k_upload-errors-unknown-message = ᠵᠠᠷᠢᠮ ᠫᠠᠢᠰᠠ ᠨᠢ ᠲᠠᠨᠢᠬᠤ ᠦᠭᠡᠢ ᠠᠯᠳᠠᠱᠢ ۶ᠶ۰ᠢ ᠪᠣᠯᠵᠠᠢ᠃
+k_upload-errors-unknown-message = Некоторые файлы вызвали неизвестную ошибку.
 
-k_upload-file-input-heading = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ
+k_upload-file-input-heading = Загрузить файл(ы) или папку
 
-k_upload-dropzone-hint = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠫᠠᠢᠰᠠᠲᠤ ᠫᠠᠢᠰᠠ ۶ᠶᠢ ᠡᠨᠳᠡ ᠳᠠᠷᠤᠵᠤ ᠨᠠᠭᠠᠯᠭᠠᠵᠤ ᠃
+k_upload-dropzone-hint = Перетащите файл(ы) или папку сюда
 
-k_upload-dropzone-or-label = ᠡᠰᠡᠬᠦᠯ۳ᠡ
+k_upload-dropzone-or-label = или
 
-k_upload-select-files-tooltip = ᠨᠢᠭᠡ ᠪᠤᠶᠤ ᠣᠯᠠᠨ ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠵᠤ ᠃
+k_upload-select-files-tooltip = Выберите один или несколько файлов
 
-k_upload-select-files-button = ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠵᠤ ᠃
+k_upload-select-files-button = Выберите файл(ы)
 
-k_upload-select-folder-tooltip = ᠬᠡᠷᠪᠡ ᠲᠠᠨ ᠤ 3D ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠳᠣᠲᠣᠷ۳ᠠ ᠫᠠᠢᠰᠠ ᠪᠠᠢᠪᠠᠯ ᠂ ᠡᠨᠡ ᠰᠣᠩᠭᠣᠯᠲᠠ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠃
+k_upload-select-folder-tooltip = Если ваш объект 3D содержит папки, выберите этот вариант.
 
-k_upload-select-folder-button = ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠬᠤ
+k_upload-select-folder-button = Выбрать папку

@@ -20,7 +20,7 @@ import {
   isEntity,
   IPublicProfile,
 } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SidenavListComponent } from '../sidenav-list/sidenav-list.component';
 import { MatDividerModule } from '@angular/material/divider';
 import { getServerUrl } from 'src/app/util/get-server-url';
@@ -47,7 +47,7 @@ const constructProfileImageUrl = (
     RouterLinkActive,
     MatButtonModule,
     MatIconModule,
-    NgxFluentPipe,
+    FluentPipe,
     MatTooltipModule,
     MatMenuModule,
     IsEntityPipe,

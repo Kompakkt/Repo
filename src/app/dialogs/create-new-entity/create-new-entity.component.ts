@@ -83,7 +83,8 @@ import {
 import { AccountService } from 'src/app/services/account.service';
 import { BackendService } from 'src/app/services/backend.service';
 import { EventsService } from 'src/app/services/events.service';
-import { NgxFluentPipe, NgxFluentService } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
+import { TranslateService } from 'src/app/services/translate.service';
 
 const SECURE_REGEX = /^https:\/\//;
 
@@ -154,7 +155,7 @@ const emptyEntity = ({
     GetSketchfabPreviewPipe,
     TabsComponent,
     CombinedFormErrorsComponent,
-    NgxFluentPipe,
+    FluentPipe,
   ],
   host: {
     '[style.width]': 'wizardWidth()',
@@ -166,7 +167,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
   #sanitizer = inject(DomSanitizer);
   #events = inject(EventsService);
   #dialog = inject(MatDialog);
-  #fluent = inject(NgxFluentService);
+  #translate = inject(TranslateService);
   uploadHandler = inject(UploadHandlerService);
   account = inject(AccountService);
   dialogRef = inject(MatDialogRef<CreateNewEntityComponent>, {
@@ -221,8 +222,8 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
       if (!isValid)
         return [
           {
-            kind: 'create-new-entity-metadata-plugin-error-kind',
-            message: 'create-new-entity-metadata-plugin-error-message',
+            kind: 'k_create-new-entity-metadata-plugin-error-kind',
+            message: 'k_create-new-entity-metadata-plugin-error-message',
           },
         ];
       return [];
@@ -258,7 +259,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
   externalFileControlModel = model('');
   externalFileControlForm = form(this.externalFileControlModel, path => {
     minLength(path, 1);
-    pattern(path, SECURE_REGEX, { message: 'create-new-entity-external-url-protocol' });
+    pattern(path, SECURE_REGEX, { message: 'k_create-new-entity-external-url-protocol' });
     applyWhenValue(
       path,
       value => !!value.match(SECURE_REGEX),
@@ -268,7 +269,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
           const ext = url.slice(url.lastIndexOf('.')).slice(1)?.toLowerCase();
           if (!this.externalFileControlExtensions.includes(ext))
             return {
-              message: 'create-new-entity-external-url-extension',
+              message: 'k_create-new-entity-external-url-extension',
               kind: 'unsupportedExtension',
             };
           return null;
@@ -279,15 +280,15 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
 
   sketchfabDataModel = model({ token: '', url: '' });
   sketchfabForm = form(this.sketchfabDataModel, path => {
-    required(path.token, { message: 'create-new-entity-sketchfab-token-required' });
-    minLength(path.token, 24, { message: 'create-new-entity-sketchfab-token-length' });
-    maxLength(path.token, 48, { message: 'create-new-entity-sketchfab-token-length' });
-    required(path.url, { message: 'create-new-entity-sketchfab-url-required' });
+    required(path.token, { message: 'k_create-new-entity-sketchfab-token-required' });
+    minLength(path.token, 24, { message: 'k_create-new-entity-sketchfab-token-length' });
+    maxLength(path.token, 48, { message: 'k_create-new-entity-sketchfab-token-length' });
+    required(path.url, { message: 'k_create-new-entity-sketchfab-url-required' });
     pattern(path.url, SECURE_REGEX, {
-      message: 'create-new-entity-sketchfab-url-protocol',
+      message: 'k_create-new-entity-sketchfab-url-protocol',
     });
     pattern(path.url, /https:\/\/sketchfab\.com\//, {
-      message: 'create-new-entity-sketchfab-url-pattern',
+      message: 'k_create-new-entity-sketchfab-url-pattern',
     });
   });
   sketchfabModelId = computed(() => {
@@ -801,18 +802,18 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
   #confirmClose(): Promise<boolean> {
     const isMetadataEditor = !!this.serverEntity();
     const title = isMetadataEditor
-      ? 'create-new-entity-confirm-close-title-metadata'
-      : 'create-new-entity-confirm-close-title-upload';
+      ? 'k_create-new-entity-confirm-close-title-metadata'
+      : 'k_create-new-entity-confirm-close-title-upload';
     const messageKey = isMetadataEditor
-      ? 'create-new-entity-confirm-close-message-metadata'
-      : 'create-new-entity-confirm-close-message-upload';
+      ? 'k_create-new-entity-confirm-close-message-metadata'
+      : 'k_create-new-entity-confirm-close-message-upload';
 
     return firstValueFrom(
       this.#dialog
         .open(ConfirmationDialogComponent, {
           data: {
             title,
-            message: this.#fluent.translate(messageKey) ?? messageKey,
+            message: this.#translate.getTranslation(messageKey) ?? messageKey,
           },
         })
         .afterClosed(),

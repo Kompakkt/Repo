@@ -1,5 +1,5 @@
 <div class="titleAndClose">
-  <h3>{{ 'register-dialog-title' | fluent }}</h3>
+  <h3>{{ 'k_register-dialog-title' | fluent }}</h3>
   <button
     mat-icon-button
     class="close-dialog-button"
@@ -13,7 +13,7 @@
 
 <app-outlined-input
   [formField]="form.mail"
-  [label]="'register-dialog-mail-label' | fluent"
+  [label]="'k_register-dialog-mail-label' | fluent"
   autofillHint="email"
 />
 
@@ -23,35 +23,35 @@
 
 <app-outlined-input
   [formField]="form.prename"
-  [label]="'register-dialog-prename-label' | fluent"
+  [label]="'k_register-dialog-prename-label' | fluent"
   autofillHint="given-name"
   type="text"
 />
 
 <app-outlined-input
   [formField]="form.surname"
-  [label]="'register-dialog-surname-label' | fluent"
+  [label]="'k_register-dialog-surname-label' | fluent"
   autofillHint="last-name"
   type="text"
 />
 
 <app-outlined-input
   [formField]="form.username"
-  [label]="'register-dialog-username-label' | fluent"
+  [label]="'k_register-dialog-username-label' | fluent"
   autofillHint="username"
   type="text"
 />
 
 <app-outlined-input
   [formField]="form.password"
-  [label]="'register-dialog-password-label' | fluent"
+  [label]="'k_register-dialog-password-label' | fluent"
   autofillHint="new-password"
   type="password"
 />
 
 <app-outlined-input
   [formField]="form.passwordRepeat"
-  [label]="'register-dialog-password-repeat-label' | fluent"
+  [label]="'k_register-dialog-password-repeat-label' | fluent"
   autofillHint="new-password"
   type="password"
 />
@@ -66,12 +66,12 @@
     (click)="trySubmit()"
     [disabled]="form().invalid() || form().submitting()"
   >
-    {{ 'register-dialog-submit' | fluent }}
+    {{ 'k_register-dialog-submit' | fluent }}
   </button>
 </div>
 <p>
-  {{ 'register-dialog-has-account-hint' | fluent }}
+  {{ 'k_register-dialog-has-account-hint' | fluent }}
   <a href="javascript:void(0)" (click)="openAuthDialog()">{{
-    'register-dialog-login-link' | fluent
+    'k_register-dialog-login-link' | fluent
   }}</a>
 </p>

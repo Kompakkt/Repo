@@ -2,14 +2,14 @@ import { Component, computed, input } from '@angular/core';
 
 import { IContact, IInstitution, IPerson, isContact, isInstitution } from '@kompakkt/common';
 import { DetailInstitutionComponent } from '../detail-institution/detail-institution.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { MatMenuModule } from '@angular/material/menu';
 
 @Component({
   selector: 'app-detail-person',
   templateUrl: './detail-person.component.html',
   styleUrls: ['./detail-person.component.scss'],
-  imports: [DetailInstitutionComponent, NgxFluentPipe, MatMenuModule],
+  imports: [DetailInstitutionComponent, FluentPipe, MatMenuModule],
 })
 export class DetailPersonComponent {
   person = input.required<IPerson>();

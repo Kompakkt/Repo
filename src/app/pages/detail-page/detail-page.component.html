@@ -27,7 +27,7 @@
         <app-uploaded-by [creator]="element.creator" />
         @if (element.__updatedAt; as updatedAt) {
           <p class="last-edited">
-            {{ 'detail-page-last-edited-label' | fluent }} {{ updatedAt | date: 'medium' }}
+            {{ 'k_detail-page-last-edited-label' | fluent }} {{ updatedAt | date: 'medium' }}
           </p>
         }
       </div>
@@ -40,7 +40,7 @@
         <div class="related-content-wrapper" #wrapper>
           <div class="related-content" [class.expanded]="compilationGridExpanded()">
             <h3 style="display: flex; align-items: center; justify-content: space-between">
-              {{ 'detail-page-appears-in-heading' | fluent }}
+              {{ 'k_detail-page-appears-in-heading' | fluent }}
               @if (compilationGridExpanded()) {
                 <button
                   mat-icon-button
@@ -57,7 +57,7 @@
                   (click)="compilationGridExpanded.set(true); scrollToElementBottom(wrapper)"
                 >
                   {{
-                    'detail-page-appears-in-view-all'
+                    'k_detail-page-appears-in-view-all'
                       | fluent: { count: usedInCompilations.occurences }
                   }}
                 </button>
@@ -111,6 +111,6 @@
   }
 } @else {
   <p class="center-page-text">
-    {{ 'detail-page-no-permission-message' | fluent }}
+    {{ 'k_detail-page-no-permission-message' | fluent }}
   </p>
 }

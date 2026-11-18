@@ -1,9 +1,9 @@
 import { Component, computed, input } from '@angular/core';
 import { FieldTree } from '@angular/forms/signals';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
-  imports: [NgxFluentPipe],
+  imports: [FluentPipe],
   selector: 'app-combined-form-errors',
   styleUrl: './combined-form-errors.component.scss',
   templateUrl: './combined-form-errors.component.html',

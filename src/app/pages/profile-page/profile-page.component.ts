@@ -45,7 +45,7 @@ import {
   MiscOptions,
   SortByOptions,
 } from '../explore/shared-types';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { BackendService } from 'src/app/services/backend.service';
 import { AccountService } from 'src/app/services/account.service';
 import { SnackbarService } from 'src/app/services/snackbar.service';
@@ -64,7 +64,7 @@ import { DialogHelperService } from 'src/app/services/dialog-helper.service';
     MatDividerModule,
     MatSlideToggleModule,
     MatProgressSpinnerModule,
-    NgxFluentPipe,
+    FluentPipe,
     ProfileEntitiesComponent,
     ProfileCompilationsComponent,
     ProfilePageHeaderComponent,
@@ -149,9 +149,9 @@ export class ProfilePageComponent {
   });
 
   availableTabs = [
-    { label: 'profile-page-tab-objects', value: 'objects' },
-    { label: 'profile-page-tab-drafts', value: 'drafts' },
-    { label: 'profile-page-tab-collections', value: 'collections' },
+    { label: 'k_profile-page-tab-objects', value: 'objects' },
+    { label: 'k_profile-page-tab-drafts', value: 'drafts' },
+    { label: 'k_profile-page-tab-collections', value: 'collections' },
   ] as const satisfies Tab[];
   selectedTab = signal<string>('objects');
 

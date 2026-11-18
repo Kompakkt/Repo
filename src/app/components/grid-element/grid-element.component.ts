@@ -8,7 +8,7 @@ import { CollectionMediaContainerComponent } from './collection-media-container/
 import { IsCompilationPipe } from '../../pipes/is-compilation.pipe';
 import { TitleContainerComponent } from './title-container/title-container.component';
 import { MatTooltipModule } from '@angular/material/tooltip';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { Router } from '@angular/router';
 
 @Component({
@@ -23,7 +23,7 @@ import { Router } from '@angular/router';
     CollectionMediaContainerComponent,
     IsCompilationPipe,
     TitleContainerComponent,
-    NgxFluentPipe,
+    FluentPipe,
   ],
   host: {
     '[class.cursor-pointer]': 'enableNavigationOnClick()',

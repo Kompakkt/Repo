@@ -5,21 +5,23 @@
         @if (change.isNew) {
           <p>
             {{
-              'add-to-compilation-changelog-added-new'
+              'k_add-to-compilation-changelog-added-new'
                 | fluent: { count: change.count, name: change.compilationName }
             }}
           </p>
         } @else {
           <p>
             {{
-              'add-to-compilation-changelog-added'
+              'k_add-to-compilation-changelog-added'
                 | fluent: { count: change.count, name: change.compilationName }
             }}
           </p>
         }
       } @else {
         <p>
-          {{ 'add-to-compilation-changelog-no-changes' | fluent: { name: change.compilationName } }}
+          {{
+            'k_add-to-compilation-changelog-no-changes' | fluent: { name: change.compilationName }
+          }}
         </p>
       }
     }
@@ -27,12 +29,12 @@
 
   <div class="actions">
     <button mat-flat-button color="primary" [mat-dialog-close]="result">
-      {{ 'button-ok' | fluent }}
+      {{ 'k_button-ok' | fluent }}
     </button>
   </div>
 } @else {
   <h2>
-    <span>{{ 'button-add-to-collection' | fluent }} </span>
+    <span>{{ 'k_button-add-to-collection' | fluent }} </span>
     <button mat-icon-button mat-dialog-close>
       <mat-icon class="material-symbols-outlined">close</mat-icon>
     </button>
@@ -52,7 +54,7 @@
     <mat-icon class="material-symbols-filled">filter_none</mat-icon>
     <p>
       <strong
-        >{{ 'add-to-compilation-collections-heading' | fluent }}
+        >{{ 'k_add-to-compilation-collections-heading' | fluent }}
         @if (userCompilations(); as result) {
           ({{ result.length }})
         }
@@ -62,14 +64,14 @@
 
   <app-outlined-input
     type="text"
-    [label]="'add-to-compilation-search-placeholder' | fluent"
+    [label]="'k_add-to-compilation-search-placeholder' | fluent"
     #input
     (input)="filterText.set(input.value())"
   />
   @if (userCompilations(); as result) {
     <div class="compilation-list" [class.enable-scrolling]="result.length > 5">
       @if (result.length === 0) {
-        <p class="no-compilations">{{ 'add-to-compilation-collections-empty' | fluent }}</p>
+        <p class="no-compilations">{{ 'k_add-to-compilation-collections-empty' | fluent }}</p>
       } @else {
         @for (
           compilation of result | filterArrayByString: filterText() : 'name';
@@ -98,7 +100,7 @@
             </div>
           }
         } @empty {
-          <p class="no-compilations">{{ 'add-to-compilation-collections-no-match' | fluent }}</p>
+          <p class="no-compilations">{{ 'k_add-to-compilation-collections-no-match' | fluent }}</p>
         }
       }
     </div>
@@ -112,11 +114,11 @@
     (click)="createNewCompilation()"
   >
     <mat-icon>library_add</mat-icon>
-    <span>{{ 'add-to-compilation-new-collection-button' | fluent }}</span>
+    <span>{{ 'k_add-to-compilation-new-collection-button' | fluent }}</span>
   </button>
 
   <div class="actions">
-    <button mat-stroked-button mat-dialog-close>{{ 'button-cancel' | fluent }}</button>
-    <button mat-flat-button color="primary" (click)="save()">{{ 'button-save' | fluent }}</button>
+    <button mat-stroked-button mat-dialog-close>{{ 'k_button-cancel' | fluent }}</button>
+    <button mat-flat-button color="primary" (click)="save()">{{ 'k_button-save' | fluent }}</button>
   </div>
 }

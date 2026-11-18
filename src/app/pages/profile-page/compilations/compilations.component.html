@@ -7,7 +7,7 @@
   >
     <ng-template #selectionActions>
       <button mat-icon-button class="selection-button" (click)="multiRemoveCompilations()">
-        <mat-icon [matTooltip]="'button-delete' | fluent" color="warn">delete</mat-icon>
+        <mat-icon [matTooltip]="'k_button-delete' | fluent" color="warn">delete</mat-icon>
       </button>
       <button
         mat-icon-button
@@ -27,7 +27,7 @@
           ]"
         >
           <mat-icon class="material-symbols-outlined" color="primary">open_run</mat-icon>
-          {{ 'button-open' | fluent }}
+          {{ 'k_button-open' | fluent }}
         </button>
         <button
           mat-menu-item
@@ -35,7 +35,7 @@
           (click)="editCompilation(singleSelectedCompilation()!)"
         >
           <mat-icon color="primary">edit</mat-icon>
-          {{ 'profile-compilations-edit-collection-button' | fluent }}
+          {{ 'k_profile-compilations-edit-collection-button' | fluent }}
         </button>
 
         <button
@@ -48,11 +48,11 @@
           ]"
         >
           <mat-icon color="primary">location_on</mat-icon>
-          {{ 'button-annotate' | fluent }}
+          {{ 'k_button-annotate' | fluent }}
         </button>
         <button mat-menu-item (click)="openVisibilityAndAccessDialog()">
           <mat-icon color="primary">visibility</mat-icon>
-          <span>{{ 'button-visibility-and-access' | fluent }}</span>
+          <span>{{ 'k_button-visibility-and-access' | fluent }}</span>
         </button>
         <button
           mat-menu-item
@@ -60,11 +60,11 @@
           (click)="openTransferOwnerDialog()"
         >
           <mat-icon color="primary">manage_accounts</mat-icon>
-          <span>{{ 'button-transfer-ownership' | fluent }}</span>
+          <span>{{ 'k_button-transfer-ownership' | fluent }}</span>
         </button>
         <button mat-menu-item (click)="multiRemoveCompilations()">
           <mat-icon color="warn">delete</mat-icon>
-          <span>{{ 'button-delete' | fluent }}</span>
+          <span>{{ 'k_button-delete' | fluent }}</span>
         </button>
       </mat-menu>
     </ng-template>
@@ -105,7 +105,7 @@
               <mat-menu #menu="matMenu" yPosition="below">
                 <button mat-menu-item [routerLink]="['/compilation', element._id]">
                   <mat-icon class="material-symbols-outlined" color="primary">open_run</mat-icon>
-                  {{ 'button-open' | fluent }}
+                  {{ 'k_button-open' | fluent }}
                 </button>
                 <button
                   mat-menu-item
@@ -113,7 +113,7 @@
                   (click)="editCompilation(element)"
                 >
                   <mat-icon color="primary">edit</mat-icon>
-                  {{ 'profile-compilations-edit-collection-button' | fluent }}
+                  {{ 'k_profile-compilations-edit-collection-button' | fluent }}
                 </button>
                 <button
                   mat-menu-item
@@ -121,7 +121,7 @@
                   [disabled]="!permission.canEditCompilationObjects(element)"
                 >
                   <mat-icon color="primary">delete</mat-icon>
-                  {{ 'profile-compilations-remove-objects-button' | fluent }}
+                  {{ 'k_profile-compilations-remove-objects-button' | fluent }}
                 </button>
                 <button
                   mat-menu-item
@@ -129,11 +129,11 @@
                   [routerLink]="['/annotate', 'compilation', element._id]"
                 >
                   <mat-icon color="primary">location_on</mat-icon>
-                  {{ 'button-annotate' | fluent }}
+                  {{ 'k_button-annotate' | fluent }}
                 </button>
                 <button mat-menu-item (click)="openVisibilityAndAccessDialog(element)">
                   <mat-icon color="primary">visibility</mat-icon>
-                  <span>{{ 'button-visibility-and-access' | fluent }}</span>
+                  <span>{{ 'k_button-visibility-and-access' | fluent }}</span>
                 </button>
                 <button
                   mat-menu-item
@@ -141,11 +141,11 @@
                   [disabled]="!permission.canTransferOwnership(element)"
                 >
                   <mat-icon color="primary">manage_accounts</mat-icon>
-                  <span>{{ 'button-transfer-ownership' | fluent }}</span>
+                  <span>{{ 'k_button-transfer-ownership' | fluent }}</span>
                 </button>
                 <button mat-menu-item (click)="singleRemoveCompilation(element)">
                   <mat-icon color="warn">delete</mat-icon>
-                  {{ 'button-delete' | fluent }}
+                  {{ 'k_button-delete' | fluent }}
                 </button>
               </mat-menu>
             </div>
@@ -157,11 +157,11 @@
         <div class="center-page-text">
           @if ((compilations()?.length ?? 0) > 0) {
             <h3>
-              {{ 'profile-compilations-empty-no-match' | fluent }}
+              {{ 'k_profile-compilations-empty-no-match' | fluent }}
             </h3>
           } @else {
             <h3>
-              {{ 'profile-compilations-empty-none' | fluent }}
+              {{ 'k_profile-compilations-empty-none' | fluent }}
             </h3>
           }
         </div>

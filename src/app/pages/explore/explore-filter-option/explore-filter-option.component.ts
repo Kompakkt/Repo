@@ -14,7 +14,7 @@ import { MatExpansionModule } from '@angular/material/expansion';
 import { MatIconModule } from '@angular/material/icon';
 import { MatRadioChange, MatRadioGroup, MatRadioModule } from '@angular/material/radio';
 import equal from 'fast-deep-equal';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 export type ExploreFilterOption = {
   label: string;
@@ -27,7 +27,7 @@ export type ExploreFilterOption = {
 @Component({
   selector: 'app-explore-filter-option',
   imports: [
-    NgxFluentPipe,
+    FluentPipe,
     MatAutocompleteModule,
     MatIconModule,
     MatExpansionModule,

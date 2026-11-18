@@ -1,5 +1,5 @@
 <h2>
-  <span>{{ 'manage-ownership-title' | fluent }}</span>
+  <span>{{ 'k_manage-ownership-title' | fluent }}</span>
   <button mat-icon-button id="close-ownership-dialog" [mat-dialog-close]="true">
     <mat-icon>close</mat-icon>
   </button>
@@ -9,9 +9,9 @@
   @if (isMulti()) {
     <p [matTooltip]="docNames()" matTooltipPosition="below" style="width: fit-content">
       @if (isDataEntities()) {
-        {{ 'manage-ownership-multi-objects-count' | fluent: { count: docCount() } }}
+        {{ 'k_manage-ownership-multi-objects-count' | fluent: { count: docCount() } }}
       } @else {
-        {{ 'manage-ownership-multi-collections-count' | fluent: { count: docCount() } }}
+        {{ 'k_manage-ownership-multi-collections-count' | fluent: { count: docCount() } }}
       }
     </p>
   } @else {
@@ -33,15 +33,15 @@
   <div class="info-box">
     <div class="info-headline">
       <mat-icon>warning</mat-icon>
-      <span>{{ 'manage-ownership-warning-heading' | fluent }}</span>
+      <span>{{ 'k_manage-ownership-warning-heading' | fluent }}</span>
     </div>
-    <p>{{ 'manage-ownership-warning-message' | fluent }}</p>
+    <p>{{ 'k_manage-ownership-warning-message' | fluent }}</p>
   </div>
 
   <div class="transfer">
     <mat-icon class="material-symbols-filled">manage_accounts</mat-icon>
     <h3>
-      <span>{{ 'manage-ownership-transfer-heading' | fluent }}</span>
+      <span>{{ 'k_manage-ownership-transfer-heading' | fluent }}</span>
     </h3>
   </div>
 
@@ -49,7 +49,7 @@
     <app-outlined-input
       [autocomplete]="profileAuto"
       [formField]="searchForm"
-      [label]="'manage-ownership-profile-search-label' | fluent"
+      [label]="'k_manage-ownership-profile-search-label' | fluent"
       icon="search"
     >
       <mat-autocomplete #profileAuto="matAutocomplete" (optionSelected)="profileSelected($event)">
@@ -61,10 +61,10 @@
       </mat-autocomplete>
     </app-outlined-input>
   } @else {
-    <p>{{ 'manage-ownership-profiles-loading' | fluent }}</p>
+    <p>{{ 'k_manage-ownership-profiles-loading' | fluent }}</p>
   }
 } @else {
-  <p>{{ 'manage-ownership-empty' | fluent }}</p>
+  <p>{{ 'k_manage-ownership-empty' | fluent }}</p>
 }
 
 @if (targetProfile(); as targetProfile) {
@@ -73,7 +73,7 @@
       <div class="profile-avatar">
         <img
           [src]="profileImageUrl(targetProfile)"
-          [alt]="'manage-ownership-profile-image-alt' | fluent"
+          [alt]="'k_manage-ownership-profile-image-alt' | fluent"
         />
       </div>
       <div class="name-stack">
@@ -86,7 +86,7 @@
           [routerLink]="['/profile', targetProfile.type, targetProfile._id]"
           target="_blank"
           rel="noopener noreferrer"
-          [matTooltip]="'manage-ownership-open-profile-tooltip' | fluent"
+          [matTooltip]="'k_manage-ownership-open-profile-tooltip' | fluent"
         >
           <mat-icon>open_in_new</mat-icon>
         </a>
@@ -103,7 +103,7 @@
         </span>
       }
       <p class="profile-description" [class.placeholder]="!targetProfile.description">
-        {{ targetProfile.description || ('manage-ownership-no-description' | fluent) }}
+        {{ targetProfile.description || ('k_manage-ownership-no-description' | fluent) }}
       </p>
     </div>
   </div>
@@ -111,9 +111,9 @@
 
 <div class="end-dialog-buttons">
   <button mat-stroked-button color="primary" (click)="cancel()">
-    {{ 'button-cancel' | fluent }}
+    {{ 'k_button-cancel' | fluent }}
   </button>
   <button mat-flat-button color="primary" (click)="transferOwnership()">
-    {{ 'manage-ownership-transfer-button' | fluent }}
+    {{ 'k_manage-ownership-transfer-button' | fluent }}
   </button>
 </div>

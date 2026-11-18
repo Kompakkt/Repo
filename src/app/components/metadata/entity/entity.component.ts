@@ -14,7 +14,7 @@ import {
   isFormFieldGroupValue,
 } from 'src/app/metadata';
 import { IDigitalEntityResolved } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { AgentsComponent } from '../agents/agents.component';
 import { GeneralComponent } from '../general/general.component';
 import { BiblioRefComponent } from '../optional/biblio-ref/biblio-ref.component';
@@ -39,7 +39,7 @@ import { ValidationError } from '@angular/forms/signals';
     MatSidenavModule,
     MatListModule,
     MatTabsModule,
-    NgxFluentPipe,
+    FluentPipe,
     AgentsComponent,
     CreationComponent,
     LinksComponent,

@@ -7,7 +7,7 @@ import { ActionbarComponent } from '../../components/actionbar/actionbar.compone
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatProgressBarModule } from '@angular/material/progress-bar';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { GridElementComponent } from 'src/app/components/grid-element/grid-element.component';
 import { BackendService } from 'src/app/services/backend.service';
 import { AccountService } from 'src/app/services/account.service';
@@ -25,14 +25,14 @@ import { DialogHelperService } from 'src/app/services/dialog-helper.service';
     MatButtonModule,
     MatIconModule,
     RouterModule,
-    NgxFluentPipe,
+    FluentPipe,
   ],
   host: {
     '[class.demo-mode]': 'showDemo()',
   },
 })
 export class AnnotateComponent implements OnInit {
-  #NgxFluentPipe = inject(NgxFluentPipe);
+  #FluentPipe = inject(FluentPipe);
   #backend = inject(BackendService);
   #titleService = inject(Title);
   #metaService = inject(Meta);
@@ -112,7 +112,7 @@ export class AnnotateComponent implements OnInit {
   });
 
   ngOnInit() {
-    this.#titleService.setTitle('Kompakkt – ' + this.#NgxFluentPipe.transform('annotate-heading'));
+    this.#titleService.setTitle('Kompakkt – ' + this.#FluentPipe.transform('k_annotate-heading'));
     this.#metaService.updateTag({
       name: 'description',
       content: 'Annotate object.',

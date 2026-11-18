@@ -12,12 +12,12 @@ import {
 } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SidenavComponent, SidenavService } from 'src/app/services/sidenav.service';
 
 @Component({
   selector: 'app-sidenav-container',
-  imports: [MatButtonModule, MatIconModule, NgxFluentPipe],
+  imports: [MatButtonModule, MatIconModule, FluentPipe],
   templateUrl: './sidenav-container.component.html',
   styleUrl: './sidenav-container.component.scss',
 })

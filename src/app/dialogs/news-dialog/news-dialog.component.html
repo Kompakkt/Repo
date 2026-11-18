@@ -1,8 +1,8 @@
 <h2>
   @if (existing()) {
-    <span>{{ 'news-dialog-title-edit' | fluent }}</span>
+    <span>{{ 'k_news-dialog-title-edit' | fluent }}</span>
   } @else {
-    <span>{{ 'news-dialog-title-create' | fluent }}</span>
+    <span>{{ 'k_news-dialog-title-create' | fluent }}</span>
   }
   <button mat-icon-button mat-dialog-close>
     <mat-icon class="material-symbols-outlined">close</mat-icon>
@@ -14,30 +14,30 @@
     <app-outlined-input
       type="text"
       [formField]="newsForm.title"
-      [placeholder]="'news-dialog-form-title-placeholder' | fluent"
-      [label]="'news-dialog-form-title-label' | fluent"
+      [placeholder]="'k_news-dialog-form-title-placeholder' | fluent"
+      [label]="'k_news-dialog-form-title-label' | fluent"
     />
     <app-outlined-input
       type="text"
       [formField]="newsForm.content"
       [placeholder]="
-        'news-dialog-form-content-placeholder' | fluent: { maxLength: maxContentLength() }
+        'k_news-dialog-form-content-placeholder' | fluent: { maxLength: maxContentLength() }
       "
-      [label]="'news-dialog-form-content-label' | fluent"
+      [label]="'k_news-dialog-form-content-label' | fluent"
       rows="4"
     />
     <app-outlined-input
       type="text"
       [formField]="newsForm.link"
       placeholder="https://..."
-      [label]="'news-dialog-form-link-label' | fluent"
+      [label]="'k_news-dialog-form-link-label' | fluent"
     />
 
     <app-outlined-input
       type="text"
       [formField]="newsForm.imageUrl"
-      [placeholder]="'news-dialog-form-image-placeholder' | fluent"
-      [label]="'news-dialog-form-image-label' | fluent"
+      [placeholder]="'k_news-dialog-form-image-placeholder' | fluent"
+      [label]="'k_news-dialog-form-image-label' | fluent"
     >
       <div inputSuffix>
         <input type="file" accept="image/*" (change)="onImageSelected($event)" hidden #fileInput />
@@ -48,7 +48,7 @@
               mat-icon-button
               type="button"
               (click)="clearImage()"
-              [matTooltip]="'news-dialog-form-image-clear-tooltip' | fluent"
+              [matTooltip]="'k_news-dialog-form-image-clear-tooltip' | fluent"
             >
               <mat-icon class="material-symbols-outlined">clear</mat-icon>
             </button>
@@ -68,8 +68,8 @@
     <app-outlined-input
       type="text"
       [value]="dateString()"
-      [placeholder]="'news-dialog-form-date-placeholder' | fluent"
-      [label]="'news-dialog-form-date-label' | fluent"
+      [placeholder]="'k_news-dialog-form-date-placeholder' | fluent"
+      [label]="'k_news-dialog-form-date-label' | fluent"
     >
       <input
         type="text"
@@ -95,20 +95,20 @@
     <mat-datepicker #picker (change)="onDateSelect($event)" />
 
     <mat-slide-toggle [formField]="newsForm.published">
-      {{ 'news-dialog-form-published-label' | fluent }}
+      {{ 'k_news-dialog-form-published-label' | fluent }}
     </mat-slide-toggle>
   </div>
 
   <div class="preview-section">
-    <h3>{{ 'news-dialog-preview-heading' | fluent }}</h3>
+    <h3>{{ 'k_news-dialog-preview-heading' | fluent }}</h3>
     <app-news-card [newsItem]="previewItem()" [isPreview]="true" />
   </div>
 </div>
 
 <div class="actions">
-  <button mat-stroked-button mat-dialog-close>{{ 'button-cancel' | fluent }}</button>
+  <button mat-stroked-button mat-dialog-close>{{ 'k_button-cancel' | fluent }}</button>
   <button mat-flat-button (click)="save()" color="primary" [disabled]="newsForm().invalid()">
-    {{ 'button-save' | fluent }}
+    {{ 'k_button-save' | fluent }}
   </button>
 </div>
 

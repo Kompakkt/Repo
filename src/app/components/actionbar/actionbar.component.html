@@ -8,8 +8,8 @@
           color="primary"
           [matTooltip]="
             (isPublished()
-              ? 'actionbar-publish-tooltip-published'
-              : 'actionbar-publish-tooltip-unpublished'
+              ? 'k_actionbar-publish-tooltip-published'
+              : 'k_actionbar-publish-tooltip-unpublished'
             ) | fluent
           "
           [disabled]="isUpdatingPublishState()"
@@ -18,17 +18,17 @@
           @if (isUpdatingPublishState()) {
             <ng-container>
               <mat-progress-spinner mode="indeterminate" diameter="14" />
-              <span>{{ 'actionbar-publish-button-updating' | fluent }}</span>
+              <span>{{ 'k_actionbar-publish-button-updating' | fluent }}</span>
             </ng-container>
           } @else if (isPublished()) {
             <ng-container>
               <mat-icon>flip_to_back</mat-icon>
-              <span>{{ 'actionbar-publish-button-unpublish' | fluent }}</span>
+              <span>{{ 'k_actionbar-publish-button-unpublish' | fluent }}</span>
             </ng-container>
           } @else {
             <ng-container>
               <mat-icon>publish</mat-icon>
-              <span>{{ 'actionbar-publish-button-publish' | fluent }}</span>
+              <span>{{ 'k_actionbar-publish-button-publish' | fluent }}</span>
             </ng-container>
           }
         </button>
@@ -42,8 +42,8 @@
           <mat-icon>visibility</mat-icon>
           {{
             (isEntity()
-              ? 'actionbar-switch-button-show-object'
-              : 'actionbar-switch-button-show-collection'
+              ? 'k_actionbar-switch-button-show-object'
+              : 'k_actionbar-switch-button-show-collection'
             ) | fluent
           }}
         </button>
@@ -52,7 +52,7 @@
       <!-- Switch to annotation page -->
       <div
         [matTooltipDisabled]="canEditAnnotation()"
-        [matTooltip]="'actionbar-annotate-tooltip-not-allowed' | fluent"
+        [matTooltip]="'k_actionbar-annotate-tooltip-not-allowed' | fluent"
       >
         <button
           mat-flat-button
@@ -61,7 +61,7 @@
           [routerLink]="annotateLink()"
         >
           <mat-icon>location_on</mat-icon>
-          {{ 'button-annotate' | fluent }}
+          {{ 'k_button-annotate' | fluent }}
         </button>
       </div>
     }
@@ -71,8 +71,8 @@
       <div
         [matTooltip]="
           (element | isEntity)
-            ? ('actionbar-edit-tooltip-entity' | fluent)
-            : ('actionbar-edit-tooltip-compilation' | fluent)
+            ? ('k_actionbar-edit-tooltip-entity' | fluent)
+            : ('k_actionbar-edit-tooltip-compilation' | fluent)
         "
       >
         <button mat-icon-button [matMenuTriggerFor]="editMenu">
@@ -86,8 +86,8 @@
         <div
           [matTooltip]="
             (canRemoveObjects()
-              ? 'actionbar-remove-objects-tooltip-allowed'
-              : 'actionbar-remove-objects-tooltip-denied'
+              ? 'k_actionbar-remove-objects-tooltip-allowed'
+              : 'k_actionbar-remove-objects-tooltip-denied'
             ) | fluent
           "
         >
@@ -104,7 +104,7 @@
 
     <!-- Quick add entity to compilation -->
     @if (account.isAuthenticated() && isEntity()) {
-      <div [matTooltip]="'actionbar-quick-add-tooltip' | fluent">
+      <div [matTooltip]="'k_actionbar-quick-add-tooltip' | fluent">
         <button mat-icon-button (click)="quickAddToCompilation()">
           <mat-icon>library_add</mat-icon>
         </button>
@@ -116,8 +116,8 @@
       <div
         [matTooltip]="
           (selectHistory.usedInCompilations.compilations.length === 0
-            ? 'actionbar-used-in-collections-tooltip-empty'
-            : 'actionbar-used-in-collections-tooltip-explore'
+            ? 'k_actionbar-used-in-collections-tooltip-empty'
+            : 'k_actionbar-used-in-collections-tooltip-explore'
           ) | fluent
         "
       >
@@ -161,11 +161,11 @@
     <div
       matTooltipPosition="before"
       [matTooltipDisabled]="isDownloadable()"
-      [matTooltip]="'actionbar-download-tooltip-unavailable' | fluent"
+      [matTooltip]="'k_actionbar-download-tooltip-unavailable' | fluent"
     >
       <button mat-menu-item (click)="openDownloadDialog()" [disabled]="!isDownloadable()">
         <mat-icon color="primary" class="material-symbols-filled">download</mat-icon>
-        {{ 'actionbar-download-model-button' | fluent }}
+        {{ 'k_actionbar-download-model-button' | fluent }}
       </button>
     </div>
   }
@@ -178,7 +178,7 @@
     >
       <button mat-menu-item>
         <mat-icon color="primary" class="material-symbols-filled">download</mat-icon>
-        {{ 'actionbar-download-metadata-button' | fluent }}
+        {{ 'k_actionbar-download-metadata-button' | fluent }}
       </button>
     </a>
   }
@@ -189,17 +189,17 @@
     <button mat-menu-item (click)="openEmbedDialog()">
       <mat-icon color="primary" class="material-symbols-filled">code_xml</mat-icon>
       @if (element | isEntity) {
-        {{ 'actionbar-embed-model-button' | fluent }}
+        {{ 'k_actionbar-embed-model-button' | fluent }}
       } @else {
-        {{ 'actionbar-embed-collection-button' | fluent }}
+        {{ 'k_actionbar-embed-collection-button' | fluent }}
       }
     </button>
   }
 
-  <div matTooltipPosition="before" [matTooltip]="'actionbar-cite-tooltip-coming-soon' | fluent">
+  <div matTooltipPosition="before" [matTooltip]="'k_actionbar-cite-tooltip-coming-soon' | fluent">
     <button mat-menu-item disabled>
       <mat-icon color="primary" class="material-symbols-filled">format_quote</mat-icon>
-      {{ 'actionbar-cite-button' | fluent }}
+      {{ 'k_actionbar-cite-button' | fluent }}
     </button>
   </div>
 </mat-menu>
@@ -207,16 +207,17 @@
 <mat-menu #usedInCompilationsMenu="matMenu">
   @for (compilation of selectHistory.usedInCompilations.compilations; track compilation._id) {
     <button mat-menu-item (click)="navigate(compilation)">
-      <mat-icon [matTooltip]="'actionbar-used-in-collections-view-tooltip' | fluent">
+      <mat-icon [matTooltip]="'k_actionbar-used-in-collections-view-tooltip' | fluent">
         folder_special
       </mat-icon>
       @if (isRecentlyAnnotated(compilation)) {
-        <mat-icon [matTooltip]="'actionbar-used-in-collections-annotated-recently-tooltip' | fluent"
+        <mat-icon
+          [matTooltip]="'k_actionbar-used-in-collections-annotated-recently-tooltip' | fluent"
           >access_time</mat-icon
         >
       }
       @if (isAnnotatedInCompilation(compilation)) {
-        <mat-icon [matTooltip]="'actionbar-used-in-collections-annotated-tooltip' | fluent">
+        <mat-icon [matTooltip]="'k_actionbar-used-in-collections-annotated-tooltip' | fluent">
           label
         </mat-icon>
       }
@@ -231,23 +232,23 @@
     @if (element | isEntity) {
       <button mat-menu-item (click)="editSettingsInViewer()" [disabled]="!canEditEntitySettings()">
         <mat-icon color="primary">settings</mat-icon>
-        <span>{{ 'actionbar-edit-menu-viewer-settings-button' | fluent }}</span>
+        <span>{{ 'k_actionbar-edit-menu-viewer-settings-button' | fluent }}</span>
       </button>
     }
     @if (canEditMetadata()) {
       <button mat-menu-item (click)="editMetadata()">
         <mat-icon color="primary">edit</mat-icon>
-        <span>{{ 'actionbar-edit-menu-metadata-button' | fluent }}</span>
+        <span>{{ 'k_actionbar-edit-menu-metadata-button' | fluent }}</span>
       </button>
     }
     <button mat-menu-item (click)="editVisibility()">
       <mat-icon color="primary">visibility</mat-icon>
-      <span>{{ 'button-visibility-and-access' | fluent }}</span>
+      <span>{{ 'k_button-visibility-and-access' | fluent }}</span>
     </button>
     @if (isFinished() && canTransferOwnership()) {
       <button mat-menu-item (click)="openTransferOwnerDialog()">
         <mat-icon color="primary">manage_accounts</mat-icon>
-        <span>{{ 'button-transfer-ownership' | fluent }}</span>
+        <span>{{ 'k_button-transfer-ownership' | fluent }}</span>
       </button>
     }
   }
@@ -264,9 +265,9 @@
           </button>
         </div>
         <p>{{ compilationDescription() }}</p>
-        <p>{{ 'actionbar-info-object-count' | fluent: { count: entityCount() } }}</p>
+        <p>{{ 'k_actionbar-info-object-count' | fluent: { count: entityCount() } }}</p>
         <p>
-          {{ 'actionbar-info-creator-label' | fluent: { name: element.creator.fullname } }}
+          {{ 'k_actionbar-info-creator-label' | fluent: { name: element.creator.fullname } }}
         </p>
       </div>
     }

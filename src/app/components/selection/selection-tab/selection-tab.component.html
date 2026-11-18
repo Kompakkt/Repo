@@ -5,7 +5,7 @@
     </button>
     <p [class.disabled]="!selectionService.hasSelection()">
       @let selectedCount = selectionService.selectedElements().length;
-      {{ 'selection-tab-count-selected' | fluent: { count: selectedCount } }}
+      {{ 'k_selection-tab-count-selected' | fluent: { count: selectedCount } }}
     </p>
 
     <div [class.disabled]="!selectionService.hasSelection()" class="selection-actions">
@@ -22,7 +22,7 @@
       [disabled]="isCollections() || !account.isAuthenticated()"
     >
       <mat-icon class="material-symbols-outlined">select_check_box</mat-icon>
-      {{ 'selection-tab-button-multi-select' | fluent }}
+      {{ 'k_selection-tab-button-multi-select' | fluent }}
     </button>
   </div>
 }

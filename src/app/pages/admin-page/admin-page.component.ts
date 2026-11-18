@@ -36,7 +36,7 @@ import {
   isUserRank,
   IUserData,
 } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { Endpoint, Response } from '@kompakkt/server-openapi';
 import { scrollToMainContent } from 'src/app/util/scroll-to-main-content';
 import { RedirectCommand, ResourceContext, ResourceResult, Router } from '@angular/router';
@@ -66,7 +66,7 @@ export const adminPageResource = (_: ResourceContext): ResourceResult | Promise<
   return {
     loginData: resource({
       loader: async () => {
-        const data = helper.verifyAuthentication('admin-page-validate-login-message');
+        const data = helper.verifyAuthentication('k_admin-page-validate-login-message');
         if (!data) {
           throw new RedirectCommand(router.parseUrl('/404'));
         }
@@ -95,7 +95,7 @@ export const adminPageResource = (_: ResourceContext): ResourceResult | Promise<
     MatButtonModule,
     MatTabsModule,
     GridElementComponent,
-    NgxFluentPipe,
+    FluentPipe,
     DatePipe,
     JsonPipe,
   ],

@@ -2,16 +2,16 @@
   <div class="image-wrapper">
     <img [src]="newsItem().imageUrl" alt="{{ newsItem().title }}" />
     @if (!newsItem().published && !isPreview()) {
-      <span class="unpublished-badge">{{ 'news-card-badge-unpublished' | fluent }}</span>
+      <span class="unpublished-badge">{{ 'k_news-card-badge-unpublished' | fluent }}</span>
     }
   </div>
 }
 @if (!newsItem().published && !newsItem().imageUrl && !isPreview()) {
-  <span class="unpublished-badge no-image">{{ 'news-card-badge-unpublished' | fluent }}</span>
+  <span class="unpublished-badge no-image">{{ 'k_news-card-badge-unpublished' | fluent }}</span>
 }
-<h3>{{ newsItem().title || (isPreview() ? ('news-card-preview-title' | fluent) : '') }}</h3>
+<h3>{{ newsItem().title || (isPreview() ? ('k_news-card-preview-title' | fluent) : '') }}</h3>
 <div class="content">
-  <p>{{ newsItem().content || (isPreview() ? ('news-card-preview-content' | fluent) : '') }}</p>
+  <p>{{ newsItem().content || (isPreview() ? ('k_news-card-preview-content' | fluent) : '') }}</p>
 </div>
 <small>{{ newsItem().date | date: 'mediumDate' }} </small>
 
@@ -20,14 +20,14 @@
     <button
       mat-icon-button
       (click)="onEdit($event)"
-      [matTooltip]="'news-card-tooltip-edit' | fluent"
+      [matTooltip]="'k_news-card-tooltip-edit' | fluent"
     >
       <mat-icon class="material-symbols-outlined">edit</mat-icon>
     </button>
     <button
       mat-icon-button
       (click)="onDelete($event)"
-      [matTooltip]="'news-card-tooltip-delete' | fluent"
+      [matTooltip]="'k_news-card-tooltip-delete' | fluent"
     >
       <mat-icon class="material-symbols-outlined">delete</mat-icon>
     </button>

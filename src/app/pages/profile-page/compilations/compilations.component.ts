@@ -30,7 +30,7 @@ import {
 } from 'src/app/components/pagination/pagination.component';
 import { SelectionContainerComponent } from 'src/app/components/selection/selection-container.component';
 import { ManageOwnershipComponent } from 'src/app/dialogs/manage-ownership/manage-ownership.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SelectionService } from 'src/app/services/selection.service';
 import { Collection, ICompilation, isCompilation } from '@kompakkt/common';
 import { MatCheckboxModule } from '@angular/material/checkbox';
@@ -62,7 +62,7 @@ import { SnackbarService } from 'src/app/services/snackbar.service';
     RouterLink,
     MatDividerModule,
     MatSlideToggleModule,
-    NgxFluentPipe,
+    FluentPipe,
     SelectionContainerComponent,
     MatCheckboxModule,
     PaginationComponent,
@@ -230,7 +230,7 @@ export class ProfileCompilationsComponent implements AfterViewInit {
   async singleRemoveCompilation(compilation: ICompilation) {
     const loginData = await this.#dialogHelper.confirmWithAuth(
       `Do you really want to delete ${compilation.name}?`,
-      'profile-compilations-validate-login-delete-message',
+      'k_profile-compilations-validate-login-delete-message',
       { name: compilation.name },
     );
     if (!loginData) return;
@@ -240,7 +240,7 @@ export class ProfileCompilationsComponent implements AfterViewInit {
   async multiRemoveCompilations() {
     const loginData = await this.#dialogHelper.confirmWithAuth(
       `Do you really want to delete these ${this.selectionService().selectedElements().length}?`,
-      'profile-compilations-validate-login-delete-many-message',
+      'k_profile-compilations-validate-login-delete-many-message',
     );
     if (!loginData) return;
     this.selectionService()

@@ -16,7 +16,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
 import { ExtenderPluginManager } from '@kompakkt/plugins/extender';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from '../../components/outlined-input/outlined-input.component';
 import { ExtenderSlotDirective } from '../../directives/extender-slot.directive';
 import { form, FormField, required, submit } from '@angular/forms/signals';
@@ -47,7 +47,7 @@ export type AuthDialogResult = {
     MatInputModule,
     MatDividerModule,
     MatButtonModule,
-    NgxFluentPipe,
+    FluentPipe,
     MatIconModule,
     OutlinedInputComponent,
     CombinedFormErrorsComponent,
@@ -67,8 +67,8 @@ export class AuthDialogComponent implements OnInit {
 
   authModel = model<AuthDialogResult>({ username: '', password: '' });
   authForm = form(this.authModel, path => {
-    required(path.username, { message: 'auth-dialog-username-required' });
-    required(path.password, { message: 'auth-dialog-password-required' });
+    required(path.username, { message: 'k_auth-dialog-username-required' });
+    required(path.password, { message: 'k_auth-dialog-password-required' });
   });
 
   async trySubmit() {
@@ -76,7 +76,7 @@ export class AuthDialogComponent implements OnInit {
     const result = await submit(this.authForm, async field => {
       const userdata = await this.account.loginOrFetch(field().value());
       if (userdata) return;
-      return { kind: 'serverError', message: 'auth-dialog-error-invalid-credentials' };
+      return { kind: 'serverError', message: 'k_auth-dialog-error-invalid-credentials' };
     });
     this.dialogRef.disableClose = false;
 

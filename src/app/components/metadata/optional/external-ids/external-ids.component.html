@@ -1,16 +1,16 @@
 <p [class]="isPhysical() ? 'metadata-header-physical' : 'metadata-header-digital'">
-  {{ 'external-ids-heading' | fluent }}
+  {{ 'k_external-ids-heading' | fluent }}
 </p>
 <app-outlined-input
   type="text"
-  [label]="'external-ids-type-label' | fluent"
-  [placeholder]="'external-ids-type-placeholder' | fluent"
+  [label]="'k_external-ids-type-label' | fluent"
+  [placeholder]="'k_external-ids-type-placeholder' | fluent"
   [formField]="tupleForm.type"
 />
 <app-outlined-input
   type="text"
-  [label]="'external-ids-value-label' | fluent"
-  [placeholder]="'external-ids-value-placeholder' | fluent"
+  [label]="'k_external-ids-value-label' | fluent"
+  [placeholder]="'k_external-ids-value-placeholder' | fluent"
   [formField]="tupleForm.value"
 />
 
@@ -21,7 +21,7 @@
     [disabled]="tupleForm().invalid()"
     (click)="addNewIdentifier()"
   >
-    {{ 'button-add' | fluent }}
+    {{ 'k_button-add' | fluent }}
   </button>
 </div>
 

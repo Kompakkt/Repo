@@ -2,7 +2,7 @@ import { Component, computed, effect, model, OnInit } from '@angular/core';
 import { MatRadioChange, MatRadioModule } from '@angular/material/radio';
 import { MatIconModule } from '@angular/material/icon';
 import { OutlinedInputComponent } from '../../outlined-input/outlined-input.component';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { isFreeLicence, Licences } from '../../../metadata/licences';
 import { KeyValuePipe } from '@angular/common';
 import { IDigitalEntityResolved } from '@kompakkt/common';
@@ -16,7 +16,7 @@ import { applyWhen, form, FormField, required } from '@angular/forms/signals';
     MatIconModule,
     MatRadioModule,
     OutlinedInputComponent,
-    NgxFluentPipe,
+    FluentPipe,
   ],
   templateUrl: './licence.component.html',
   styleUrl: './licence.component.scss',

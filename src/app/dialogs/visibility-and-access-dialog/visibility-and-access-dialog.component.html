@@ -1,13 +1,13 @@
 @if (componentType() === 'dialog') {
   <div class="visibility-header">
     <div class="visibility-title">
-      <h2>{{ 'visibility-and-access-title' | fluent }}</h2>
+      <h2>{{ 'k_visibility-and-access-title' | fluent }}</h2>
       @if (isMulti()) {
         <p [matTooltip]="multiEntityTooltip()" class="title-wrap">
           {{
             (elementType() === 'entity'
-              ? 'visibility-and-access-count-objects'
-              : 'visibility-and-access-count-collections'
+              ? 'k_visibility-and-access-count-objects'
+              : 'k_visibility-and-access-count-collections'
             ) | fluent: { count: entityCount() }
           }}
         </p>
@@ -23,13 +23,13 @@
     </button>
   </div>
 } @else {
-  <h3>{{ 'visibility-and-access-title' | fluent }}</h3>
+  <h3>{{ 'k_visibility-and-access-title' | fluent }}</h3>
 }
 
 @if (canEditVisibilityAndAccess()) {
   <div class="toggle-row">
     <mat-icon>public</mat-icon>
-    <p>{{ 'visibility-and-access-publish-label' | fluent }}</p>
+    <p>{{ 'k_visibility-and-access-publish-label' | fluent }}</p>
     <mat-slide-toggle
       [checked]="published()"
       (change)="togglePublished($event.checked)"
@@ -40,7 +40,7 @@
 
 @if (isCompilationEmpty() && published()) {
   <small class="text-warning">
-    {{ 'visibility-and-access-empty-collection-message' | fluent }}
+    {{ 'k_visibility-and-access-empty-collection-message' | fluent }}
   </small>
 }
 
@@ -48,7 +48,7 @@
   @if (elementType() === 'entity') {
     <div class="toggle-row">
       <mat-icon>file_download</mat-icon>
-      <p>{{ 'visibility-and-access-download-label' | fluent }}</p>
+      <p>{{ 'k_visibility-and-access-download-label' | fluent }}</p>
       <mat-slide-toggle
         [checked]="download()"
         (change)="toggleDownload($event.checked)"
@@ -70,7 +70,7 @@
 
 <div class="access-header">
   <mat-icon>person_add</mat-icon>
-  <h3>{{ 'visibility-and-access-access-heading' | fluent }}</h3>
+  <h3>{{ 'k_visibility-and-access-access-heading' | fluent }}</h3>
 </div>
 
 @if (canEditVisibilityAndAccess()) {
@@ -78,7 +78,7 @@
     <app-outlined-input
       [autocomplete]="userAuto"
       [formField]="searchForm"
-      [label]="'visibility-and-access-add-person-placeholder' | fluent"
+      [label]="'k_visibility-and-access-add-person-placeholder' | fluent"
       icon="search"
     >
       <mat-autocomplete #userAuto="matAutocomplete" (optionSelected)="userSelected($event)">
@@ -90,7 +90,7 @@
       </mat-autocomplete>
     </app-outlined-input>
   } @else {
-    <p>{{ 'visibility-and-access-accounts-loading' | fluent }}</p>
+    <p>{{ 'k_visibility-and-access-accounts-loading' | fluent }}</p>
   }
 }
 <form>
@@ -104,7 +104,7 @@
       @if (access.role === 'owner') {
         <mat-select value="owner" disabled>
           <mat-option value="owner">{{
-            'visibility-and-access-member-role-owner' | fluent
+            'k_visibility-and-access-member-role-owner' | fluent
           }}</mat-option>
         </mat-select>
       } @else {
@@ -120,7 +120,7 @@
           }
           @if (isMulti() && access.displayRole === 'mixed') {
             <mat-option value="mixed" disabled>
-              {{ 'visibility-and-access-member-role-mixed' | fluent }}
+              {{ 'k_visibility-and-access-member-role-mixed' | fluent }}
             </mat-option>
           }
         </mat-select>
@@ -147,16 +147,16 @@
   @if (canEditVisibilityAndAccess()) {
     <div class="end-dialog-buttons">
       <button mat-stroked-button color="primary" (click)="cancel()">
-        {{ 'button-cancel' | fluent }}
+        {{ 'k_button-cancel' | fluent }}
       </button>
       <button mat-flat-button color="primary" (click)="save()">
-        {{ 'button-save' | fluent }}
+        {{ 'k_button-save' | fluent }}
       </button>
     </div>
   } @else {
     <div class="end-dialog-buttons">
       <button mat-flat-button color="primary" (click)="cancel()">
-        {{ 'button-ok' | fluent }}
+        {{ 'k_button-ok' | fluent }}
       </button>
     </div>
   }

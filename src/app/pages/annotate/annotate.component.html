@@ -1,16 +1,16 @@
 @if (showDemo()) {
-  <h1>{{ 'annotate-heading' | fluent }}</h1>
+  <h1>{{ 'k_annotate-heading' | fluent }}</h1>
 
   <div>
-    <h2>{{ 'annotate-help-what-heading' | fluent }}</h2>
+    <h2>{{ 'k_annotate-help-what-heading' | fluent }}</h2>
 
-    <p>{{ 'annotate-help-what-text' | fluent }}</p>
+    <p>{{ 'k_annotate-help-what-text' | fluent }}</p>
   </div>
 
   <div>
-    <h2>{{ 'annotate-help-how-heading' | fluent }}</h2>
+    <h2>{{ 'k_annotate-help-how-heading' | fluent }}</h2>
 
-    <p>{{ 'annotate-help-how-text' | fluent }}</p>
+    <p>{{ 'k_annotate-help-how-text' | fluent }}</p>
 
     <button
       mat-flat-button
@@ -20,17 +20,17 @@
       (click)="dialogHelper.openViewerDialog({ mode: 'annotation' })"
     >
       <mat-icon>location_on</mat-icon>
-      <span>{{ 'annotate-help-demo-button' | fluent }}</span>
+      <span>{{ 'k_annotate-help-demo-button' | fluent }}</span>
     </button>
   </div>
 
   <div>
-    <h2>{{ 'annotate-annotations-heading' | fluent }}</h2>
+    <h2>{{ 'k_annotate-annotations-heading' | fluent }}</h2>
 
     @if (account.isAuthenticated()) {
       @if (account.annotations(); as annotations) {
         @if (annotations.length > 0) {
-          <p>{{ 'annotate-annotations-message' | fluent }}</p>
+          <p>{{ 'k_annotate-annotations-message' | fluent }}</p>
 
           @if (annotatedEntitiesAndCompilations(); as related) {
             <div class="entity-grid">
@@ -39,16 +39,16 @@
               }
             </div>
           } @else {
-            <p>{{ 'annotate-annotations-loading' | fluent }}</p>
+            <p>{{ 'k_annotate-annotations-loading' | fluent }}</p>
             <mat-progress-bar mode="indeterminate" />
           }
         } @else {
-          <p>{{ 'annotate-annotations-empty' | fluent }}</p>
+          <p>{{ 'k_annotate-annotations-empty' | fluent }}</p>
 
           <div class="button-row">
             <button mat-flat-button class="pill" color="primary" routerLink="/profile">
               <mat-icon>account_circle</mat-icon>
-              <span>{{ 'annotate-manage-profile-button' | fluent }}</span>
+              <span>{{ 'k_annotate-manage-profile-button' | fluent }}</span>
             </button>
             <button
               mat-flat-button
@@ -57,17 +57,17 @@
               (click)="dialogHelper.editEntity()"
             >
               <mat-icon class="material-symbols-filled">deployed_code</mat-icon>
-              <span>{{ 'button-new-object' | fluent }}</span>
+              <span>{{ 'k_button-new-object' | fluent }}</span>
             </button>
           </div>
         }
       }
     } @else {
       @if (account.isWaitingForLogin()) {
-        <p>{{ 'annotate-account-loading' | fluent }}</p>
+        <p>{{ 'k_annotate-account-loading' | fluent }}</p>
         <mat-progress-bar mode="indeterminate" />
       } @else {
-        <p>{{ 'annotate-login-required-message' | fluent }}</p>
+        <p>{{ 'k_annotate-login-required-message' | fluent }}</p>
       }
     }
   </div>

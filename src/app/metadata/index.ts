@@ -142,15 +142,15 @@ export const isFormFieldGroupValue = (key: string): key is FormFieldGroupsValues
 };
 
 export const FormFieldGroupLabelKeys = {
-  General: 'entity-tab-general',
-  Licence: 'entity-tab-licence',
-  RelatedAgents: 'entity-tab-related-agents',
-  Creation: 'entity-tab-creation',
-  Identifiers: 'entity-tab-identifiers',
-  Links: 'entity-tab-links',
-  BiblioRefs: 'entity-tab-biblio-refs',
-  MetadataFiles: 'entity-tab-metadata-files',
-  ReferenceObject: 'entity-tab-reference-object',
+  General: 'k_entity-tab-general',
+  Licence: 'k_entity-tab-licence',
+  RelatedAgents: 'k_entity-tab-related-agents',
+  Creation: 'k_entity-tab-creation',
+  Identifiers: 'k_entity-tab-identifiers',
+  Links: 'k_entity-tab-links',
+  BiblioRefs: 'k_entity-tab-biblio-refs',
+  MetadataFiles: 'k_entity-tab-metadata-files',
+  ReferenceObject: 'k_entity-tab-reference-object',
 } as const satisfies Record<FormFieldGroupsKeys, string>;
 
 // Error kinds of the metadata validators are the group titles themselves
@@ -169,13 +169,13 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
     if (value.title.trim().length === 0)
       errors.push({
         kind: FormFieldGroups.General,
-        message: 'entity-validation-title-required',
+        message: 'k_entity-validation-title-required',
       });
 
     if (value.description.trim().length === 0)
       errors.push({
         kind: FormFieldGroups.General,
-        message: 'entity-validation-description-required',
+        message: 'k_entity-validation-description-required',
       });
 
     return errors;
@@ -187,13 +187,13 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
     if (licence.length === 0)
       return {
         kind: FormFieldGroups.Licence,
-        message: 'entity-validation-licence-required',
+        message: 'k_entity-validation-licence-required',
       };
 
     if (!isFreeLicence(licence) && (value.licenceAttribution?.trim().length ?? 0) === 0)
       return {
         kind: FormFieldGroups.Licence,
-        message: 'entity-validation-licence-attribution-required',
+        message: 'k_entity-validation-licence-attribution-required',
       };
   });
 
@@ -203,7 +203,7 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
     if (agents.length === 0)
       return {
         kind: FormFieldGroups.RelatedAgents,
-        message: 'entity-validation-agents-required',
+        message: 'k_entity-validation-agents-required',
       };
 
     const errors = new Array<ValidationError>();
@@ -211,13 +211,13 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
     if (!entityHasRole(value, 'RIGHTS_OWNER'))
       errors.push({
         kind: FormFieldGroups.RelatedAgents,
-        message: 'entity-validation-rights-owner-required',
+        message: 'k_entity-validation-rights-owner-required',
       });
 
     if (!entityHasRole(value, 'CONTACT_PERSON'))
       errors.push({
         kind: FormFieldGroups.RelatedAgents,
-        message: 'entity-validation-contact-person-required',
+        message: 'k_entity-validation-contact-person-required',
       });
 
     return errors;
@@ -232,19 +232,19 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
     if (value.title.trim().length === 0)
       errors.push({
         kind: FormFieldGroups.ReferenceObject,
-        message: 'entity-validation-title-required',
+        message: 'k_entity-validation-title-required',
       });
 
     if (value.description.trim().length === 0)
       errors.push({
         kind: FormFieldGroups.ReferenceObject,
-        message: 'entity-validation-description-required',
+        message: 'k_entity-validation-description-required',
       });
 
     if (value.place.name.trim().length === 0)
       errors.push({
         kind: FormFieldGroups.ReferenceObject,
-        message: 'entity-validation-place-name-required',
+        message: 'k_entity-validation-place-name-required',
       });
 
     return errors;

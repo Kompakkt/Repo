@@ -5,19 +5,13 @@ import { MatTooltipModule } from '@angular/material/tooltip';
 import { AnimatedImageDirective } from 'src/app/directives/animated-image.directive';
 import { getServerUrl } from 'src/app/util/get-server-url';
 import { IPublicProfile, ProfileType } from '@kompakkt/common';
-import { NgxFluentPipe } from '@apappas1129/ngx-fluent';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-profile-page-header',
   templateUrl: './profile-page-header.component.html',
   styleUrls: ['./profile-page-header.component.scss'],
-  imports: [
-    MatIconModule,
-    MatButtonModule,
-    MatTooltipModule,
-    NgxFluentPipe,
-    AnimatedImageDirective,
-  ],
+  imports: [MatIconModule, MatButtonModule, MatTooltipModule, FluentPipe, AnimatedImageDirective],
 })
 export class ProfilePageHeaderComponent {
   profileData = input<IPublicProfile | undefined>();
