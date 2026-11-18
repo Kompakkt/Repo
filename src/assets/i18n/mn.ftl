@@ -1,1802 +1,1204 @@
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-hero-subtitle = 'cause the world is multidimensional.
+k_home-hero-subtitle = потому что мир — многомерен.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-hero-iiif-tagline = An open source 3D viewer working towards IIIF compliance
+k_home-hero-iiif-tagline = IIIF ᠵᠢᠨ ᠲᠣᠭᠲᠠᠭᠠᠯ ۶ᠳᠤ ᠨᠡᠢᠴᠡᠬᠦ ۶ᠪᠡᠷ ᠠᠵᠢᠯᠯᠠᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠨᠡᠭᠡᠭᠡᠯᠲᠡᠲᠦ ᠰᠤᠷᠪᠤᠯᠵᠢ ۶ᠶᠢᠨ 3D ᠦᠵᠡᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-formats = Wide format variety
+k_home-features-formats = ᠥᠷᠭᠡᠨ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠣᠯᠠᠨ ᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-formats-text = We support a comprehensive range of formats including 3D models, point clouds, and Gaussian splatting models.
+k_home-features-formats-text = ᠪᠢᠳᠡ 3D ᠮᠣᠳᠧᠯᠲᠤ ᠮ᠋ᠢᠺᠰ ᠂ ᠴᠡᠭ ۶ᠦ۰ᠨ ᠡᠭᠦᠯᠡ ᠪᠣᠯᠤᠨ ᠭᠣᠸᠠᠨ ᠢᠶᠣᠣ ᠰᠲ۰ ᠪᠲ۰ ᠮᠣᠳᠧᠯᠲᠤ ᠮ᠋ᠢᠺᠰ ᠪᠠᠭᠲᠠᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-explore = Explore, Annotate, Collaborate
+k_home-features-explore = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ ᠂ ᠨᠠᠷᠢᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ ᠂ ᠬᠠᠮᠲᠤᠷᠠᠨ ᠠᠵᠢᠯᠯᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-explore-text = Explore and annotate objects in 3D, create your own collections and collaborate within your community.
+k_home-features-explore-text = 3D ᠳᠣᠲᠣᠷ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠵᠦ ᠂ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠬᠠᠮᠲᠤᠪᠠᠷ ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠪᠠ ᠨᠡᠢᠭᠡᠮ ᠳᠣᠲᠣᠷ۳ᠠ ᠬᠠᠮᠵᠢᠯᠴᠠᠨ ᠠᠵᠢᠯᠯᠠᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-open-source = Open source
+k_home-features-open-source = ᠨᠡᠭᠡᠭᠡᠯᠲᠡ ᠰᠤᠳᠤᠯᠤᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-open-source-text = Kompakkt is free and open source. Everyone is invited to contribute and help us build the future of 3D viewing.
+k_home-features-open-source-text = Kompakkt ᠪᠣᠯ ᠰᠦᠢᠳᠬᠡᠯ ᠥᠬᠡᠢ ᠪᠠ ᠨᠡᠭᠡᠭᠡᠯᠲᠡᠲᠦ ᠰᠤᠳᠤᠯᠭᠠᠨ ۶ᠤ۰ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠮᠥᠨ ᠃ ᠬᠥᠮᠦᠨ ᠪᠣᠯᠭᠠᠨ 3D ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠢᠷᠡᠭᠡᠳᠦᠢ ۶ᠶ۰ᠢ ᠪᠠᠢᠭᠤᠯᠬᠤ ۶ᠳ۰ᠤ۱ ᠬᠤᠪᠢ ᠨᠡᠮᠡᠷᠢ ᠦᠵᠡᠭᠦᠯᠵᠦ ᠬᠠᠪᠰᠤᠷᠬᠤ ۶ᠶ۰ᠢ ᠤᠷᠢᠶᠠᠯᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news = Latest updates and blog posts
+k_home-news = ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ ᠰᠢᠨᠡᠳᠬᠡᠯᠲᠡ ᠪᠣᠯᠤᠨ ᠬᠡᠪᠯᠡᠯ ۶ᠦᠨ ᠪᠢᠴᠢᠮᠡᠯ ᠵᠣᠬᠢᠶᠠᠯᠲᠠᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-add = Add news
+k_home-news-add = ᠰᠣᠨᠢᠨ ᠨᠡᠮᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-unpublished-hide = Hide unpublished news
+k_home-news-unpublished-hide = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-unpublished-show = Show unpublished news
+k_home-news-unpublished-show = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-heading = Explore
+k_explore-heading = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filters-active = You have activated filters, modifying the search results
+k_explore-filters-active = ᠲᠠ ᠫᠿᠷ ᠲ۰ᠦᠭᠡᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠂ ᠨᠡᠩᠵᠢᠯᠲᠡ ۶ᠶᠢᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-loading-hint = Loading results. This can sometimes take a moment
+k_explore-loading-hint = ᠦᠷ۳ᠡ ᠲᠦᠩ ۶ᠢ ᠰᠠᠪᠠᠯᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃ ᠵᠠᠷᠢᠮ ᠦᠶ۳ᠡ ᠨᠢ ᠵᠢᠭᠠᠬᠠᠨ ᠴᠠᠭ ᠬᠡᠷᠡᠭᠰᠡᠬᠦ ᠮᠠᠭᠠᠳ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-no-results = No results found
+k_explore-no-results = ᠰᠲ۰ᠣᠺ ᠡᠷᠢᠵᠦ ᠣᠯᠤᠭᠰᠠᠨ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-clear-filters-hint = Try clearing some filters or changing the search text to find more results.
+k_explore-clear-filters-hint = ᠨᠡᠩ ᠣᠯᠠᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ᠣᠯᠬᠤ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠵᠠᠷᠯᠢᠭ ᠵᠢᠭᠠᠬᠠᠨ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠪᠤᠶᠤ ᠡᠷᠢᠯᠲᠡ ۶ᠶ۰ᠢᠨ ᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠵᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-paginator = Page { $currentPage } of { $totalPages }
+k_explore-paginator = ᠬᠣᠭᠣᠯᠠ ᠱᠢ { $totalPages } ᠶᠢᠨ { $currentPage }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-paginator-results = Results { $fromItem } - { $toItem } of { $totalItems } results
+k_explore-paginator-results = ᠦᠷ۳ᠡ ᠲᠦᠩ { $fromItem } - { $toItem } ᠂ ᠨᠡᠶᠢᠲᠡ { $totalItems } ᠦᠷ۳ᠡ ᠲᠦᠩ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-newest = Most recent
+k_explore-filter-option-sort-by-newest = ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-most-popular = Most popular
+k_explore-filter-option-sort-by-most-popular = ᠬᠠᠮᠤᠭ ᠲᠣᠭᠣᠳᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-most-annotations = Most annotations
+k_explore-filter-option-sort-by-most-annotations = ᠣᠯᠠᠩᠬᠢ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-alphabetical-ascending = Alphabetical (A-Z)
+k_explore-filter-option-sort-by-alphabetical-ascending = ᠰᠢᠰᠲ۰ᠧᠮ ۶ᠦᠨ ᠵᠢᠭᠰᠠᠯ (A-Z)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-alphabetical-descending = Alphabetical (Z-A)
+k_explore-filter-option-sort-by-alphabetical-descending = ᠰᠢᠰᠲ۰ᠧᠮ ۶ᠦᠨ ᠵᠢᠭᠰᠠᠨ (Z-A)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-model = 3D models
+k_explore-filter-option-media-type-model = 3D ᠮᠣᠳᠧᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-cloud = Point clouds
+k_explore-filter-option-media-type-cloud = ᠲᠣᠭᠯᠠᠭᠠᠮ ۶ᠤ۰ᠨ ᠡᠭᠦᠯᠡᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-splat = 3D Gaussian splats
+k_explore-filter-option-media-type-splat = 3D ᠭᠣᠸᠠᠨ ᠰᠲ۰ ᠪᠳᠦᠷᠢᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-image = Images
+k_explore-filter-option-media-type-image = ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-video = Videos
+k_explore-filter-option-media-type-video = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-audio = Audio
+k_explore-filter-option-media-type-audio = ᠳᠠᠭᠤᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-annotation-with = With annotations
+k_explore-filter-option-annotation-with = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠢᠭᠠᠪᠤᠷᠢ᠙ᠳᠠᠭ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-annotation-without = Without annotations
+k_explore-filter-option-annotation-without = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠦᠭᠡ ᠥᠬᠡᠶ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-owner = Owner
+k_explore-filter-option-access-owner = ᠥᠮᠴᠢᠲᠡᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-editor = Editor
+k_explore-filter-option-access-editor = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-viewer = Viewer
+k_explore-filter-option-access-viewer = ᠦᠵᠡᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-misc-downloadable = Downloadable
+k_explore-filter-option-misc-downloadable = ᠳᠡᠯᠭᠡᠨ ᠤᠭᠰᠠᠷᠠᠵᠤ ᠪᠣᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-cc0 = CC0
+k_explore-filter-option-licence-cc0 = CC0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-pdm = PDM 1.0
+k_explore-filter-option-licence-pdm = PDM 1.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by = CC BY 4.0
+k_explore-filter-option-licence-by = CC BY 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-sa = CC BY-SA 4.0
+k_explore-filter-option-licence-by-sa = CC BY-SA 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nd = CC BY-ND 4.0
+k_explore-filter-option-licence-by-nd = CC BY-ND 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc = CC BY-NC 4.0
+k_explore-filter-option-licence-by-nc = CC BY-NC 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc-sa = CC BY-NC-SA 4.0
+k_explore-filter-option-licence-by-nc-sa = CC BY-NC-SA 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc-nd = CC BY-NC-ND 4.0
+k_explore-filter-option-licence-by-nc-nd = CC BY-NC-ND 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-all-rights-reserved = All rights reserved
+k_explore-filter-option-licence-all-rights-reserved = ᠡᠷᠬᠡ ᠪᠦᠬᠦᠨ ۶ᠢ۰ ᠬᠠᠮᠠᠭᠠᠯᠠᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-user-documentation-link = User Documentation
+k_footer-user-documentation-link = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠦᠨ ᠮᠡᠳᠡᠭᠡᠯᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-github-landing-alt = Kompakkt on Github - Landing Page
+k_footer-github-landing-alt = Kompakkt ᠨᠢ Github ᠳᠡᠭᠡᠷ۳ᠡ — ᠭᠠᠷᠬᠤ ᠬᠥᠩᠭᠡᠨ ᠬᠠᠭᠤᠳᠠᠰᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-about-link = About
+k_footer-about-link = ᠲᠤᠬᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-imprint-link = Imprint
+k_footer-imprint-link = ᠲᠠᠷᠬᠠᠭᠠᠭᠰᠠᠨ ᠮᠡᠳᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-privacy-policy-link = Privacy Policy
+k_footer-privacy-policy-link = ᠨᠢᠭᠤᠴᠠ ۶ᠶ۰ᠢ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ ᠲᠥᠷᠥᠯ ᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-terms-of-use-link = Terms of Use
+k_footer-terms-of-use-link = ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠨᠥᠬᠥᠴᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-consortium-link = Consortium
+k_footer-consortium-link = ᠬᠠᠮᠲᠤᠷᠠᠯᠴᠠᠭᠠᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-confirmation-dialog-no-button = No
+k_confirmation-dialog-no-button = ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-confirmation-dialog-yes-button = Yes
+k_confirmation-dialog-yes-button = ᠵᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-title = Forgot your username?
+k_forgot-username-dialog-title = ᠲᠠᠨ ᠤ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷ۳ᠡ ۶ᠶ۰ᠢ ᠮᠠᠷᠲᠠᠪᠠᠯ �?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-hint = You can request your username using your e-mail address!
+k_forgot-username-dialog-hint = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠨ ᠴᠢᠮ۳ᠠ ۶ᠶᠢᠨ ᠡᠮᠬᠢᠳᠭᠡᠯ ᠬᠠᠶᠢᠭ ۶ᠢᠶᠠᠷ ᠭᠤᠶᠤᠴᠢᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-submit = Send e-mail
+k_forgot-username-dialog-submit = ᠡᠮᠬᠢᠳᠭᠡᠭᠰᠡᠨ ᠡᠮᠬᠢᠳᠭᠡᠯ ᠶᠠᠪᠤᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-title = Forgot your password?
+k_forgot-password-dialog-title = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠦᠭᠡᠰ ۶ᠢ ᠮᠠᠷᠲᠠᠴᠢᠬᠠᠵᠠᠢ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-hint = You can request your password using your username and will receive a mail!
+k_forgot-password-dialog-hint = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠨᠢ ᠨᠢᠭᠤᠴᠠ ᠨᠣᠮᠧᠷ ᠭᠤᠶᠤᠵᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠺᠠᠷᠲ ᠣᠯᠬᠤ ᠪᠣᠯᠤᠨ۳ᠠ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-username-label = Enter your username
+k_forgot-password-dialog-username-label = ᠲᠠᠨ ᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠨᠡᠷ۳ᠡ ۶ᠶᠢ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-submit = Submit password request
+k_forgot-password-dialog-submit = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠭᠤᠶᠤᠴᠢᠯᠠᠯ ᠬᠦᠷᠭᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-reset-password-dialog-title = Choose a new password
+k_reset-password-dialog-title = ᠱᠢᠨ۳ᠡ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-reset-password-dialog-submit = Change your password
+k_reset-password-dialog-submit = ᠴᠢᠨᠦ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠰ ۶ᠢ ᠰᠣᠯᠢᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-explore = Explore
+k_button-explore = ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-open = Open
+k_button-open = ᠨᠡᠭᠡᠭᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-add = Add
+k_button-add = ᠨᠡᠮᠡᠵᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-add-to-collection = Add to collection
+k_button-add-to-collection = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ۶ᠳᠤ ᠨᠡᠮᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-annotate = Annotate
+k_button-annotate = ᠨᠠᠷᠢᠨ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-visibility-and-access = Visibility and access
+k_button-visibility-and-access = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-transfer-ownership = Transfer ownership
+k_button-transfer-ownership = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶᠢ ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-delete = Delete
+k_button-delete = ᠬᠠᠰᠤᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-cancel = Cancel
+k_button-cancel = ᠬᠦᠴᠦᠨ ᠬᠦᠢᠪᠡᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-save = Save
+k_button-save = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-next = Next
+k_button-next = ᠳᠠᠷᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-back = Back
+k_button-back = ᠬᠣᠢᠱᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-ok = Ok
+k_button-ok = ᠵᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-login = Login
+k_button-login = ᠨᠡᠷᠡᠢᠳᠦᠨ ᠣᠷᠣᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-register = Register
+k_button-register = ᠨᠣᠮᠧᠷ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-logout = Logout
+k_button-logout = ᠭᠠᠷᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-new-object = New object
+k_button-new-object = ᠱᠢᠨ۳ᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-notfound-message-missing-resource = The resource you requested does not exist.
+k_notfound-message-missing-resource = ᠲᠠ ᠭᠤᠶᠤᠴᠢᠭᠰᠠᠨ ᠡᠬᠢ ᠪᠠᠶᠠᠯᠢᠭ ᠣᠷᠣᠰᠢᠵᠤ ᠦᠭᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-tooltip-view-object = Click to view object
+k_grid-element-tooltip-view-object = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠯᠠᠨ ᠦᠵᠡᠭᠡᠷᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-tooltip-view-collection = Click to view collection
+k_grid-element-tooltip-view-collection = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠦᠵᠡᠬᠦ ۶ᠳ۰ᠦ۲ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠳᠠᠮᠵᠢᠭᠤᠯᠤᠨ ᠬᠠᠷᠢᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-badge-private = Private
+k_grid-element-badge-private = ᠬᠤᠪᠢ ۶ᠶ۰ᠢᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-uploaded-by-heading = Published by
+k_uploaded-by-heading = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠨᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-image-alt = Profile picture of { $name }
+k_profile-image-alt = { $name } ᠭᠡᠳᠡᠭ ᠬᠥᠮᠦᠨ ۶ᠦ۱ ᠭᠡᠷᠡᠯ ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-logo-custom-alt = Custom Kompakkt Logo
+k_logo-custom-alt = ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ Kompakkt ᠲᠣᠭᠲᠠᠭᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-logo-alt = Kompakkt Logo
+k_logo-alt = Kompakkt ᠲᠥᠰᠦᠪ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-search-bar-placeholder = Search
+k_search-bar-placeholder = ᠡᠷᠢᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-badge-unpublished = Unpublished
+k_news-card-badge-unpublished = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-tooltip-edit = Edit
+k_news-card-tooltip-edit = ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-tooltip-delete = Delete
+k_news-card-tooltip-delete = ᠬᠠᠰᠤᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-preview-title = Preview title
+k_news-card-preview-title = ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ ᠭᠠᠷᠴᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-preview-content = Preview content text...
+k_news-card-preview-content = ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ ᠠᠭᠤᠯᠠᠨ۳ᠠ ۶ᠶᠢᠨ ᠢᠯᠡᠳᠭᠡᠯ ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-title = Remove objects from collection
+k_remove-from-compilation-dialog-title = ᠬᠠᠮᠲᠤᠪᠠᠷ ᠴᠤᠭᠯᠠᠭᠠᠨ ۶ᠠᠴᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-hint = Select the objects you want to remove from this collection.
+k_remove-from-compilation-dialog-hint = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠠᠴᠠ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠭᠡᠵᠦ ᠪᠠᠶᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠭᠠᠷᠭᠠᠭᠠᠷᠠᠢ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-submit = Remove selected
+k_remove-from-compilation-dialog-submit = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-selection-tab-count-selected = { $count } selected
+k_selection-tab-count-selected = { $count } ᠰᠣᠩᠭᠣᠭᠳᠠᠪᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-selection-tab-button-multi-select = Multi-select
+k_selection-tab-button-multi-select = ᠣᠯᠠᠨ ᠰᠣᠩᠭᠣᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-sort-by-label = Sort by
+k_explore-filter-sidenav-sort-by-label = ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-media-types-label = Media types
+k_explore-filter-sidenav-media-types-label = ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ۶ᠤ۰ᠨ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-annotations-label = Annotations
+k_explore-filter-sidenav-annotations-label = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-access-label = Access
+k_explore-filter-sidenav-access-label = ᠣᠷᠣᠵᠤ ᠨᠡᠪᠲᠡᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-licences-label = Licences
+k_explore-filter-sidenav-licences-label = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-misc-label = Other
+k_explore-filter-sidenav-misc-label = ᠪᠤᠰᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-show-results-button = Show results
+k_explore-filter-sidenav-show-results-button = ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠨᠡᠶᠢᠲᠡᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-clear-all-button = Clear all
+k_explore-filter-sidenav-clear-all-button = ᠪᠦᠬᠦᠨ ۶ᠢ ᠴᠡᠪᠡᠷᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-title = Filter and sort
+k_explore-filter-sidenav-title = ᠫᠿᠸᠷ ᠯᠡᠬᠦ ᠪᠠ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-heading = Home
+k_home-heading = ᠭᠡᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-contact-heading = Contact
+k_contact-heading = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-heading = Admin
+k_admin-heading = ᠵᠠᠰᠠᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-sidenav-list-title = Navigation
+k_sidenav-list-title = ᠨᠠᠭᠠᠳᠤᠵᠠᠬ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-title = Register
+k_register-dialog-title = ᠨᠥᠬᠥᠵᠦ ᠲᠡᠮᠳᠡᠭᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-mail-label = E-Mail address
+k_register-dialog-mail-label = ᠡᠯᠧᠺᠲ۰ᠷᠣᠨ ᠵᠠᠬᠢᠳᠠᠯ ۶ᠤᠨ ᠬᠠᠶᠢᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-prename-label = First name
+k_register-dialog-prename-label = ᠨᠡᠷ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-surname-label = Last name
+k_register-dialog-surname-label = ᠪᠡᠷᠭᠡ ᠨᠡᠷ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-username-label = Username
+k_register-dialog-username-label = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-password-label = Password
+k_register-dialog-password-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-password-repeat-label = Repeat password
+k_register-dialog-password-repeat-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ ۶ᠶᠢ ᠳᠠᠬᠢᠨ ᠳᠠᠪᠲᠠᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-submit = Create new account
+k_register-dialog-submit = ᠱᠢᠨ۳ᠡ ᠳᠠᠩᠰᠠ ᠡᠭᠦᠳᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-has-account-hint = Already have an account?
+k_register-dialog-has-account-hint = ᠨᠢᠭᠡᠨᠲᠡ ᠳᠠᠩᠰᠠ ᠪᠠᠢᠨ۳ᠠ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-login-link = Login
+k_register-dialog-login-link = ᠨᠡᠷᠡᠢᠳᠦᠨ ᠣᠷᠣᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-title-profile = Edit profile
+k_profile-page-edit-title-profile = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-title-organization = Edit organizational profile
+k_profile-page-edit-title-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠲᠣᠪᠴᠢ ᠢᠷᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-change-picture = Change profile picture
+k_profile-page-edit-change-picture = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠵᠢᠰᠦ ᠭᠣᠶᠣᠯᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-name-label = Name
+k_profile-page-edit-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-organization-name-placeholder = Enter the name of your organization
+k_profile-page-edit-organization-name-placeholder = ᠲᠠᠨ ᠤ ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ۶ᠢ ᠳᠠᠭᠤᠳᠠᠨ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-display-name-label = Display name
+k_profile-page-edit-display-name-label = ᠭᠠᠷᠭᠠᠬᠤ ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-display-name-placeholder = Enter the name you want displayed on your profile page
+k_profile-page-edit-display-name-placeholder = ᠲᠠᠨ ᠤ ᠬᠦᠷᠭᠡᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠢ ᠨᠡᠷ۳ᠡ ۶ᠶᠢ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤᠨ ᠬᠠᠭᠤᠳᠠᠰᠤᠨ ۶ᠳᠤ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-location-label = Location
+k_profile-page-edit-location-label = ᠪᠠᠢᠷᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-location-placeholder = Enter your location
+k_profile-page-edit-location-placeholder = ᠲᠠᠨ ᠤ ᠪᠠᠶᠭ۳ᠠ ᠭᠠᠵᠠᠷ ۶ᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-website-label = Website
+k_profile-page-edit-website-label = ᠰᠦᠯᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-website-placeholder = Enter your website
+k_profile-page-edit-website-placeholder = ᠲᠠᠨ ᠤ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠥᠷᠲᠡᠭᠡ ۶ᠶᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-description-label = Description
+k_profile-page-edit-description-label = ᠲᠣᠳᠣᠷᠬᠠᠶᠢᠯᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-description-placeholder = Add a short description
+k_profile-page-edit-description-placeholder = ᠣᠬᠣᠷ ᠳᠦᠷᠰᠦ ᠨᠡᠮᠡᠵᠦ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-label = Member
+k_profile-page-edit-member-label = ᠭᠡᠱᠢᠭᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-add-person-placeholder = Add persons
+k_profile-page-edit-add-person-placeholder = ᠬᠥᠮᠦᠰ ۶ᠢ ᠨᠡᠮᠡᠵᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-members-loading = Fetching accounts...
+k_profile-page-edit-members-loading = ᠳᠠᠩᠰᠠᠨ ᠡᠷᠦᠬᠡ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-members-load-failed = Members could not be loaded.
+k_profile-page-edit-members-load-failed = ᠭᠡᠱᠢᠭᠦᠨᠺᠣᠮᠢᠰ ۶ᠢ۰ ᠳᠠᠭᠤᠯᠵᠤ ᠳᠠᠢᠯᠠᠬᠤ ᠦᠭᠡᠢ ᠪᠠᠢᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-role-admin = Admin
+k_profile-page-edit-member-role-admin = ᠵᠠᠰᠠᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-role-member = Member
+k_profile-page-edit-member-role-member = ᠭᠡᠱᠢᠭᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-general = General information
+k_entity-tab-general = ᠨᠡᠢᠲᠡ ᠮᠡᠳᠡᠯᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-licence = Licence
+k_entity-tab-licence = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-related-agents = Related persons and institutions
+k_entity-tab-related-agents = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-creation = Creation
+k_entity-tab-creation = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-identifiers = External Identifiers
+k_entity-tab-identifiers = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠠᠨᠢᠬᠤ ᠬᠡᠮᠵᠢᠭᠦᠯᠦᠯᠲᠡᠺᠳ۰ᠣᠺᠲ۰ᠣᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-links = External Links
+k_entity-tab-links = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠳᠦᠷᠰᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-biblio-refs = Bibliographic references
+k_entity-tab-biblio-refs = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-metadata-files = Metadata files
+k_entity-tab-metadata-files = ᠮᠧᠳᠠᠯ ᠰᠣᠷᠪᠢᠶᠠᠨ ᠫᠠᠶᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-reference-object = Reference object
+k_entity-tab-reference-object = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-optional-metadata-heading = Optional metadata:
+k_entity-optional-metadata-heading = ᠰᠠᠶᠢᠨ ᠪᠣᠯᠬᠤ ᠮᠧᠳᠠᠯ ᠵᠦᠶᠯᠡᠰ ᠄
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tooltip-required-fields = Section contains required fields
+k_entity-tooltip-required-fields = ᠬᠡᠰᠡᠭ ۶ᠲᠦ ᠴᠢᠬᠤᠯᠠ ᠬᠦᠷᠢᠶᠡᠨ ۶ᠲᠡᠶ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-title-required = Title is required
+k_entity-validation-title-required = ᠭᠠᠷᠴᠠᠭ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-description-required = Description is required
+k_entity-validation-description-required = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠴᠢᠬᠤᠯᠠᠲᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-licence-required = Licence is required
+k_entity-validation-licence-required = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ᠴᠢᠬᠤᠯᠠᠲᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-licence-attribution-required = This licence requires an attribution
+k_entity-validation-licence-attribution-required = ᠡᠨᠡ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ۶ᠳᠦ ᠬᠠᠷᠢᠭᠤ ᠨᠡᠷᠡᠢᠳᠬᠦ ۶ᠶᠢ ᠱᠠᠭᠠᠷᠳᠠᠳᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-agents-required = At least one agent is required
+k_entity-validation-agents-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠲᠤᠰᠢᠶᠠᠯᠲᠠᠨ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-rights-owner-required = At least one rights owner is required
+k_entity-validation-rights-owner-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠡᠷᠬᠡ ۶ᠶᠢᠨ ᠡᠵᠡᠳ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-contact-person-required = At least one contact person is required
+k_entity-validation-contact-person-required = ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ᠨᠢᠭᠡ ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-place-name-required = Place requires at least a name
+k_entity-validation-place-name-required = ᠭᠠᠵᠠᠷ ᠨᠢ ᠠᠳᠠᠭ ۶ᠲᠠᠭᠠᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-related-heading = Related persons and institutions
+k_agents-related-heading = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-person-tab = Person
+k_agents-person-tab = ᠬᠥᠮᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-institution-tab = Institution
+k_agents-institution-tab = ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-prename-label = Prename
+k_agents-prename-label = ᠨᠡᠷ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-name-label = Name
+k_agents-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-mail-label = E-Mail address
+k_agents-mail-label = ᠡᠯᠧᠺᠲ۰ᠷᠣᠨ ᠵᠠᠬᠢᠳᠠᠯ ۶ᠤᠨ ᠬᠠᠶᠢᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-phone-label = Phone number
+k_agents-phone-label = ᠤᠲᠠᠰᠤᠨ ᠨᠣᠮᠧᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-department-label = Department
+k_agents-department-label = ᠰᠠᠯᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-country-label = Country
+k_agents-country-label = ᠤᠯᠤᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-postal-code-label = Postal Code
+k_agents-postal-code-label = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-city-label = City
+k_agents-city-label = ᠬᠣᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-street-label = Street
+k_agents-street-label = ᠵᠡᠭᠡᠯᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-number-label = Number
+k_agents-number-label = ᠲᠣᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-building-label = Building
+k_agents-building-label = ᠪᠠᠷᠢᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-autocomplete-you-hint = (you)
+k_agents-autocomplete-you-hint = (ᠴᠢ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-autocomplete-already-added-hint = (already added, see below to edit)
+k_agents-autocomplete-already-added-hint = (ᠨᠢᠭᠡᠨᠲᠡ ᠨᠡᠮᠡᠵᠦ ᠠᠪᠤᠭᠰᠠᠨ ᠂ ᠵᠠᠰᠠᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠣᠣᠷᠠᠬᠢᠨ ۶ᠢ ᠦᠵᠡᠭᠡᠷᠡᠢ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-selection-heading = Assigned role(s)
+k_agents-role-selection-heading = ᠲᠣᠭᠲᠠᠭᠠᠭᠰᠠᠨ ᠡᠭᠦᠷᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-custom-role-placeholder = Custom role
+k_agents-custom-role-placeholder = ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠭᠦᠷᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-clear-button = Clear
+k_agents-clear-button = ᠴᠡᠪᠡᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-update-button = Update
+k_agents-update-button = ᠱᠢᠨᠡᠳᠭᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-add-button = Add
+k_agents-add-button = ᠨᠡᠮᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-default-rights-owner = Rightsowner
+k_agents-role-default-rights-owner = ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠬᠥᠮᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-default-contact-person = Contact person
+k_agents-role-default-contact-person = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-rights-owner-heading = Rightsowner:*
+k_agent-list-rights-owner-heading = ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠬᠥᠮᠦᠨ：*
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-contact-person-heading = Contact person:*
+k_agent-list-contact-person-heading = ᠬᠠᠷᠢᠯᠴᠠᠬᠤ ᠬᠥᠮᠦᠨ *
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-custom-role-heading = { $role }:
+k_agent-list-custom-role-heading = { $role }:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-country-label = Country
+k_address-country-label = ᠤᠯᠤᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-country-placeholder = Enter a country
+k_address-country-placeholder = ᠤᠯᠤᠰ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-postal-code-label = Postal Code
+k_address-postal-code-label = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-postal-code-placeholder = Enter a postal code
+k_address-postal-code-placeholder = ᠰᠢᠸᠳᠠᠨ ۶ᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-city-label = City
+k_address-city-label = ᠬᠣᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-city-placeholder = Enter a city
+k_address-city-placeholder = ᠬᠣᠲᠠ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-street-label = Street
+k_address-street-label = ᠵᠡᠭᠡᠯᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-street-placeholder = Enter a street
+k_address-street-placeholder = ᠵᠡᠭᠡᠯᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-number-label = Number
+k_address-number-label = ᠲᠣᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-number-placeholder = Enter a number
+k_address-number-placeholder = ᠲᠣᠭᠠᠨ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-building-label = Building
+k_address-building-label = ᠪᠠᠷᠢᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-building-placeholder = Enter a building
+k_address-building-placeholder = ᠠᠰᠠᠷ ۶ᠲᠤ۱ ᠣᠷᠣᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-heading = Dimension
+k_dimension-heading = ᠬᠡᠮᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-description-label = Unit description (e.g. Width of base)
+k_dimension-unit-description-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶ۰ᠢᠨ ᠳᠦᠷᠰᠦ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠰᠠᠭᠤᠷᠢᠨ ۶ᠤ۰ ᠥᠷᠭᠡᠨ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-description-placeholder = Enter a description
+k_dimension-unit-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠪᠢᠴᠢᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-value-label = Unit value
+k_dimension-unit-value-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶᠢᠨ ᠥᠷᠲᠡᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-value-placeholder = Enter a value
+k_dimension-unit-value-placeholder = ᠨᠣᠷᠮ۳ᠠ ᠣᠷᠣᠭᠤᠯᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-type-label = Unit type
+k_dimension-unit-type-label = ᠨᠢᠭᠡᠴᠡ ۶ᠶᠢᠨ ᠬᠡᠯᠪᠡᠷᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-type-placeholder = Enter a type
+k_dimension-unit-type-placeholder = ᠲᠥᠷᠥᠯ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-reference-object-heading = Reference Object
+k_phys-obj-reference-object-heading = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-heading = Place
+k_phys-obj-place-heading = ᠭᠠᠵᠠᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-label = Name
+k_phys-obj-place-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-placeholder = Enter a name
+k_phys-obj-place-name-placeholder = ᠨᠡᠷ۳ᠡ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-geopolitical-area-label = Geopolitical area
+k_phys-obj-place-geopolitical-area-label = ᠭᠠᠵᠠᠷ ᠰᠡᠷᠭᠡᠶᠢᠯᠡᠯᠲᠡ ۶ᠶᠢᠨ ᠪᠠᠢᠷᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-geopolitical-area-placeholder = Enter a geopolitical area
+k_phys-obj-place-geopolitical-area-placeholder = ᠭᠠᠵᠠᠷ ᠰᠡᠳᠦᠪᠲᠦ ᠪᠠᠢᠷᠢ ۶ᠶ۰ᠢ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-required = Place name is required
+k_phys-obj-place-name-required = ᠭᠠᠵᠠᠷ ۶ᠤᠨ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-heading = Creation
+k_creation-heading = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-technique-label = Add technique (e.g. Laserscan or Modelling)
+k_creation-technique-label = ᠮᠡᠷᠭᠡᠵᠢᠯ ᠨᠡᠮᠡᠬᠦ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ Laserscan ᠪᠤᠶᠤ Modelling)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-software-label = Add program
+k_creation-software-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠨᠡᠮᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-equipment-label = Add equipment
+k_creation-equipment-label = ᠲᠣᠨᠣᠭ ᠨᠡᠮᠡᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-date-range-label = Add creation date range
+k_creation-date-range-label = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠬᠤᠭᠤᠴᠠᠭᠠᠨ ۶ᠤ ᠬᠡᠪᠴᠢᠶ۳ᠡ ۶ᠶᠢ ᠨᠡᠮᠡᠵᠦ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-heading = External links
+k_links-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠧᠲᠬᠣᠯᠪᠣᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-description-label = Description
+k_links-description-label = ᠲᠣᠳᠣᠷᠬᠠᠶᠢᠯᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-description-placeholder = Enter a description
+k_links-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠬᠡᠯᠡᠯᠭᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-url-label = URL
+k_links-url-label = URL
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-url-placeholder = Enter an URL
+k_links-url-placeholder = URL ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-metadata-files-heading = Metadata files
+k_metadata-files-heading = ᠮᠧᠳᠠᠯ ᠰᠣᠯᠢᠭᠤᠷ ۶ᠤ۰ᠨ ᠫᠠᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-metadata-files-hint = Add external meta data files. These files will be available for download.
+k_metadata-files-hint = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠮᠧᠳᠠᠯ ۶ᠤᠨ ᠰᠤᠷᠪᠤᠯᠵᠢ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠨᠡᠮᠡᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃ ᠡᠳᠡᠭᠡᠷ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠪᠠᠭᠤᠯᠭᠠᠨ ᠠᠪᠬᠤ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-heading = Bibliographic references
+k_biblio-ref-heading = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-description-label = Description
+k_biblio-ref-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-description-placeholder = Enter a description
+k_biblio-ref-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠰᠡᠨ ᠬᠡᠯᠡᠯᠭᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-reference-label = Reference (e.g. Title, Author, Year)
+k_biblio-ref-reference-label = ᠰᠣᠩᠭᠣᠮᠠᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠭᠠᠷᠴᠠᠭ ᠂ ᠵᠣᠬᠢᠶᠠᠭᠴᠢ ᠂ ᠵᠢᠯ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-reference-placeholder = Enter value
+k_biblio-ref-reference-placeholder = ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-clear-button = Clear
+k_biblio-ref-clear-button = ᠴᠡᠪᠡᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-update-button = Update
+k_biblio-ref-update-button = ᠱᠢᠨᠡᠳᠭᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-heading = External identifiers
+k_external-ids-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-type-label = Type (e.g. DOI)
+k_external-ids-type-label = ᠲᠥᠷᠥᠯ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ DOI)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-type-placeholder = Enter a type
+k_external-ids-type-placeholder = ᠲᠥᠷᠥᠯ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-value-label = Value
+k_external-ids-value-label = ᠥᠷᠲᠡᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-value-placeholder = Enter a value
+k_external-ids-value-placeholder = ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-heading = License
+k_licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-attribution-label = Attribution*
+k_licence-attribution-label = ᠨᠥᠬᠥᠴᠡᠯ*
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-attribution-placeholder = Enter a creator
+k_licence-attribution-placeholder = ᠡᠭᠦᠰᠭᠡᠭᠴᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-heading = INFO
+k_licence-info-heading = ᠮᠡᠳᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-message = Copyrighted as well as Creative-Commons-licensed content requires attribution of the original author unless otherwise specified by the license.
+k_licence-info-message = ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠡᠷᠬᠡ ۶ᠲᠡᠢ ᠪᠥᠭᠡᠳ Creative-Commons ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠲᠡᠢ ᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳ۰ᠤ۱ ᠂ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠳ۰ᠦ۲ ᠥᠭᠡᠷᠡᠴᠢᠯᠡᠨ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠭᠰᠠᠨ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠪᠣᠯ ᠤᠸᠯ ᠵᠣᠬᠢᠶᠠᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠨᠡᠷ۳ᠡ ۶ᠶ۰ᠢ ᠬᠡᠯᠡᠵᠦ ᠥᠭᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-more-information-link = More information
+k_licence-info-more-information-link = ᠨᠡᠩ ᠣᠯᠠᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-licence-heading = Licensing information
+k_entity-download-dialog-licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ ۶ᠦ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-licence-learn-more = Learn more
+k_entity-download-dialog-licence-learn-more = ᠨᠡᠩ ᠣᠯᠵᠤ ᠰᠤᠷᠴᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-downloads-heading = Available downloads
+k_entity-download-dialog-downloads-heading = ᠨᠠᠭᠠᠵᠤ ᠠᠪᠬᠤ ۶ᠳ۰ᠤ۱ ᠪᠣᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-raw-files-heading = Raw files
+k_entity-download-dialog-raw-files-heading = ᠰᠠᠶᠢᠨ ᠫᠠᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-processed-files-heading = Processed files
+k_entity-download-dialog-processed-files-heading = ᠰᠢᠶᠳᠪᠦᠷᠢᠯᠡᠭᠰᠡᠨ ᠫᠠᠶᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-uncompressed = Uncompressed size
+k_entity-download-dialog-size-uncompressed = ᠲᠣᠪᠴᠢᠯᠠᠭᠰᠠᠨ ᠥᠬᠡᠶ ᠬᠡᠮᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-compressed = Compressed size
+k_entity-download-dialog-size-compressed = ᠲᠣᠪᠴᠢᠯᠠᠭᠰᠠᠨ ᠬᠡᠮᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-not-compressed = Not compressed yet
+k_entity-download-dialog-size-not-compressed = ᠪᠠᠰᠠ ᠲᠥᠪᠯᠡᠷᠡᠭᠦᠯᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-file-types = File types
+k_entity-download-dialog-file-types = ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-download-archive-button = Download archive
+k_entity-download-dialog-download-archive-button = ᠰᠠᠩᠬᠦᠷᠡᠭ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-prepare-archive-button = Prepare archive
+k_entity-download-dialog-prepare-archive-button = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ᠪᠡᠯᠡᠳᠬᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-preparing-archive-button = Preparing archive
+k_entity-download-dialog-preparing-archive-button = ᠬᠠᠳᠠᠭᠠᠯᠠᠮᠵᠢ ᠪᠡᠯᠡᠳᠬᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-pagination-page = Page { $currentPage } of { $totalPages }
+k_pagination-page = ᠬᠣᠭᠣᠯᠠ { $totalPages } ۶ᠶᠢᠨ ᠨᠢᠭᠤᠷ { $currentPage }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-pagination-results = Results { $fromItem } - { $toItem } of { $totalItems } results
+k_pagination-results = ᠦᠷ۳ᠡ ᠲᠦᠩ { $fromItem } - { $toItem } ᠂ { $totalItems } ᠦᠷ۳ᠡ ᠲᠦᠩ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-heading = Annotate
+k_annotate-heading = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯᠲᠠ ᠬᠢᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-what-heading = What are annotations?
+k_annotate-help-what-heading = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠭᠡᠳᠡᠭ ᠨᠢ ᠶᠠᠭᠤ ᠪᠣᠢ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-what-text = Annotations are multimedia containers that allow you to attach descriptions or references to points in space from a chosen camera perspective on 3D objects in Kompakkt. Through the selection of different perspectives on consecutive annotations you can generate a walk-through. Annotations can contain text, images, AV media, URLs and more. You can annotate your own objects with default annotations visible to everyone else. You can also create your own private annotations or annotate other people’s objects by creating a collection and then annotating the objects you curate into this collection.
+k_annotate-help-what-text = ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠭᠡᠳᠡᠭ ᠨᠢ Kompakkt ᠳᠣᠲᠣᠷᠠᠬᠢ 3D ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠺᠠᠮᠧᠷ ᠢᠺ ۶ᠦᠨ ᠣᠨᠣᠪᠴᠢᠲᠠᠢ ᠲᠠᠯᠠᠪᠠᠢ ۶ᠶᠢᠨ ᠴᠡᠭ᠙ᠳᠡᠭᠡᠨ ۶ᠳᠦ ᠳᠦᠷᠰᠦᠯᠡᠨ ᠲᠠᠨᠢᠯᠴᠠᠭᠤᠯᠬᠤ ᠪᠤᠶᠤ ᠰᠣᠩᠭᠣᠬᠤ ᠠᠷᠭ۳ᠠ ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠵᠠᠯᠭᠠᠯᠲᠠ ۶ᠲᠠᠢ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠲᠦ ᠠᠳᠠᠯᠢ ᠪᠤᠰᠤ ᠣᠨᠣᠪᠴᠢᠲᠠᠢ ᠲᠠᠯᠠᠪᠠᠢ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠂ ᠡᠭᠦᠨ ۶ᠢᠶᠡᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ ᠰᠠᠭᠤᠵᠤ ᠦᠵᠡᠬᠦ ᠵᠢᠷᠤᠭ ۶ᠢ ᠪᠦᠲᠦᠭᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠲᠦ ᠪᠢᠴᠢᠮᠡᠯ ᠪᠢᠴᠢᠭ ᠂ ᠵᠢᠷᠤᠭ ᠂ AV ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ᠂ URL ᠪᠠ ᠡᠭᠦᠨ ۶ᠡᠴᠡ ᠭᠠᠳᠠᠨᠠᠬᠢ ᠪᠤᠰᠤᠳ ᠡᠳᠡᠭᠡᠷ ۶ᠢ ᠠᠭᠤᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠪᠦᠷᠢᠮᠦᠰᠦᠨ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠬᠤ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠨᠠᠭᠠᠯᠳᠤᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ ᠂ ᠡᠨᠡ ᠨᠢ ᠪᠤᠰᠤᠳ ᠬᠥᠮᠦᠨ ᠪᠦᠬᠦᠨ ۶ᠳᠦ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃ ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠬᠤᠪᠢ ۶ᠶᠢᠨ ᠨᠢᠭᠤᠴᠠ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠪᠣᠢ ᠪᠣᠯᠭᠠᠵᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠂ ᠨᠥᠬᠥᠴᠡᠯ ᠪᠦᠷᠢᠯᠳᠦᠭᠦᠯᠵᠦ ᠂ ᠲᠡᠭᠦᠨ ۶ᠦ ᠳᠣᠲᠣᠷ۳ᠠ ᠬᠠᠮᠢᠶᠠᠷᠴᠤ ᠪᠠᠢᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠨᠠᠭᠠᠳᠴᠤ ᠪᠣᠯᠬᠤ ᠪᠥᠭᠡᠳ ᠪᠤᠰᠤᠳ ᠬᠥᠮᠦᠰ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠲᠤ ᠴᠦ ᠨᠠᠷᠢᠨ ᠬᠠᠯᠠᠭᠤᠨ ᠵᠦᠢᠯᠡᠰ ᠨᠠᠭᠠᠳᠴᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-how-heading = How to annotate objects in Kompakkt?
+k_annotate-help-how-heading = Kompakkt ᠳᠣᠲᠣᠷ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ ᠬᠡᠷᠬᠢᠨ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ ᠪᠣᠢ？
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-how-text = You can start annotating objects when you switch to Annotate mode via the Edit menu within your own objects or when you access Annotate mode from the Collection’s page Edit menu.
+k_annotate-help-how-text = ᠲᠠ ᠥᠪᠡᠷᠰᠡᠳ ۶ᠦᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠳᠣᠲᠣᠷ۳ᠠ 《Edit》 ᠮᠧᠳᠠᠯ ۶ᠢᠶᠠᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ 《Annotate》 ᠬᠡᠯᠪᠡᠷᠢᠲᠦ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠰᠠᠭᠤᠵᠤ ᠂ ᠡᠰᠡᠬᠦᠯ۳ᠡ 《Collection》 ᠨᠢᠭᠤᠷ ۶ᠤᠨ 《Edit》 ᠮᠧᠳᠠᠯ ۶ᠢᠶᠠᠷ ᠳᠠᠮᠵᠢᠭᠠᠳ 《Annotate》 ᠬᠡᠯᠪᠡᠷᠢᠲᠦ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠰᠠᠭᠤᠵᠤ ᠪᠣᠳᠠᠲᠠᠶᠢᠯᠠᠬᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-demo-button = Interactive demo
+k_annotate-help-demo-button = ᠬᠠᠷᠢᠯᠴᠠᠨ ᠬᠥᠳᠡᠯᠦᠯᠴᠡᠬᠦ ᠵᠢᠱ۱ᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-heading = Your annotations
+k_annotate-annotations-heading = ᠲᠠᠨ ᠤ ᠱᠢᠭᠦᠮᠵᠢᠯᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-message = You have created annotations within the following objects and/or collections:
+k_annotate-annotations-message = ᠲᠠ ᠳᠣᠣᠷᠠᠬᠢ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠪᠠ/ᠪᠤᠶᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶᠢᠨ ᠳᠣᠲᠣᠷ۳ᠠ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠭᠡᠵᠦ ᠥᠭᠴᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-loading = Loading your objects and collections...
+k_annotate-annotations-loading = ᠲᠠᠨ ᠤ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠪᠠ ᠬᠠᠮᠲᠤᠪᠦᠷᠢᠯᠡᠯᠲᠡᠺᠣᠳ۰ ۶ᠢ ᠰᠠ᠉ᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-empty = You don’t have any annotations yet. Start creating annotations by accessing your existing objects and collections, or creating new ones:
+k_annotate-annotations-empty = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠮᠡᠯ ᠶᠠᠭᠤᠮ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃ ᠣᠳᠣᠬᠠᠨ ᠣᠷᠣᠰᠢᠵᠤ ᠪᠠᠶᠭ۳ᠠ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠪᠠ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠨ ۶ᠳᠦ ᠣᠷᠣᠵᠤ ᠂ ᠡᠰᠡᠬᠦᠯ۳ᠡ ᠱᠢᠨ۳ᠡ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠡᠭᠦᠳᠴᠦ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠪᠢᠴᠢᠮᠡᠯ ᠪᠠᠢᠭᠤᠯᠵᠤ ᠡᠬᠢᠯᠡᠭᠦᠯᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-manage-profile-button = Manage profile
+k_annotate-manage-profile-button = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠬᠠᠮᠢᠶᠠᠷᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-account-loading = Loading your account...
+k_annotate-account-loading = ᠲᠠᠨ ᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠰᠠ᠉ᠢᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-login-required-message = You must be logged in to see your annotations.
+k_annotate-login-required-message = ᠲᠠᠨ ᠤ ᠨᠠᠷᠢᠨ ᠳᠠᠩᠰᠠᠯᠠᠯᠲᠠ ۶ᠶᠢ ᠦᠵᠡᠬᠦ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠡᠷᠬᠡᠪᠰᠢ ᠣᠷᠣᠵᠤ ᠨᠡᠷᠡᠢᠳᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-privacy-heading = Privacy Policy
+k_privacy-heading = ᠨᠢᠭᠤᠴᠠ ۶ᠶ۰ᠢ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ ᠲᠥᠷᠥᠯ ᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-last-edited-label = Last edited
+k_detail-page-last-edited-label = ᠬᠠᠮᠤᠭ ᠰᠡᠭᠦᠯᠴᠢ ۶ᠶ۰ᠢᠨ ᠵᠠᠰᠠᠯᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-appears-in-heading = Appears in
+k_detail-page-appears-in-heading = ᠢᠯᠡᠷᠡᠳᠡᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-appears-in-view-all = View all ({ $count })
+k_detail-page-appears-in-view-all = ᠪᠦᠬᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ({ $count })
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-no-permission-message = You don’t have permission to view this object. Contact the owner to request access.
+k_detail-page-no-permission-message = ᠲᠠᠨ ۶ᠳᠤ ᠡᠨᠡ ᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ ᠃ ᠣᠷᠣᠵᠤ ᠦᠵᠡᠬᠦ ۶ᠶᠢ ᠭᠤᠶᠤᠴᠢᠯᠠᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠥᠮᠴᠢᠲᠡᠨ ۶ᠲᠡᠶ ᠬᠠᠷᠢᠯᠴᠠᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-heading = General Information
+k_general-heading = ᠨᠡᠢᠲᠡ ᠮᠡᠳᠡᠯᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-title-label = Title *
+k_general-title-label = ᠨᠡᠷᠡᠢᠳᠦᠯ *
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-title-placeholder = Enter a title
+k_general-title-placeholder = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠨᠥᠬᠥᠵᠦ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-description-label = Description *
+k_general-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ *
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-description-placeholder = Enter a description
+k_general-description-placeholder = ᠳᠦᠷᠰᠦ ᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-collection-label = Collection
+k_general-collection-label = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-collection-placeholder = Enter a collection
+k_general-collection-placeholder = ᠬᠠᠮᠲᠤᠯᠢᠭ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-label = Tags (e.g. object type, discipline,...)
+k_general-tags-label = ᠲᠡᠮᠳᠡᠭᠲᠦ (ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠤ۰ᠨ ᠲᠥᠷᠥᠯ ᠂ ᠰᠠᠯᠠᠭ۳ᠠ ᠮᠥᠴᠢᠷ ᠂ ... )
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-placeholder = Add new or existing tag
+k_general-tags-placeholder = ᠱᠢᠨ۳ᠡ ᠪᠤᠶᠤ ᠣᠷᠣᠱᠢᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠲᠡᠮᠳᠡᠭ ᠨᠡᠮᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-hint = Separate many tags by pressing comma or enter/return
+k_general-tags-hint = ᠣᠯᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ ۶ᠶᠢ ᠰᠠᠯᠭᠠᠬᠤ ۶ᠳᠤ ᠺᠣᠮᠫᠠᠨᠢ ᠪᠤᠶᠤ Enter/Return ᠳᠠᠷᠤᠭᠠᠷᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-loading-message = Loading profile data...
+k_profile-page-loading-message = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠳᠣᠲᠣᠭᠠᠳᠤ ᠵᠠᠳᠠᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢ ᠰᠠ᠉ᠬᠤ ᠪᠣᠯᠤᠯ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-filters-active-tooltip = You have activated filters, modifying the search results
+k_profile-page-filters-active-tooltip = ᠲᠠ ᠫᠿᠸᠷᠲ۰ ᠢ ᠬᠡᠷᠡᠭᠵᠢᠭᠦᠯᠵᠦ ᠂ ᠨᠡᠭᠡᠭᠡᠨ ᠡᠷᠢᠬᠦ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-objects = Objects
+k_profile-page-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-drafts = Drafts
+k_profile-page-tab-drafts = ᠬᠠᠭᠤᠯᠪᠤᠷᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-collections = Collections
+k_profile-page-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-edit-collection-button = Edit collection
+k_profile-compilations-edit-collection-button = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-remove-objects-button = Remove objects
+k_profile-compilations-remove-objects-button = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-empty-no-match = No collections found matching your filter criteria
+k_profile-compilations-empty-no-match = ᠲᠠᠨ ᠤ ᠫᠿᠶᠢᠯᠢ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ ۶ᠳᠤ ᠨᠡᠶᠢᠴᠡᠬᠦ ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶᠢᠯᠠᠯ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-empty-none = You do not have any collections and are not participating in any collections by others
+k_profile-compilations-empty-none = ᠲᠠᠨ ᠳᠡᠮᠡᠶ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠮᠥᠷᠲᠡᠭᠡᠨ ᠪᠤᠰᠤᠳ ۶ᠤᠨ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠣᠷᠣᠯᠴᠠᠵᠤ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-empty-no-match = No objects found matching your filter criteria
+k_profile-entities-empty-no-match = ᠲᠠᠨ ᠤ ᠫᠿᠶᠢᠯᠢ ᠪᠠᠷᠢ᠚ᠳᠦᠯᠭᠠᠷᠭᠠᠭᠰᠠᠨ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ ۶ᠳᠤ ᠨᠡᠶᠢᠴᠡᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-empty-none = You have no objects yet
+k_profile-entities-empty-none = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠶᠠᠭᠤᠮ۳ᠠ ᠦᠭᠡᠢ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-continue-upload-button = Continue upload
+k_profile-entities-continue-upload-button = ᠳᠠᠬᠢᠨ ᠰᠠᠪᠠᠯᠠᠵᠤ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-edit-viewer-settings-button = Edit 3D settings
+k_profile-entities-edit-viewer-settings-button = 3D ᠳᠦᠷᠰᠦ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-edit-metadata-button = Edit metadata
+k_profile-entities-edit-metadata-button = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-header-edit-button = Edit
+k_profile-page-header-edit-button = ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-tab-objects = Objects
+k_profile-public-view-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-tab-collections = Collections
+k_profile-public-view-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-filters-active = You have activated filters, modifying the search results
+k_profile-public-view-filters-active = ᠲᠠ ᠫᠿᠸᠷᠲ۰ ᠢ ᠬᠡᠷᠡᠭᠵᠢᠭᠦᠯᠵᠦ ᠂ ᠨᠡᠩᠵᠢᠯᠲᠡ ۶ᠶᠢᠨ ᠦᠷ۳ᠡ ᠳ۰ᠦᠩ ۶ᠢ ᠵᠠᠰᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-objects-empty = No published objects yet
+k_profile-public-view-objects-empty = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-collections-empty = No published collections yet
+k_profile-public-view-collections-empty = ᠬᠡᠪᠯᠡᠭᠰᠡᠨ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠲᠦ ᠪᠣᠳᠠᠰ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-tooltip = View your history.
+k_navbar-history-tooltip = ᠲᠠᠨ ᠤ ᠲᠡᠦᠬᠡ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-view-object-tooltip = View object.
+k_navbar-history-view-object-tooltip = ᠡᠳ۰ ᠰᠣᠯᠢᠬᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-view-collection-tooltip = View compilation.
+k_navbar-history-view-collection-tooltip = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ ۶ᠶ۰ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-image-alt = Profile image
+k_navbar-profile-image-alt = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤᠨ ᠰᠡᠢᠯᠦᠮᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-type-user = User Profile
+k_navbar-profile-type-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ ۶ᠶᠢᠨ ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-type-organization = Organizational Profile
+k_navbar-profile-type-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢᠨ ᠲᠣᠪᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-view-button = View profile
+k_navbar-profile-view-button = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-other-profiles-heading = Your other profiles
+k_navbar-other-profiles-heading = ᠲᠠᠨ ᠤ ᠪᠤᠰᠤᠳ ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-create-organization-button = Create organizational profile
+k_navbar-create-organization-button = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠪᠠᠢᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-title = User administration
+k_admin-page-title = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠵᠠᠰᠠᠭᠵᠠᠬᠢᠷᠭᠠᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-description = This page allows you to manage users. You can see all users, change their roles and see their objects and collections.
+k_admin-page-description = ᠡᠨᠡ ᠬᠠᠭᠤᠳᠠᠰᠤ ᠨᠢ ᠲᠠᠨ ۶ᠢ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠬᠠᠮᠢᠶᠠᠷᠬᠤ ۶ᠶᠢ ᠪᠡᠶᠡᠯᠡᠭᠦᠯᠳᠡᠭ ᠃ ᠲᠠ ᠪᠦᠬᠦ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠣᠯᠵᠤ ᠦᠵᠡᠵᠦ ᠂ ᠲᠡᠳᠡᠨ ᠣᠨ ᠡᠭᠦᠷᠭᠡ ۶ᠶᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠵᠤ ᠂ ᠲᠡᠳᠡᠨ ᠣᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠪᠠ ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶᠢᠯᠠᠯᠲᠠ ۶ᠶᠢ ᠣᠯᠵᠤ ᠦᠵᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-search-hint = Use the search below to filter by a users full name, username or mail.
+k_admin-page-search-hint = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ ᠂ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷ۳ᠡ ᠪᠤᠶᠤ ᠰᠦᠯᠵᠢᠶ۳ᠡ ۶ᠪᠡᠷ ᠫ�íᠰᠲ۰ ᠧᠷᠯᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠣᠣᠷᠠᠬᠢ ᠡᠷᠢᠯᠲᠡ ۶ᠶ۰ᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠥᠭᠭᠦᠨ۳ᠡ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-filter-users-placeholder = Filter users
+k_admin-page-filter-users-placeholder = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠢ ᠱᠢᠭᠱᠢᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-all = All roles
+k_admin-page-role-filter-all = ᠪᠦᠬᠦ ᠡᠭᠦᠷᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-admin = Admin
+k_admin-page-role-filter-admin = ᠵᠠᠰᠠᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-user = User
+k_admin-page-role-filter-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-upload-requested = Upload requested
+k_admin-page-role-filter-upload-requested = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠭᠤᠶᠤᠴᠢᠯᠠᠪᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-uploader = Uploader
+k_admin-page-role-filter-uploader = ᠳᠡᠯᠭᠡᠨ ᠰᠠᠩᠭᠠᠬᠤ ᠬᠥᠮᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-full-name = Full name
+k_admin-page-column-full-name = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-full-name-sort = Sort by full name
+k_admin-page-column-full-name-sort = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-username = Username
+k_admin-page-column-username = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-username-sort = Sort by username
+k_admin-page-column-username-sort = ᠨᠡᠷ۳ᠡ ۶ᠪᠡᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-mail = Mail
+k_admin-page-column-mail = ᠰᠢᠸᠳᠠᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-mail-sort = Sort by mail
+k_admin-page-column-mail-sort = ᠰᠢᠸᠳᠠᠨ ۶ᠢᠶᠠᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-role = Role
+k_admin-page-column-role = ᠡᠭᠦᠷᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-role-sort = Sort by role
+k_admin-page-column-role-sort = ᠡᠭᠦᠷᠭᠡ ᠪᠠᠢᠷᠢ ᠪᠠᠷᠢᠮᠲᠠᠯᠠᠨ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-created-at = Created at
+k_admin-page-column-created-at = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠨᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-created-at-sort = Sort by created at
+k_admin-page-column-created-at-sort = ᠡᠭᠦᠳᠦᠭᠰᠡᠨ ᠴᠠᠭ ᠪᠠᠷᠢᠮᠲᠠ ᠶᠣᠰᠣᠭᠠᠷ ᠵᠢᠭᠰᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-actions = Actions
+k_admin-page-column-actions = ᠠᠵᠢᠯᠯᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-show-details-button = Show details
+k_admin-page-show-details-button = ᠨᠠᠷᠢᠨ ᠵᠦᠢᠯᠡᠰ ۶ᠢ ᠦᠵᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-user-heading = Showing information about { $name }
+k_admin-page-user-heading = { $name } ᠲᠤᠬᠠᠢ ᠮᠡᠳᠡᠭᠡ ᠵᠢᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-full-name-value = Full name: { $value }
+k_admin-page-full-name-value = ᠪᠦᠬᠦ ᠨᠡᠷ۳ᠡ : { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-username-value = Username: { $value }
+k_admin-page-username-value = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ ᠨᠡᠷᠡᠢᠳᠦᠯ : { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-mail-value = Mail: { $value }
+k_admin-page-mail-value = ᠰᠢᠸᠳᠠᠨ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-id-value = ID: { $value }
+k_admin-page-id-value = ID: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-value = Role: { $value }
+k_admin-page-role-value = ᠡᠭᠦᠷᠭᠡ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-option-user = User
+k_admin-page-role-option-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-option-uploader = Uploader
+k_admin-page-role-option-uploader = ᠳᠡᠭᠡᠭᠱᠢ ᠲᠠᠲᠠᠬᠤ ᠬᠥᠮᠦᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-change-role-button = Change user role
+k_admin-page-change-role-button = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠡᠭᠡᠯᠵᠢ ۶ᠶ۰ᠢ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-objects = Objects
+k_admin-page-tab-objects = ᠡᠳ۰ᠪᠣᠳᠠᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-collections = Collections
+k_admin-page-tab-collections = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-tags = Tags
+k_admin-page-tab-tags = ᠲᠡᠮᠳᠡᠭᠲᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-persons = Persons
+k_admin-page-tab-persons = ᠬᠥᠮᠦᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-institutions = Institutions
+k_admin-page-tab-institutions = ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-annotations = Annotations
+k_admin-page-tab-annotations = ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠵᠣᠬᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-metadata = Metadata
+k_admin-page-tab-metadata = ᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-objects-count = Showing { $count } objects
+k_admin-page-objects-count = { $count } ᠡᠳ۰ ᠰᠣᠨᠢᠷᠬᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-collections-count = Showing { $count } collections
+k_admin-page-collections-count = { $count } ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tags-count = Showing { $count } tags
+k_admin-page-tags-count = { $count } ᠲᠡᠮᠳᠡᠭ ۶ᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-persons-count = Showing { $count } persons
+k_admin-page-persons-count = { $count } ᠬᠥᠮᠦᠨ ᠨᠡᠢᠲᠡᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-institutions-count = Showing { $count } institutions
+k_admin-page-institutions-count = { $count } ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢ ۶ᠶᠢ ᠨᠡᠢᠲᠡᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-annotations-count = Showing { $count } annotations
+k_admin-page-annotations-count = { $count } ᠨᠣᠮᠧᠷᠲᠦ ᠢᠯᠡᠷᠬᠡᠶᠢᠯᠡᠯᠲᠡ ۶ᠶᠢ ᠨᠠᠭᠠᠵᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-metadata-count = Showing { $count } metadata entries
+k_admin-page-metadata-count = { $count } ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶᠢᠨ ᠨᠣᠷᠮ۳ᠠ ۶ᠶᠢ ᠨᠠᠶᠢᠷᠠᠭᠤᠯᠵᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-title-value = Title: { $value }
+k_admin-page-title-value = ᠭᠠᠷᠴᠠᠭ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-type-value = Type: { $value }
+k_admin-page-type-value = ᠲᠥᠷᠥᠯ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-finished-yes = Finished: Yes
+k_admin-page-finished-yes = ᠳᠠᠭᠤᠰᠴᠠᠢ ᠄ ᠲᠡᠶᠢᠮᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-finished-no = Finished: No
+k_admin-page-finished-no = ᠳᠠᠭᠤᠰᠴᠠᠢ ᠄ ᠥᠬᠡᠶ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-online-yes = Online: Yes
+k_admin-page-online-yes = ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠄ ᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-online-no = Online: No
+k_admin-page-online-no = ᠰᠦᠯᠵᠢᠶᠡᠨ ᠳᠡᠭᠡᠷ۳ᠡ ᠄ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-description-value = Description: { $value }
+k_admin-page-description-value = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-compilation-entity-count = # of objects: { $count }
+k_admin-page-compilation-entity-count = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠤᠨ ᠲᠣᠭᠠᠨ : { $count }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-compilation-annotation-count = # of annotations: { $count }
+k_admin-page-compilation-annotation-count = # ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠯ ᠲᠣᠭ۳ᠠ : { $count }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tag-value = Value: { $value }
+k_admin-page-tag-value = ᠥᠷᠲᠡᠭ: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-person-name-value = Name: { $prename } { $name }
+k_admin-page-person-name-value = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠄ { $prename } { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-name-value = Name: { $value }
+k_admin-page-name-value = ᠨᠡᠷᠡᠢᠳᠦᠯ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-university-value = University: { $value }
+k_admin-page-university-value = ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ : { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-target-object-value = Target object: { $value }
+k_admin-page-target-object-value = ᠬᠠᠷᠠᠯᠲᠠ ᠡᠳ۰ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-target-collection-value = Target collection: { $value }
+k_admin-page-target-collection-value = ᠬᠠᠷᠠᠯᠲᠠᠲᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ : { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validated-yes = Validated: Yes
+k_admin-page-validated-yes = ᠬᠦᠴᠦᠨ ᠬᠢᠨᠠᠭᠰᠠᠨ ᠄ ᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validated-no = Validated: No
+k_admin-page-validated-no = ᠬᠦᠴᠦᠨ ᠬᠦᠢ ᠪᠣᠯᠤᠭᠰᠠᠨ ᠄ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-ranking-value = Ranking: { $value }
+k_admin-page-ranking-value = ᠰᠠᠮᠪᠠᠷᠢ ᠄ { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-heading = Digest
+k_admin-page-digest-heading = ᠱᠢᠩᠭᠡᠭᠡᠯᠲᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-hint = Hint: First objects were uploaded starting from August 2019
+k_admin-page-digest-hint = ᠰᠠᠨᠠᠭᠤᠯᠤᠮᠵᠢ ᠄ ᠠᠩᠬᠠᠳᠠᠭᠴᠢ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ۰ 2019 ᠣᠨ ۶ᠤ۰ ᠨᠠᠢ۲ᠮᠠᠳᠤᠭᠠᠷ ᠰᠠᠷ۳ᠠ ۶ᠠ۰ᠴᠠ ᠡᠬᠢᠯᠡᠨ ᠳᠡᠮᠵᠢᠵᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-year-label = Year
+k_admin-page-digest-year-label = ᠵᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-month-label = Month
+k_admin-page-digest-month-label = ᠰᠠᠷ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-only-finished = Only show finished
+k_admin-page-digest-only-finished = ᠵᠥᠪᠬᠡᠨ ᠳᠠᠭᠤᠰᠤᠭᠰᠠᠨ ۶ᠢ ᠨᠢ ᠬᠠᠷᠠᠭᠤᠯᠬᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-only-offline = Only show offline
+k_admin-page-digest-only-offline = ᠵᠥᠪᠬᠡᠨ ᠰᠦᠯᠵᠢᠶᠡᠨ ۶ᠡᠴᠡ ᠭᠠᠳᠠᠭᠰᠠᠨ ۶ᠢ ᠬᠠᠷᠠᠭᠤᠯᠬᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-no-creator = No creator info
+k_admin-page-digest-no-creator = ᠡᠭᠦᠰᠭᠡᠨ ᠪᠠᠢᠭᠤᠯᠤᠭᠴᠢ ۶ᠶ۰ᠢᠨ ᠮᠡᠳᠡᠭᠡ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-empty = No entities
+k_admin-page-digest-empty = ᠬᠡᠷᠡᠭ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-title-edit = Edit news item
+k_news-dialog-title-edit = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-title-create = Create news item
+k_news-dialog-title-create = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡ ᠡᠭᠦᠳᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-title-label = Title
+k_news-dialog-form-title-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-title-placeholder = News title
+k_news-dialog-form-title-placeholder = ᠰᠣᠨᠢᠨ ۶ᠤ ᠭᠠᠷᠴᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-content-label = Content
+k_news-dialog-form-content-label = ᠠᠭᠤᠯᠠᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-content-placeholder = News content (max { $maxLength } characters)
+k_news-dialog-form-content-placeholder = ᠰᠣᠨᠢᠨ ᠮᠡᠳᠡᠭᠡᠨ ۶ᠦ ᠠᠭᠤᠯᠠᠨ۳ᠠ (ᠬᠠᠮᠤᠭ ᠣᠷᠬᠢ ᠪᠠᠷᠢᠮᠵᠢᠶ۳ᠠ { $maxLength } ᠦᠰᠦᠭ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-link-label = Link
+k_news-dialog-form-link-label = ᠨᠣᠴᠣᠭᠠᠬᠤ ᠣᠷᠣᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-label = Image
+k_news-dialog-form-image-label = ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-placeholder = Image URL or upload a file
+k_news-dialog-form-image-placeholder = ᠵᠢᠷᠤᠭ ۶ᠤᠨ URL ᠪᠤᠶᠤ ᠫᠠᠷᠺ ᠰᠠᠪᠠᠯᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-clear-tooltip = Clear image
+k_news-dialog-form-image-clear-tooltip = ᠲᠣᠳᠣᠷᠬᠠᠢ ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-date-label = Date
+k_news-dialog-form-date-label = ᠡᠳᠦᠷᠬᠤᠭᠤᠴᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-date-placeholder = News date
+k_news-dialog-form-date-placeholder = ᠰᠣᠨᠢᠨ ۶ᠤ ᠬᠤᠭᠤᠴᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-published-label = Published
+k_news-dialog-form-published-label = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-preview-heading = Live preview
+k_news-dialog-preview-heading = ᠰᠢᠭᠤᠳ ᠨᠡᠪᠲᠡᠷᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-username-label = Username
+k_auth-dialog-username-label = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-password-label = Password
+k_auth-dialog-password-label = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-forgot-username-link = Forgot username?
+k_auth-dialog-forgot-username-link = ᠨᠡᠷ۳ᠡ ᠲᠣᠭᠲᠠᠭᠠᠬᠤ ۶ᠶᠢ ᠮᠠᠷᠲᠠᠯᠠᠵᠠᠢ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-forgot-password-link = Forgot password?
+k_auth-dialog-forgot-password-link = ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡᠢ ᠪᠣᠯᠤᠯ۳ᠠ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-no-account-hint = Don’t have an account?
+k_auth-dialog-no-account-hint = ᠳᠠᠩᠰᠠ ᠦᠭᠡᠢ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-or-label = or
+k_auth-dialog-or-label = ᠡᠰᠡᠬᠦᠯ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-username-required = Username is required
+k_auth-dialog-username-required = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠬᠡᠷᠡᠭᠰᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-password-required = Password is required
+k_auth-dialog-password-required = ᠨᠢᠭᠤᠴᠠ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ᠦᠭᠡᠢ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-error-invalid-credentials = Invalid username or password
+k_auth-dialog-error-invalid-credentials = ᠬᠦᠴᠦᠨ ᠥᠬᠡᠢ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠨᠡᠷᠡᠢᠳᠦᠯ ᠪᠤᠶᠤ ᠨᠢᠭᠤᠴᠠ ᠦᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-title = Ownership
+k_manage-ownership-title = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-multi-objects-count = { $count } objects
+k_manage-ownership-multi-objects-count = { $count } ᠡᠳ۰ᠪᠣᠳ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-multi-collections-count = { $count } collections
+k_manage-ownership-multi-collections-count = { $count } ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-warning-heading = Warning
+k_manage-ownership-warning-heading = ᠰᠡᠷᠡᠮᠵᠢᠯᠡᠭᠦᠯᠬᠦ ᠮᠡᠳᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-warning-message = If you transfer the ownership to another profile, you lose all ownership rights like deletion and changing the owner.
+k_manage-ownership-warning-message = ᠬᠡᠷᠪᠡ ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠪᠡᠨ ᠥᠭᠡᠷ۳ᠡ ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠳᠠᠭᠠᠭᠰᠠᠨ ᠪᠣᠯ ᠬᠠᠰᠤᠬᠤ ᠪᠠ ᠥᠮᠴᠢᠲᠡᠨ ۶ᠢ۰ ᠬᠤᠪᠢᠷᠠᠭᠤᠯᠬᠤ ᠱᠢᠭᠰᠡᠨ ᠪᠣᠢ ᠪᠦᠬᠦᠢ ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶ۰ᠢ ᠠᠯᠳᠠᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-transfer-heading = Transfer ownership to:
+k_manage-ownership-transfer-heading = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶᠢ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ ᠄
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-search-label = Search for a profile
+k_manage-ownership-profile-search-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ ᠡᠷᠢᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profiles-loading = Search for a profile...
+k_manage-ownership-profiles-loading = ᠫᠷᠤᠭ۲ᠷᠠᠮ ᠡᠷᠢᠬᠦ ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-empty = No data available
+k_manage-ownership-empty = ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠬᠤ ᠲᠣᠭ۳ᠠ ᠪᠠᠷᠢᠮᠲᠠ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-image-alt = Profile image
+k_manage-ownership-profile-image-alt = ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠤ۰ᠨ ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-open-profile-tooltip = Open profile in a new tab
+k_manage-ownership-open-profile-tooltip = ᠱᠢᠨ۳ᠡ ᠳᠡᠪᠲᠡᠷ ۶ᠲᠦ۲ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ۰ ᠨᠡᠭᠡᠭᠡᠨ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-no-description = No description
+k_manage-ownership-no-description = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯᠲᠠ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-transfer-button = Transfer
+k_manage-ownership-transfer-button = ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-type-user = User profile
+k_manage-ownership-profile-type-user = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-type-organization = Organization
+k_manage-ownership-profile-type-organization = ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-option-user = { $name } (User profile)
+k_manage-ownership-profile-option-user = { $name } (ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ ᠫᠷᠤᠭ۲ᠷᠠᠮ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-option-organization = { $name } (Organization)
+k_manage-ownership-profile-option-organization = { $name } (ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠯᠲᠠ)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-validate-login-message = Validate login before transferring ownership
+k_manage-ownership-validate-login-message = ᠥᠮᠴᠢᠯᠡᠬᠦ ᠡᠷᠬᠡ ۶ᠶ۰ᠢ ᠰᠢᠯᠵᠢᠭᠦᠯᠬᠦ ۶ᠡᠴᠡ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠲᠠᠭᠠᠯᠲᠠ ۶ᠶ۰ᠢ ᠬᠦᠴᠦᠨ ᠪᠣᠯᠭᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-validate-login-message = Validate login before saving
+k_visibility-and-access-validate-login-message = ᠨᠠᠢᠷᠠᠭᠤᠯᠬᠤ ۶ᠠ۰ᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠵᠤ ᠲᠣᠭᠲᠠᠬᠤ ۶ᠶ۰ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validate-login-message = Validate login before receiving admin data
+k_admin-page-validate-login-message = ᠵᠠᠰᠠᠭ ᠴᠢᠨ ۶ᠤ ᠰᠠᠨᠠᠯ ᠵᠥᠪᠯᠡᠯᠭᠡ ۶ᠶᠢ ᠬᠦᠯᠢᠶᠡᠬᠦ ۶ᠡᠴᠡ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠠᠴᠠᠨ ᠣᠷᠣᠬᠤ ۶ᠶᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-validate-login-delete-message = Validate login before deleting: { $name }
+k_profile-compilations-validate-login-delete-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠵᠤ ᠰᠢᠯᠭᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ : { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-validate-login-delete-many-message = Validate login before deleting.
+k_profile-compilations-validate-login-delete-many-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠ۰ᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠲᠣᠭᠠᠴᠠᠬᠤ ۶ᠶ۰ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-validate-login-delete-message = Validate login before deleting { $name }
+k_profile-entities-validate-login-delete-message = { $name } ۶ᠶᠢ ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠭᠰᠠᠨ ۶ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-validate-login-delete-many-message = Validate login before deleting.
+k_profile-entities-validate-login-delete-many-message = ᠬᠠᠰᠤᠬᠤ ۶ᠠᠴᠠ ᠡᠮᠦᠨ۳ᠡ ᠣᠷᠣᠭᠰᠠᠨ ۶ᠢ ᠬᠢᠨᠠᠨ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-title-edit = Edit collection
+k_create-or-edit-compilation-title-edit = ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-title-create = Create new collection
+k_create-or-edit-compilation-title-create = ᠱᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡ ᠡᠭᠦᠳᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-name-label = Name
+k_create-or-edit-compilation-name-label = ᠨᠡᠷᠡᠢᠳᠦᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-name-placeholder = Collection of ...
+k_create-or-edit-compilation-name-placeholder = … ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠶ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-description-label = Description
+k_create-or-edit-compilation-description-label = ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-description-placeholder = This collection …
+k_create-or-edit-compilation-description-placeholder = ᠡᠨᠡ ᠬᠠᠮᠲᠤᠯᠢᠭ …
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-title-edit = Edit metadata
+k_create-new-entity-title-edit = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-title-create = New object
+k_create-new-entity-title-create = ᠱᠢᠨ۳ᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-upload = Upload
+k_create-new-entity-step-upload = ᠳᠡᠭᠡᠭᠱᠢ ᠱᠢᠯᠵᠢᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-settings = Settings
+k_create-new-entity-step-settings = ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-metadata = Metadata
+k_create-new-entity-step-metadata = ᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-visibility = Visibility and access
+k_create-new-entity-step-visibility = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-upload = Upload file(s) or folder
+k_create-new-entity-tab-upload = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠳᠡᠯᠭᠡᠨ ᠰᠠ᠉ᠵᠢᠪᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-external = External server
+k_create-new-entity-tab-external = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠰᠦᠯᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-sketchfab = Import from Sketchfab (Beta)
+k_create-new-entity-tab-sketchfab = Sketchfab (Beta) ۶ᠡᠴᠡ ᠭᠠᠷᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-upload-reset-button = Reset upload
+k_create-new-entity-upload-reset-button = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠰᠢᠨᠡᠳᠬᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-upload-begin-button = Begin upload
+k_create-new-entity-upload-begin-button = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠡᠬᠢᠯᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-intro-message = If the model you want to use is already hosted on a different server, and you wish to keep the actual file there, you can set up an external URL here.
+k_create-new-entity-external-intro-message = ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠭᠡᠵᠦ ᠰᠠᠨᠠᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠮᠣᠳᠧᠯ ᠨᠢᠭᠡᠨᠲᠡ ᠥᠭᠡᠷ۳ᠡ ᠰᠦᠯᠵᠢᠶᠡᠨ ᠺᠣᠮᠫᠠᠨᠢᠲᠤ ᠳᠡᠭᠡᠷ۳ᠡ ᠰᠠᠭᠤᠵᠤ ᠪᠠᠢᠪᠠᠯ ᠂ ᠪᠣᠳᠠᠲᠠᠢ ᠫᠠᠶᠢᠰᠠ ۶ᠶᠢ ᠲᠡᠨᠳᠡ ᠦᠯᠡᠳᠡᠭᠡᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠢ ᠪᠣᠯ ᠂ ᠡᠨᠳᠡ ᠭᠠᠳᠠᠨᠠᠬᠢ URL ᠨᠢᠭᠡ ᠪᠠᠢᠭᠤᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-unavailable-message = Please note that if the model, for whatever reason, is temporarily or permanently not available at the specified URL, you will not be able to open it in our viewer.
+k_create-new-entity-external-unavailable-message = ᠲᠤᠰᠬᠠᠶ ᠵᠢᠭᠠᠯᠲᠠ ᠭᠠᠷᠭᠠᠭᠰᠠᠨ URL ᠳᠡᠭᠡᠷ۳ᠡ ᠮᠣᠳᠧᠯ ᠨᠢ ᠶᠠᠮᠠᠷ ᠰᠢᠯᠲᠠᠭ ۶ᠠᠴᠠ ᠪᠣᠯᠵᠤ ᠲᠦᠷ ᠴᠠᠭ ۶ᠢᠶᠠᠷ ᠪᠤᠶᠤ ᠡᠭᠦᠷᠢᠳᠡ ᠬᠥᠳᠡᠯᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ ᠪᠣᠯ ᠂ ᠲᠠ ᠲᠡᠭᠦᠨ ۶ᠢ ᠮᠠᠨ ۶ᠤ ᠦᠵᠡᠭᠦᠯᠬᠦ ᠪᠠᠭᠠᠵᠢᠮᠧᠬᠠᠨᠢᠭ ۶ᠲᠤ ᠨᠡᠭᠡᠭᠡᠵᠦ ᠴᠢᠳᠠᠬᠤ ᠥᠬᠡᠶ ᠭᠡᠵᠦ ᠣᠶᠢᠵᠢᠨ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-file-types-message = For compatibility reasons, external models are limited to the following file types:
+k_create-new-entity-external-file-types-message = ᠨᠡᠢᠯᠡᠮᠡᠯ ᠴᠢᠨᠠᠷ ۶ᠤ۰ᠨ ᠱᠢᠯᠲᠠᠭᠠᠨ ۶ᠠ۰ᠴᠠ ᠪᠣᠯᠵᠤ ᠂ ᠭᠠᠳᠠᠨᠠᠬᠢ ᠮᠣᠳᠧᠯᠲᠣᠭ۳ᠠ ۶ᠶ۰ᠢ ᠳᠣᠣᠷᠠᠬᠢ ᠫᠠᠢᠰᠠ ᠵᠦᠢᠯ ۶ᠦ۰ᠳ ۶ᠲᠦ۲ ᠬᠢᠵᠠᠭᠠᠷᠯᠠᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-url-label = URL
+k_create-new-entity-url-label = URL
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-continue-button = Continue using external file
+k_create-new-entity-external-continue-button = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠫᠠᠢᠰᠠ ۶ᠶᠢ ᠦᠷᠭᠦᠯᠵᠢᠯᠡᠨ ᠬᠡᠷᠡᠭᠯᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-hint = You can find your token on the Sketchfab settings page:
+k_create-new-entity-sketchfab-token-hint = ᠲᠠ ᠲᠤᠰ ᠲᠠᠸᠠᠷ ۶ᠢ ᠰᠧᠺᠧ ᠹᠠᠪ ᠬᠠᠮᠢᠶᠠᠷᠤᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠢᠭᠤᠷ ᠳᠡᠭᠡᠷ۳ᠡ ᠡᠷᠢᠵᠦ ᠣᠯᠵᠤ ᠪᠣᠯᠤᠨ۳ᠠ :
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-label = Token
+k_create-new-entity-sketchfab-token-label = ᠲᠠᠰᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-preview-label = Detail preview
+k_create-new-entity-sketchfab-preview-label = ᠨᠠᠷᠢᠨ ᠵᠢᠭᠰᠠᠨ ᠤᠷᠢᠳᠴᠢᠯᠠᠨ ᠦᠵᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-thumbnail-alt = Thumbnail of Sketchfab model
+k_create-new-entity-sketchfab-thumbnail-alt = Sketchfab ᠮ᠋ᠢᠺ ۶ᠤᠨ ᠪᠢᠴᠢᠭᠮᠠᠲ۰ᠧᠷᠢᠶᠠᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-heading = Licence
+k_create-new-entity-sketchfab-licence-heading = ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-unknown = No equivalent licence in Kompakkt
+k_create-new-entity-sketchfab-licence-unknown = Kompakkt ᠳᠣᠲᠣᠷ۳ᠠ ᠵᠣᠬᠢᠴᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-missing = No licence provided
+k_create-new-entity-sketchfab-licence-missing = ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠥᠭᠭᠦᠭᠰᠡᠨ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-heading = Downloadable
+k_create-new-entity-sketchfab-downloadable-heading = ᠪᠠᠭᠤᠯᠭᠠᠵᠤ ᠠᠪᠴᠢᠷᠠᠵᠤ ᠪᠣᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-yes = Yes
+k_create-new-entity-sketchfab-downloadable-yes = ᠵᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-no = No
+k_create-new-entity-sketchfab-downloadable-no = ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-hint = To import this model you have to modify its download settings on Sketchfab, it might take up to 24 hours for the changes to take effect.
+k_create-new-entity-sketchfab-downloadable-hint = ᠡᠨᠡ ᠮᠣᠳᠧᠯ ۶ᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ ۶ᠶᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠂ ᠲᠠᠨ ᠦᠰ ᠺᠧ Sketchfab ᠳᠡᠭᠡᠷᠡᠬᠢ ᠲᠤᠰᠬᠠᠶᠢᠯᠠᠨ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶᠢ ᠵᠠᠰᠠᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠂ ᠬᠤᠪᠢᠷᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠨᠥᠯᠥᠭᠡ ᠭᠠᠷᠬᠤ ۶ᠳᠤ 24 ᠴᠠᠭ ᠬᠡᠲᠦᠷᠡᠬᠦ ᠮᠠᠭᠠᠳ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-preview-empty = Enter a valid Sketchfab model URL and your token.
+k_create-new-entity-sketchfab-preview-empty = ᠬᠦᠴᠦᠨᠲᠡᠢ Sketchfab ᠮ᠋ᠣ ᠺ ۶ᠤᠨ URL ᠪᠠ ᠲᠠᠨ ᠤ ᠲᠩᠷᠢ ᠣᠯᠭᠣᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-import-button = Import selected Sketchfab model
+k_create-new-entity-sketchfab-import-button = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ Sketchfab ᠮᠾᠧᠲ۰ᠧᠷ ۶ᠢ ᠣᠷᠣᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-tooltip-show = Click to show errors
+k_create-new-entity-metadata-errors-tooltip-show = ᠠᠯᠳᠠᠭ۳ᠠ ۶ᠶ۰ᠢ ᠦᠵᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ ᠬᠢ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-count = { $count ->
-    [one] { $count } error detected
-   *[other] { $count } errors detected
-}
+k_create-new-entity-metadata-errors-count = { $count ->
+        [one] { $count } ᠭᠡᠮ ᠣᠯᠵᠠᠶ
+        *[other] { $count } ᠠᠯᠳᠠᠭ۳ᠠ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-tooltip-jump = Click to jump to relevant section
+k_create-new-entity-metadata-errors-tooltip-jump = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠡᠰᠡᠭ ۶ᠲᠦ۲ ᠱᠢᠯᠵᠢᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ ᠬᠢᠭᠡᠷᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-login-required-message = Only available for logged in Kompakkt users.
+k_create-new-entity-login-required-message = ᠵᠥᠪᠬᠡᠨ ᠳᠠᠩᠰᠠᠯᠠᠭᠰᠠᠨ Kompakkt ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠲᠦ۲ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠣᠯᠤᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-url-protocol = Source must start with https://
+k_create-new-entity-external-url-protocol = ᠰᠤᠷᠪᠤᠯᠵᠢ ᠨᠢ https:// ᠪᠣᠯᠤᠨ ᠡᠬᠢᠯᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-url-extension = File extension is not supported. URL needs clean file extension, e.g.: https://example.com/public/model.glb
+k_create-new-entity-external-url-extension = ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠨᠥᠬᠥᠴᠡᠯ ۶ᠢ۰ ᠳᠡᠮᠵᠢᠬᠦ ᠦᠭᠡᠢ ᠃ URL ᠨᠢ ᠴᠡᠪᠡᠷ ᠫᠠᠢᠰᠠ ۶ᠶ۰ᠢᠨ ᠨᠥᠬᠥᠴᠡᠯ ۶ᠲᠡᠢ ᠪᠠᠢᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠂ ᠵᠢᠱ۱ᠢᠶᠡᠯᠡᠪᠡᠯ ᠄ https://example.com/public/model.glb
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-required = Token is required
+k_create-new-entity-sketchfab-token-required = Token ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-length = Token should be 32 hex characters
+k_create-new-entity-sketchfab-token-length = Token ᠨᠢ 32 ᠭᠧᠷᠭᠠᠷ ᠺᠣᠳ۰ ᠪᠠᠢᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-required = Model URL is required
+k_create-new-entity-sketchfab-url-required = Model URL ᠨᠢ ᠴᠢᠬᠤᠯᠠ ᠪᠠᠢᠳᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-protocol = Model URL must start with https://
+k_create-new-entity-sketchfab-url-protocol = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ URL ᠨᠢ https:// ᠪᠠᠷ ᠡᠬᠢᠯᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-pattern = Model URL must be from Sketchfab: https://sketchfab.com/...
+k_create-new-entity-sketchfab-url-pattern = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ URL ᠨᠢ ᠵᠠᠪᠠᠯ Sketchfab ۶ᠡᠴᠡ ᠢᠷᠡᠬᠦ ᠬᠡᠷᠡᠭᠲᠡᠢ : https://sketchfab.com/...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-plugin-error-kind = Plugin Error
+k_create-new-entity-metadata-plugin-error-kind = Plugin ᠭᠡᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-plugin-error-message = Metadata form is modified by a plugin, and the plugin marked current metadata as invalid. Please check all tabs manually.
+k_create-new-entity-metadata-plugin-error-message = ᠮᠧᠳᠠᠯ ۶ᠤ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢᠨ ᠬᠦᠰᠦᠨᠦᠭᠲᠦ ۶ᠶ۰ᠢ ᠨᠡᠮᠡᠯᠲᠡ ᠫᠷᠣᠭᠷᠠᠮ ۶ᠢ۰ᠶ۰ᠠᠷ ᠵᠠᠰᠠᠵᠤ ᠂ ᠲᠤᠰ ᠨᠡᠮᠡᠯᠲᠡ ᠫᠷᠣᠭᠷᠠᠮ ᠣᠳᠣᠬᠠᠨ ۶ᠤ۰ ᠮᠧᠳᠠᠯ ۶ᠤ۰ᠨ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠬᠦᠴᠦᠨ ᠥᠬᠡᠢ ᠪᠣᠯᠭᠠᠵᠠᠢ ᠃ ᠠᠯᠢᠪᠠ ᠰᠠᠮᠪᠠᠷ۳ᠠ ۶ᠶ۰ᠢ ᠭᠠᠷᠴᠤ ᠭᠠᠷᠭᠠᠨ ᠪᠠᠢᠴᠠᠭᠠᠵᠤ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-title-upload = Close upload
+k_create-new-entity-confirm-close-title-upload = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠵᠣᠭᠰᠣᠭᠠᠷᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-title-metadata = Close metadata editor
+k_create-new-entity-confirm-close-title-metadata = Metadata ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠬᠤ ᠫᠷᠤᠭ۲ᠷᠠᠮ ۶ᠢ۰ ᠬᠠᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-message-upload = Do you want to close the upload?
+k_create-new-entity-confirm-close-message-upload = ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ ۶ᠶᠢ ᠪᠢᠲᠡᠭᠦᠬᠦ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠶ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-message-metadata = Do you want to close the metadata editor?
+k_create-new-entity-confirm-close-message-metadata = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶᠢᠨ ᠵᠣᠬᠢᠶᠠᠨ ᠪᠠᠢᠭᠤᠯᠤᠭᠴᠢ ۶ᠶᠢ ᠬᠠᠭᠠᠬᠤ ᠰᠠᠨᠠᠭ۳ᠠ ۶ᠲᠠᠶ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-title = Embed this object
+k_embed-object-dialog-title = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠢ ᠨᠠᠭᠠᠯᠳᠤᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-copy-embed-button = Copy
+k_embed-object-dialog-copy-embed-button = ᠬᠠᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-copy-link-button = Copy model link
+k_embed-object-dialog-copy-link-button = ᠮᠣᠳᠧᠯ ۶ᠦ۰ᠨ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠣᠣᠷᠠᠭ ۶ᠢ۰ ᠨ᠕ᠬᠡᠵᠦ ᠰᠠᠭᠤᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-info-heading = Collection information
+k_compilation-detail-info-heading = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-types-message = Contains { $count } objects across the following types:
+k_compilation-detail-types-message = ᠳᠣᠣᠷᠠᠬᠢ ᠲᠥᠷᠥᠯᠵᠦᠢᠯᠡᠴᠢᠯᠡᠭᠡᠨ ۶ᠳᠦ { $count } ᠡᠳ۰ ᠪᠠᠢᠨ۳ᠠ：
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-image-tooltip = Images
+k_compilation-detail-type-image-tooltip = ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-model-tooltip = 3D Models
+k_compilation-detail-type-model-tooltip = 3D ᠮᠣᠳᠧᠯᠲᠤ ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-audio-tooltip = Audio files
+k_compilation-detail-type-audio-tooltip = ᠳᠠᠭᠤ ᠫᠠᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-video-tooltip = Video files
+k_compilation-detail-type-video-tooltip = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ ۶ᠶᠢᠨ ᠫᠠᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-annotations-label = Total annotations
+k_compilation-detail-annotations-label = ᠨᠡᠢᠲᠡ ᠱᠢᠭᠦᠮᠵᠢᠯᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-objects-heading = Collection objects
+k_compilation-detail-objects-heading = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ ᠡᠳ۰ᠪᠣᠳᠠᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-objects-label = Objects in this collection:
+k_compilation-detail-objects-label = ᠡᠨᠡ ᠬᠦ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶᠢᠨ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠄
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-title = Visibility and access
+k_visibility-and-access-title = ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ᠪᠠ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ ᠴᠢᠨᠠᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-count-objects = { $count } objects
+k_visibility-and-access-count-objects = { $count } ᠡᠳ۰ᠪᠣᠳ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-count-collections = { $count } collections
+k_visibility-and-access-count-collections = { $count } ᠬᠠᠮᠰᠠᠯᠲᠠᠳ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-publish-label = Publish on Kompakkt
+k_visibility-and-access-publish-label = Kompakkt ᠳᠡᠭᠡᠷ۳ᠡ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-download-label = Allow download
+k_visibility-and-access-download-label = ᠪᠠᠭᠤᠯᠭᠠᠬᠤᠨᠢ ᠵᠥᠪᠱᠢᠶᠡᠷᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-empty-collection-message = This collection is empty and will not be visible to other users until it contains at least one object.
+k_visibility-and-access-empty-collection-message = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ᠨᠢ ᠬᠣᠭᠣᠰᠣᠨ ᠪᠠᠢᠵᠤ ᠂ ᠨᠠᠭᠠᠳᠤ ᠵᠠᠬ۳ᠠ ۶ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠪᠣᠳᠠᠰ ᠠᠭᠤᠯᠬᠤ ᠪᠣᠯᠲᠠᠯ۳ᠠ ᠪᠤᠰᠤᠳ ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠳ ۶ᠲᠦ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠥᠬᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-access-heading = User access
+k_visibility-and-access-access-heading = ᠬᠡᠷᠡᠭᠯᠡᠭᠴᠢᠨ ۶ᠦ۱ ᠣᠷᠣᠵᠤ ᠬᠡᠷᠡᠭᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-add-person-placeholder = Add persons
+k_visibility-and-access-add-person-placeholder = ᠬᠥᠮᠦᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-accounts-loading = Fetching accounts...
+k_visibility-and-access-accounts-loading = ᠳᠠᠩᠰᠠᠨ ᠡᠷᠦᠬᠡ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠵᠤ ᠪᠠᠢᠨ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-owner = Owner
+k_visibility-and-access-member-role-owner = ᠥᠮᠴᠢᠲᠡᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-mixed = Mixed roles
+k_visibility-and-access-member-role-mixed = ᠬᠣᠯᠢᠮᠠᠭ ᠡᠭᠦᠷᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-editor = Editor
+k_visibility-and-access-member-role-editor = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-viewer = Viewer
+k_visibility-and-access-member-role-viewer = ᠦᠵᠡᠭᠴᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-reference-object-heading = Reference object
+k_detail-entity-reference-object-heading = ᠯᠠᠪᠯᠠᠯᠲᠠ ۶ᠶᠢᠨ ᠡᠳ۰
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-dimensions-heading = Dimensions
+k_detail-entity-dimensions-heading = ᠬᠡᠮᠵᠢᠶ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-location-heading = Location
+k_detail-entity-location-heading = ᠪᠠᠢᠷᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-persons-institutions-heading = Persons and Institutions
+k_detail-entity-persons-institutions-heading = ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-external-identifiers-heading = External identifiers
+k_detail-entity-external-identifiers-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠢᠯᠭᠠᠨ ᠲᠡᠮᠳᠡᠭᠲᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-external-links-heading = External links
+k_detail-entity-external-links-heading = ᠭᠠᠳᠠᠨᠠᠬᠢ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠨᠧᠲ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-biblio-refs-heading = Bibliographic references
+k_detail-entity-biblio-refs-heading = ᠨᠣᠮ ᠬᠡᠪᠯᠡᠯ ۶ᠦ۰ᠨ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-attached-files-heading = Attached files
+k_detail-entity-attached-files-heading = ᠨᠠᠢᠷᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠫᠠᠷᠺ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-licence-heading = License
+k_detail-entity-licence-heading = ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-attribution-label = Attributor: { $name }
+k_detail-entity-attribution-label = ᠨᠥᠬᠥᠴᠡᠯ ᠥᠭᠴᠦᠨ ᠄ { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-related-persons-institutions-heading = Related Persons and Institutions
+k_detail-entity-related-persons-institutions-heading = ᠬᠣᠯᠪᠣᠭᠳᠠᠬᠤ ᠬᠥᠮᠦᠰ ᠪᠠ ᠪᠠᠢᠭᠤᠯᠤᠮᠵᠢᠳᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-heading = Creation
+k_detail-entity-creation-heading = ᠪᠦᠲᠦᠭᠡᠯᠲᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-technique-label = Technique
+k_detail-entity-creation-technique-label = ᠮᠡᠷᠭᠡᠵᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-program-label = Program
+k_detail-entity-creation-program-label = ᠫᠷᠤᠭ۲ᠷᠠᠮ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-equipment-label = Equipment
+k_detail-entity-creation-equipment-label = ᠲᠣᠨᠣᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-date-label = Date
+k_detail-entity-creation-date-label = ᠡᠳᠦᠷ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-tooltip-published = Published. Click to unpublish!
+k_actionbar-publish-tooltip-published = ᠨᠡᠢᠲᠡᠯᠡᠭᠰᠡᠨ ᠃ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ᠥᠬᠡᠢ ᠪᠣᠯᠭᠠᠬᠤ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠯᠠᠨ ᠱᠢᠪᠬᠠᠵᠤ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-tooltip-unpublished = Not public. Click to publish!
+k_actionbar-publish-tooltip-unpublished = ᠨᠡᠢᠲᠡ ۶ᠳ۰ᠦ۲ ᠵᠠᠳᠠᠷᠠᠭᠤᠯᠬᠤ ᠦᠭᠡᠢ ᠃ ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ۶ᠶ۰ᠢᠨ ᠲᠥᠯᠥᠭᠡ ᠳᠠᠷᠤᠮᠠᠯᠲᠠ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-updating = Updating...
+k_actionbar-publish-button-updating = ᠰᠢᠨᠡᠳᠬᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-unpublish = Unpublish
+k_actionbar-publish-button-unpublish = ᠨᠡᠢᠲᠡᠯᠡᠬᠦ ᠥᠬᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-publish = Publish!
+k_actionbar-publish-button-publish = ᠨᠡᠢᠲᠡᠯᠡᠭᠦᠯᠬᠦ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-switch-button-show-object = Show object
+k_actionbar-switch-button-show-object = ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠢ ᠦᠵᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-switch-button-show-collection = Show collection
+k_actionbar-switch-button-show-collection = ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠨᠡᠪᠲᠡᠷᠡᠭᠦᠯᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-annotate-tooltip-not-allowed = You are not allowed to annotate right now.
+k_actionbar-annotate-tooltip-not-allowed = ᠲᠠ ᠣᠳᠣ ᠨᠠᠷᠢᠨ ᠬᠢᠨᠠᠮᠠᠭᠠᠶ ᠪᠢᠴᠢᠵᠦ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-tooltip-entity = Adjust the viewer settings, metadata or visibility of this object.
+k_actionbar-edit-tooltip-entity = ᠡᠨᠡ ᠬᠦ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠦᠨ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ᠂ ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ᠪᠤᠶᠤ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ۶ᠢ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠶ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-tooltip-compilation = Adjust the visibility of this collection.
+k_actionbar-edit-tooltip-compilation = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠤᠨ ᠣᠯᠵᠤ ᠦᠵᠡᠬᠦ ᠴᠢᠨᠠᠷ ۶ᠢ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-remove-objects-tooltip-allowed = Remove objects from collection
+k_actionbar-remove-objects-tooltip-allowed = ᠬᠠᠮᠲᠤᠪᠠᠷ ᠣᠷᠣᠱᠢᠵᠤ ᠪᠠᠢᠭ۳ᠠ ᠡᠳ۰ᠪᠣᠳᠠᠰ ۶ᠢ۰ ᠠᠷᠢᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-remove-objects-tooltip-denied = You do not have permission to remove objects from this collection
+k_actionbar-remove-objects-tooltip-denied = ᠲᠠᠨ ۶ᠳᠤ ᠡᠨᠡ ᠬᠦ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠠᠴᠠ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠯ ᠦᠭᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-quick-add-tooltip = Use this object in a collection
+k_actionbar-quick-add-tooltip = ᠡᠨᠡ ᠡᠳ۰ᠬᠦᠷᠢ ۶ᠶᠢ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠭᠡᠷᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-tooltip-empty = This object is not used in any collection.
+k_actionbar-used-in-collections-tooltip-empty = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠢ ᠶᠠᠮᠠᠷᠪᠠ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-tooltip-explore = Explore collections containing this object.
+k_actionbar-used-in-collections-tooltip-explore = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ۶ᠲᠡᠢ ᠬᠠᠮᠰᠠᠭᠰᠠᠨ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠶ۰ᠢ ᠰᠦᠪᠡᠭᠴᠢᠯᠡᠨ ᠦᠵᠡᠭᠡᠷᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-tooltip-unavailable = Download not available
+k_actionbar-download-tooltip-unavailable = ᠪᠠᠭᠤᠯᠭᠠᠬᠤ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-model-button = Download model
+k_actionbar-download-model-button = ᠮᠣᠳᠧᠯ ۶ᠢ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-metadata-button = Download metadata
+k_actionbar-download-metadata-button = Metadata ᠨᠢ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-embed-model-button = Embed model
+k_actionbar-embed-model-button = ᠮᠣᠳᠧᠯ ᠨᠥᠬᠥᠪᠥᠷᠢᠯᠡᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-embed-collection-button = Embed collection
+k_actionbar-embed-collection-button = ᠴᠤᠭᠯᠠᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-cite-tooltip-coming-soon = Coming soon
+k_actionbar-cite-tooltip-coming-soon = ᠤᠳᠠᠯ ᠦᠭᠡᠢ ᠬᠦᠷᠴᠦ ᠢᠷᠡᠨ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-cite-button = Cite
+k_actionbar-cite-button = ᠭᠠᠷᠭᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-view-tooltip = View collection
+k_actionbar-used-in-collections-view-tooltip = ᠬᠠᠮᠰᠠᠯ ۶ᠢ ᠰᠣᠨᠢᠷᠬᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-annotated-recently-tooltip = The current object has been recently annotated in this collection
+k_actionbar-used-in-collections-annotated-recently-tooltip = ᠣᠳᠣᠬᠠᠨ ۶ᠤ ᠡᠳᠡᠭᠡᠷ ᠡᠬᠦ ᠡᠳ۰ ᠨᠢ ᠣᠢᠷ۳ᠠ ۶ᠳᠤ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠲᠡᠮᠳᠡᠭᠯᠡᠭᠰᠡᠨ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-annotated-tooltip = The current object is annotated in this collection
+k_actionbar-used-in-collections-annotated-tooltip = ᠣᠳᠣᠬᠠᠨ ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠨᠢ ᠡᠨᠡ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳᠤ ᠲᠡᠮᠳᠡᠭᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-menu-viewer-settings-button = Edit 3D settings
+k_actionbar-edit-menu-viewer-settings-button = 3D ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠤᠯᠲᠠ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-menu-metadata-button = Edit metadata
+k_actionbar-edit-menu-metadata-button = ᠮᠡᠳᠡᠭᠡ ᠵᠠᠩᠭᠢ ۶ᠶ۰ᠢ ᠵᠠᠰᠠᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-info-object-count = { $count } objects
+k_actionbar-info-object-count = { $count } ᠡᠳ۰ᠪᠣᠳ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-info-creator-label = Creator: { $name }
+k_actionbar-info-creator-label = ᠡᠭᠦᠰᠭᠡᠭᠴᠢ: { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-added-new = { $count ->
-    [one] { $count } object added to new collection { $name }
-   *[other] { $count } objects added to new collection { $name }
-}
+k_add-to-compilation-changelog-added-new = { $count ->
+        [one] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠰᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡᠨ ۶ᠳᠦ ᠨᠡᠮᠡᠪᠡ { $name }
+        *[other] { $count } ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠱᠢᠨ۳ᠡ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ۶ᠳ۰ᠤ۱ ᠨᠡᠮᠡᠵᠡᠢ { $name }
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-added = { $count ->
-    [one] { $count } object added to { $name }
-   *[other] { $count } objects added to { $name }
-}
+k_add-to-compilation-changelog-added = { $count ->
+        [one] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠪᠣᠯ ᠵᠤ { $name } ᠳᠠᠭᠠᠯᠳᠤᠭᠤᠯᠪᠠ
+        *[other] { $count } ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠢ { $name } ᠳᠤᠮᠳᠠ ᠨᠡᠮᠡᠵᠡᠢ
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-no-changes = No changes made to { $name }
+k_add-to-compilation-changelog-no-changes = { $name } ᠳᠤᠮᠳᠠ ᠶᠠᠮᠠᠷᠪᠠ ᠬᠤᠪᠢᠷᠠᠯᠲᠠ ᠬᠢᠯᠭᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-heading = Your collections
+k_add-to-compilation-collections-heading = ᠲᠠᠨ ᠤ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠᠺᠣᠮᠢᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-search-placeholder = Search for collections
+k_add-to-compilation-search-placeholder = ᠬᠠᠮᠰᠠᠯᠴᠢᠳ ۶ᠢ ᠡᠷᠢᠬᠦ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-empty = You don't have any collections yet.
+k_add-to-compilation-collections-empty = ᠲᠠᠨ ۶ᠳᠤ ᠪᠠᠰᠠ ᠶᠠᠮᠠᠷᠪᠠ ᠴᠤᠭᠯᠠᠭᠤᠯᠭ۳ᠠ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-no-match = No collections found.
+k_add-to-compilation-collections-no-match = ᠬᠤᠷᠢᠶᠠᠩᠭᠤ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-new-collection-button = New collection
+k_add-to-compilation-new-collection-button = ᠱᠢᠨ۳ᠡ ᠲᠥᠯᠥᠪᠯᠡᠭᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-all-in-collection = All selected objects are already in this collection
+k_add-to-compilation-tooltip-all-in-collection = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠪᠦᠬᠦ ᠡᠳ۰ᠪᠣᠳᠠᠰ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-some-in-collection = Some selected objects are already in this collection. Selecting this will add the remaining objects
+k_add-to-compilation-tooltip-some-in-collection = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠵᠠᠷᠢᠮ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠦᠯᠡᠳᠡᠭᠡᠭᠰᠡᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-none-in-collection = No selected objects are in this collection. Selecting this will add all selected objects
+k_add-to-compilation-tooltip-none-in-collection = ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯᠲᠤ ᠳᠣᠲᠣᠷ۳ᠠ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠪᠦᠬᠦ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ۶ᠢ ᠨᠡᠮᠡᠨ۳ᠡ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-no-objects-selected = No objects selected
+k_add-to-compilation-tooltip-no-objects-selected = ᠰᠣᠩᠭᠣᠭᠰᠠᠨ ᠡᠳ۰ ᠪᠣᠳᠠᠰ ᠦᠭᠡᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-object-in-collection = This object is already in this collection
+k_add-to-compilation-tooltip-object-in-collection = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠨᠢᠭᠡᠨᠲᠡ ᠡᠨᠡ ᠬᠠᠮᠰᠠᠯᠲᠠᠮᠧᠷᠢᠺᠠ ۶ᠳᠤ ᠪᠠᠢᠨ۳ᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-object-not-in-collection = This object is not in this collection. Selecting this will add it
+k_add-to-compilation-tooltip-object-not-in-collection = ᠡᠨᠡ ᠡᠳ۰ᠯᠡᠯ ᠨᠢ ᠡᠨᠡ ᠬᠠᠮᠲᠤᠷᠠᠯᠲᠠ ۶ᠳᠤ ᠪᠠᠢᠬᠤ ᠦᠭᠡᠢ ᠃ ᠡᠭᠦᠨ ۶ᠢ ᠰᠣᠩᠭᠣᠬᠤ ᠨᠢ ᠲᠡᠭᠦᠨ ۶ᠢ ᠨᠡᠮᠡᠬᠦ ᠪᠣᠯᠤᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-directories-hint = Note: your browser does not support uploading directories
+k_upload-compatibility-directories-hint = ᠨᠣᠮᠧᠷ᠄ ᠲᠠᠨ ᠤ ᠨᠣᠮᠧᠷᠲᠦ ᠬᠡᠷᠡᠭᠰᠡᠯ ᠨᠢ ᠳᠠᠩᠰᠠᠡᠪᠬᠡᠮᠡᠯ ᠰᠠᠲᠤᠯᠵᠤ ᠳᠡᠪᠱᠢᠭᠦᠯᠬᠦ ۶ᠶ۰ᠢ ᠳᠡᠮᠵᠢᠬᠦ ᠥᠬᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-technologies-hint = Kompakkt (and the content you want to upload) works best on the latest web technologies
+k_upload-compatibility-technologies-hint = Kompakkt (ᠪᠣᠯᠤᠨ ᠲᠠ ᠰᠠᠪᠠᠭᠰᠠᠨ ᠠᠭᠤᠯᠭ۳ᠠ) ᠨᠢ ᠬᠠᠮᠤᠭ ᠰᠢᠨ۳ᠡ ᠸᠧᠢᠪᠦᠸᠧ ᠰᠢᠨᠵᠢᠯᠡᠭᠡ ᠮᠡᠷᠭᠡᠵᠢᠯᠳᠡᠭᠡᠷ۳ᠡ ᠬᠠᠮᠤᠭ ᠰᠠᠶᠢᠨ ᠠᠵᠢᠯᠯᠠᠳᠠᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-browser-hint = Please consider switching to a different browser!
+k_upload-compatibility-browser-hint = ᠨᠠᠢᠳᠠᠯᠴᠠᠵᠤ ᠂ ᠥᠭᠡᠷ۳ᠡ ᠨᠣᠮᠧᠷᠲᠦ ᠬᠤᠯᠠᠭᠠᠢᠴᠢ ۶ᠶᠢ ᠬᠡᠷᠡᠭᠯᠡᠵᠦ ᠣᠶᠢᠵᠢᠨ !
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-recommended-types-heading = Recommended file types
+k_upload-hints-recommended-types-heading = ᠰᠠᠨᠠᠭᠤᠯᠬᠤ ᠫᠠᠶᠢᠰᠠ ᠲᠥᠷᠥᠯᠵᠦᠢᠯ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-also-supported-label = Also supported:
+k_upload-hints-also-supported-label = ᠪᠠᠰᠠ ᠳᠡᠮᠵᠢᠨ۳ᠡ ᠄
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-file-too-large-hint = Is your file too large?
+k_upload-hints-file-too-large-hint = ᠲᠠᠨ ᠤ ᠫᠠᠶᠢᠰᠠ ᠳᠡᠩᠳᠡᠭᠦᠦ ᠲᠣᠮᠣ ᠤᠤ ?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-guide-link = Visit our guide on optimizing models
+k_upload-hints-guide-link = ᠮᠾᠧᠲ۰ᠷᠣᠨ ᠰᠢᠯᠢᠳᠡᠭᠵᠢᠭᠦᠯᠬᠦ ᠲᠤᠬᠠᠶ ᠮᠠᠨ ۶ᠤ ᠵᠢᠭᠠᠯᠲᠠ ۶ᠶᠢ ᠰᠤᠷᠪᠤᠯᠵᠢᠯᠠᠭᠠᠷᠠᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-objects-label = 3D objects
+k_upload-format-objects-label = 3D ᠡᠳ۰ᠪᠣᠳᠠᠰ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-splat-tooltip = 3D Gaussian Splatting
+k_upload-format-splat-tooltip = 3D ᠭᠣᠸᠠᠨ ᠰᠲ۰ ᠪᠲᠦ ᠲᠠᠷᠬᠠᠭᠠᠯᠲᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-splat-label = 3DGS
+k_upload-format-splat-label = 3DGS
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-cloud-label = Pointcloud
+k_upload-format-cloud-label = Pointcloud
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-images-label = Images
+k_upload-format-images-label = ᠵᠢᠷᠤᠭ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-audio-label = Audio
+k_upload-format-audio-label = ᠳᠠᠭᠤᠨ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-video-label = Video
+k_upload-format-video-label = ᠬᠠᠷᠠᠭᠠᠨ ᠳᠠᠪᠲᠠᠮᠵᠢ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-limit-max-file-size-label = Maximum file size:
+k_upload-limit-max-file-size-label = ᠬᠠᠮᠤᠭ ᠶᠡᠬᠡ ᠫᠠᠢᠰᠠ ۶ᠶᠢᠨ ᠲᠣᠭᠠᠨ：
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-limit-per-file-label = { $size } GB per file
+k_upload-limit-per-file-label = ᠫᠠᠢᠰᠠ ᠪᠦᠷᠢ ۶ᠳᠡᠭᠡᠨ { $size } GB
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-heading = Queued files
+k_upload-queue-heading = ᠵᠢᠭᠰᠠᠭᠠᠭᠰᠠᠨ ᠫᠠᠢᠰᠠ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-cloud = Your point cloud is being calculated to an optimized octree.
+k_upload-queue-processing-cloud = ᠲᠠᠨ ᠤ ᠲᠣᠭᠯᠠᠭᠠᠮ ۶ᠤᠨ ᠡᠭᠦᠯᠡ ᠨᠢ ᠰᠢᠯᠢᠳᠡᠭ ᠥᠷᠥᠭᠡᠰᠦ ᠮᠣᠳᠣ ᠪᠣᠯᠭᠠᠨ ᠪᠣᠳᠣᠵᠤ ᠪᠠᠢᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-model = Your meshes are being compressed to a web-optimized format.
+k_upload-queue-processing-model = ᠲᠠᠨ ᠤ ᠲᠣᠸᠷᠰᠦᠯᠵᠢᠶ۳ᠡ ᠨᠢ ᠰᠦᠯᠵᠢᠶ۳ᠡ ۶ᠳᠦ ᠳᠣᠭᠢᠷᠬᠠᠰᠠᠨ ᠬᠡᠯᠪᠡᠷᠢᠮᠠᠶᠢᠭ ᠪᠣᠯᠭᠠᠨ ᠲᠥᠪᠯᠡᠷᠡᠭᠦᠯᠵᠦ ᠪᠠᠢᠨ۳ᠠ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-generic = Your media is being processed.
+k_upload-queue-processing-generic = ᠲᠠᠨ ᠤ ᠵᠠᠭᠤᠴᠢᠯᠠᠭᠤᠷ ۶ᠢ ᠰᠢᠶᠳᠪᠦᠷᠢᠯᠡᠵᠦ ᠪᠠᠢᠨ۳ᠠ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-filesize-heading = Maximum file size exceeded
+k_upload-errors-filesize-heading = ᠬᠠᠮᠤᠭ ᠶᠡᠬᠡ ᠫᠠᠢᠰᠠ ۶ᠶᠢᠨ ᠲᠣᠭᠠᠨ ᠨᠢ ᠬᠡᠲᠦᠷᠡᠪᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-filesize-message = Some files exceed the maximum allowed file size.
+k_upload-errors-filesize-message = ᠵᠠᠷᠢᠮ ᠫᠠᠶᠢᠰᠠ ᠨᠢ ᠬᠡᠲᠦᠷᠡᠭᠰᠡᠨ ᠬᠡᠮᠵᠢᠶᠡᠨ ۶ᠡᠴᠡ ᠳᠠᠪᠠᠵᠠᠶ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-guide-hint = To prevent this:
+k_upload-errors-guide-hint = ᠡᠭᠦᠨ ۶ᠢ ᠰᠡᠷᠭᠡᠢᠬᠦ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-guide-message = If the steps outlined in our guide are not a viable option, please contact us directly.
+k_upload-errors-guide-message = ᠬᠡᠷᠪᠡ ᠮᠠᠨ ۶ᠤ۰ ᠵᠢᠯᠣᠭᠣᠳᠬᠤ ᠪᠢᠴᠢᠭ ۶ᠲᠦ۲ ᠲᠣᠳᠣᠷᠬᠠᠢᠯᠠᠭᠰᠠᠨ ᠠᠷᠭ۳ᠠ ᠬᠡᠮᠵᠢᠶ۳ᠡ ᠨᠢ ᠪᠣᠯᠬᠤ ᠴᠢᠳᠠᠮᠵᠢ ᠦᠭᠡᠢ ᠪᠣᠯ ᠂ ᠳᠠᠷᠤᠢᠬᠠᠨ ᠪᠢᠳᠡᠨ ۶ᠲᠡᠢ ᠰᠢᠭᠤᠳ ᠬᠠᠷᠢᠯᠴᠠᠵᠤ ᠥᠭᠭᠦᠭᠡᠷᠡᠢ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-unknown-message = Some files caused an unknown error.
+k_upload-errors-unknown-message = ᠵᠠᠷᠢᠮ ᠫᠠᠢᠰᠠ ᠨᠢ ᠲᠠᠨᠢᠬᠤ ᠦᠭᠡᠢ ᠠᠯᠳᠠᠱᠢ ۶ᠶ۰ᠢ ᠪᠣᠯᠵᠠᠢ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-file-input-heading = Upload file(s) or folder
+k_upload-file-input-heading = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠳᠠᠩᠰᠠ ۶ᠶᠢ ᠳᠠᠮᠵᠢᠭᠤᠯᠬᠤ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-dropzone-hint = Drag and drop file(s) or folder here
+k_upload-dropzone-hint = ᠫᠠᠢᠰᠠ ᠪᠤᠶᠤ ᠫᠠᠢᠰᠠᠲᠤ ᠫᠠᠢᠰᠠ ۶ᠶᠢ ᠡᠨᠳᠡ ᠳᠠᠷᠤᠵᠤ ᠨᠠᠭᠠᠯᠭᠠᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-dropzone-or-label = or
+k_upload-dropzone-or-label = ᠡᠰᠡᠬᠦᠯ۳ᠡ
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-files-tooltip = Select one or multiple files
+k_upload-select-files-tooltip = ᠨᠢᠭᠡ ᠪᠤᠶᠤ ᠣᠯᠠᠨ ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-files-button = Select file(s)
+k_upload-select-files-button = ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-folder-tooltip = If your 3D object includes folders, choose this option
+k_upload-select-folder-tooltip = ᠬᠡᠷᠪᠡ ᠲᠠᠨ ᠤ 3D ᠡᠳ۰ᠯᠡᠭᠦᠷ ᠳᠣᠲᠣᠷ۳ᠠ ᠫᠠᠢᠰᠠ ᠪᠠᠢᠪᠠᠯ ᠂ ᠡᠨᠡ ᠰᠣᠩᠭᠣᠯᠲᠠ ۶ᠶᠢ ᠰᠣᠩᠭᠣᠵᠤ ᠃
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-folder-button = Select folder
+k_upload-select-folder-button = ᠫᠠᠢᠰᠠ ᠰᠣᠩᠭᠣᠬᠤ

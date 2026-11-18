@@ -1,1802 +1,1204 @@
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-hero-subtitle = 'cause the world is multidimensional.
+k_home-hero-subtitle = porque el mundo es multidimensional.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-hero-iiif-tagline = An open source 3D viewer working towards IIIF compliance
+k_home-hero-iiif-tagline = Un visor 3D de código abierto orientado a la conformidad con IIIF
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-formats = Wide format variety
+k_home-features-formats = Variedad de formatos amplios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-formats-text = We support a comprehensive range of formats including 3D models, point clouds, and Gaussian splatting models.
+k_home-features-formats-text = Soportamos una gama completa de formatos, incluidos los modelos 3D, las nubes de puntos y los modelos de Gaussian splatting.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-explore = Explore, Annotate, Collaborate
+k_home-features-explore = Explorar, Anotar, Colaborar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-explore-text = Explore and annotate objects in 3D, create your own collections and collaborate within your community.
+k_home-features-explore-text = Explora y anota objetos en 3D, crea tus propias colecciones y colabora dentro de tu comunidad.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-open-source = Open source
+k_home-features-open-source = Código abierto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-features-open-source-text = Kompakkt is free and open source. Everyone is invited to contribute and help us build the future of 3D viewing.
+k_home-features-open-source-text = Kompakkt es gratuito y de código abierto. Todos están invitados a contribuir y ayudarnos a construir el futuro de la visualización 3D.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news = Latest updates and blog posts
+k_home-news = Últimas actualizaciones y entradas del blog
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-add = Add news
+k_home-news-add = Añadir noticia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-unpublished-hide = Hide unpublished news
+k_home-news-unpublished-hide = Ocultar noticias no publicadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-news-unpublished-show = Show unpublished news
+k_home-news-unpublished-show = Mostrar noticias no publicadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-heading = Explore
+k_explore-heading = Explorar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filters-active = You have activated filters, modifying the search results
+k_explore-filters-active = Has activado filtros, lo que modifica los resultados de búsqueda
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-loading-hint = Loading results. This can sometimes take a moment
+k_explore-loading-hint = Cargando resultados. Esto a veces puede tardar un momento
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-no-results = No results found
+k_explore-no-results = No se encontraron resultados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-clear-filters-hint = Try clearing some filters or changing the search text to find more results.
+k_explore-clear-filters-hint = Intenta eliminar algunos filtros o cambiar el texto de búsqueda para encontrar más resultados.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-paginator = Page { $currentPage } of { $totalPages }
+k_explore-paginator = Página { $currentPage } de { $totalPages }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-paginator-results = Results { $fromItem } - { $toItem } of { $totalItems } results
+k_explore-paginator-results = Resultados { $fromItem } - { $toItem } de { $totalItems } resultados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-newest = Most recent
+k_explore-filter-option-sort-by-newest = Más reciente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-most-popular = Most popular
+k_explore-filter-option-sort-by-most-popular = Más popular
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-most-annotations = Most annotations
+k_explore-filter-option-sort-by-most-annotations = La mayoría de las anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-alphabetical-ascending = Alphabetical (A-Z)
+k_explore-filter-option-sort-by-alphabetical-ascending = En orden alfabético (A-Z)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-sort-by-alphabetical-descending = Alphabetical (Z-A)
+k_explore-filter-option-sort-by-alphabetical-descending = Alfabetico (Z-A)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-model = 3D models
+k_explore-filter-option-media-type-model = Modelos 3D
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-cloud = Point clouds
+k_explore-filter-option-media-type-cloud = Nubes de puntos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-splat = 3D Gaussian splats
+k_explore-filter-option-media-type-splat = 3D Gaussian splats
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-image = Images
+k_explore-filter-option-media-type-image = Imágenes
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-video = Videos
+k_explore-filter-option-media-type-video = Videos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-media-type-audio = Audio
+k_explore-filter-option-media-type-audio = Audio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-annotation-with = With annotations
+k_explore-filter-option-annotation-with = Con anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-annotation-without = Without annotations
+k_explore-filter-option-annotation-without = Sin anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-owner = Owner
+k_explore-filter-option-access-owner = Propietario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-editor = Editor
+k_explore-filter-option-access-editor = Editor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-access-viewer = Viewer
+k_explore-filter-option-access-viewer = Espectador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-misc-downloadable = Downloadable
+k_explore-filter-option-misc-downloadable = Descargable
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-cc0 = CC0
+k_explore-filter-option-licence-cc0 = CC0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-pdm = PDM 1.0
+k_explore-filter-option-licence-pdm = PDM 1.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by = CC BY 4.0
+k_explore-filter-option-licence-by = CC BY 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-sa = CC BY-SA 4.0
+k_explore-filter-option-licence-by-sa = CC BY-SA 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nd = CC BY-ND 4.0
+k_explore-filter-option-licence-by-nd = CC BY-ND 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc = CC BY-NC 4.0
+k_explore-filter-option-licence-by-nc = CC BY-NC 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc-sa = CC BY-NC-SA 4.0
+k_explore-filter-option-licence-by-nc-sa = CC BY-NC-SA 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-by-nc-nd = CC BY-NC-ND 4.0
+k_explore-filter-option-licence-by-nc-nd = CC BY-NC-ND 4.0
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-option-licence-all-rights-reserved = All rights reserved
+k_explore-filter-option-licence-all-rights-reserved = Todos los derechos reservados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-user-documentation-link = User Documentation
+k_footer-user-documentation-link = Documentación del usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-github-landing-alt = Kompakkt on Github - Landing Page
+k_footer-github-landing-alt = Kompakkt en GitHub - Página de inicio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-about-link = About
+k_footer-about-link = Acerca de
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-imprint-link = Imprint
+k_footer-imprint-link = Impresión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-privacy-policy-link = Privacy Policy
+k_footer-privacy-policy-link = Política de privacidad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-terms-of-use-link = Terms of Use
+k_footer-terms-of-use-link = Términos de uso
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-footer-consortium-link = Consortium
+k_footer-consortium-link = Consorcio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-confirmation-dialog-no-button = No
+k_confirmation-dialog-no-button = No
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-confirmation-dialog-yes-button = Yes
+k_confirmation-dialog-yes-button = Sí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-title = Forgot your username?
+k_forgot-username-dialog-title = ¿Olvidaste tu nombre de usuario?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-hint = You can request your username using your e-mail address!
+k_forgot-username-dialog-hint = ¡Puedes solicitar tu nombre de usuario usando tu dirección de correo electrónico!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-username-dialog-submit = Send e-mail
+k_forgot-username-dialog-submit = Enviar correo electrónico
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-title = Forgot your password?
+k_forgot-password-dialog-title = ¿Olvidaste tu contraseña?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-hint = You can request your password using your username and will receive a mail!
+k_forgot-password-dialog-hint = Puedes solicitar tu contraseña usando tu nombre de usuario y recibirás un correo electrónico!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-username-label = Enter your username
+k_forgot-password-dialog-username-label = Introduzca su nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-forgot-password-dialog-submit = Submit password request
+k_forgot-password-dialog-submit = Enviar solicitud de contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-reset-password-dialog-title = Choose a new password
+k_reset-password-dialog-title = Elige una nueva contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-reset-password-dialog-submit = Change your password
+k_reset-password-dialog-submit = Cambia tu contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-explore = Explore
+k_button-explore = Explorar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-open = Open
+k_button-open = Abierto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-add = Add
+k_button-add = Añadir
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-add-to-collection = Add to collection
+k_button-add-to-collection = Añadir a la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-annotate = Annotate
+k_button-annotate = Anotar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-visibility-and-access = Visibility and access
+k_button-visibility-and-access = Visibilidad y acceso
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-transfer-ownership = Transfer ownership
+k_button-transfer-ownership = Traspaso de propiedad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-delete = Delete
+k_button-delete = Eliminar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-cancel = Cancel
+k_button-cancel = Cancelar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-save = Save
+k_button-save = Guardar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-next = Next
+k_button-next = Siguiente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-back = Back
+k_button-back = Atrás
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-ok = Ok
+k_button-ok = Ok
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-login = Login
+k_button-login = Iniciar sesión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-register = Register
+k_button-register = Registrarse
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-logout = Logout
+k_button-logout = Cerrar sesión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-button-new-object = New object
+k_button-new-object = Nuevo objeto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-notfound-message-missing-resource = The resource you requested does not exist.
+k_notfound-message-missing-resource = El recurso solicitado no existe.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-tooltip-view-object = Click to view object
+k_grid-element-tooltip-view-object = Haga clic para ver el objeto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-tooltip-view-collection = Click to view collection
+k_grid-element-tooltip-view-collection = Haga clic para ver la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-grid-element-badge-private = Private
+k_grid-element-badge-private = Privado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-uploaded-by-heading = Published by
+k_uploaded-by-heading = Publicado por
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-image-alt = Profile picture of { $name }
+k_profile-image-alt = Foto de perfil de { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-logo-custom-alt = Custom Kompakkt Logo
+k_logo-custom-alt = Logotipo personalizado de Kompakkt
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-logo-alt = Kompakkt Logo
+k_logo-alt = Logotipo Kompakt
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-search-bar-placeholder = Search
+k_search-bar-placeholder = Buscar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-badge-unpublished = Unpublished
+k_news-card-badge-unpublished = No publicado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-tooltip-edit = Edit
+k_news-card-tooltip-edit = Editar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-tooltip-delete = Delete
+k_news-card-tooltip-delete = Eliminar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-preview-title = Preview title
+k_news-card-preview-title = Título de vista previa
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-card-preview-content = Preview content text...
+k_news-card-preview-content = Texto de vista previa...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-title = Remove objects from collection
+k_remove-from-compilation-dialog-title = Eliminar objetos de la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-hint = Select the objects you want to remove from this collection.
+k_remove-from-compilation-dialog-hint = Seleccione los objetos que desee eliminar de esta colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-remove-from-compilation-dialog-submit = Remove selected
+k_remove-from-compilation-dialog-submit = Eliminar seleccionado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-selection-tab-count-selected = { $count } selected
+k_selection-tab-count-selected = { $count } seleccionado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-selection-tab-button-multi-select = Multi-select
+k_selection-tab-button-multi-select = Selección múltiple
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-sort-by-label = Sort by
+k_explore-filter-sidenav-sort-by-label = Ordenar por
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-media-types-label = Media types
+k_explore-filter-sidenav-media-types-label = Tipos de medios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-annotations-label = Annotations
+k_explore-filter-sidenav-annotations-label = Anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-access-label = Access
+k_explore-filter-sidenav-access-label = Acceso
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-licences-label = Licences
+k_explore-filter-sidenav-licences-label = Licencias
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-misc-label = Other
+k_explore-filter-sidenav-misc-label = Otros
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-show-results-button = Show results
+k_explore-filter-sidenav-show-results-button = Mostrar resultados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-clear-all-button = Clear all
+k_explore-filter-sidenav-clear-all-button = Borrar todo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-explore-filter-sidenav-title = Filter and sort
+k_explore-filter-sidenav-title = Filtrar y ordenar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-home-heading = Home
+k_home-heading = Inicio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-contact-heading = Contact
+k_contact-heading = Contacto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-heading = Admin
+k_admin-heading = Administrador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-sidenav-list-title = Navigation
+k_sidenav-list-title = Navegación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-title = Register
+k_register-dialog-title = Registrarse
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-mail-label = E-Mail address
+k_register-dialog-mail-label = Dirección de correo electrónico
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-prename-label = First name
+k_register-dialog-prename-label = Nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-surname-label = Last name
+k_register-dialog-surname-label = Apellido
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-username-label = Username
+k_register-dialog-username-label = Nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-password-label = Password
+k_register-dialog-password-label = Contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-password-repeat-label = Repeat password
+k_register-dialog-password-repeat-label = Repetir contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-submit = Create new account
+k_register-dialog-submit = Crear una cuenta nueva
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-has-account-hint = Already have an account?
+k_register-dialog-has-account-hint = ¿Ya tienes una cuenta?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-register-dialog-login-link = Login
+k_register-dialog-login-link = Iniciar sesión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-title-profile = Edit profile
+k_profile-page-edit-title-profile = Editar perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-title-organization = Edit organizational profile
+k_profile-page-edit-title-organization = Editar perfil organizacional
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-change-picture = Change profile picture
+k_profile-page-edit-change-picture = Cambiar la foto de perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-name-label = Name
+k_profile-page-edit-name-label = Nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-organization-name-placeholder = Enter the name of your organization
+k_profile-page-edit-organization-name-placeholder = Introduzca el nombre de su organización
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-display-name-label = Display name
+k_profile-page-edit-display-name-label = Nombre de visualización
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-display-name-placeholder = Enter the name you want displayed on your profile page
+k_profile-page-edit-display-name-placeholder = Introduce el nombre que quieras que aparezca en tu página de perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-location-label = Location
+k_profile-page-edit-location-label = Ubicación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-location-placeholder = Enter your location
+k_profile-page-edit-location-placeholder = Introduzca su ubicación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-website-label = Website
+k_profile-page-edit-website-label = Sitio web
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-website-placeholder = Enter your website
+k_profile-page-edit-website-placeholder = Introduzca su sitio web
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-description-label = Description
+k_profile-page-edit-description-label = Descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-description-placeholder = Add a short description
+k_profile-page-edit-description-placeholder = Añade una descripción breve
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-label = Member
+k_profile-page-edit-member-label = Miembro
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-add-person-placeholder = Add persons
+k_profile-page-edit-add-person-placeholder = Añadir personas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-members-loading = Fetching accounts...
+k_profile-page-edit-members-loading = Obteniendo cuentas...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-members-load-failed = Members could not be loaded.
+k_profile-page-edit-members-load-failed = No se pudieron cargar los miembros.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-role-admin = Admin
+k_profile-page-edit-member-role-admin = Administrador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-edit-member-role-member = Member
+k_profile-page-edit-member-role-member = Miembro
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-general = General information
+k_entity-tab-general = Información general
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-licence = Licence
+k_entity-tab-licence = Licencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-related-agents = Related persons and institutions
+k_entity-tab-related-agents = Personas e instituciones relacionadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-creation = Creation
+k_entity-tab-creation = Creación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-identifiers = External Identifiers
+k_entity-tab-identifiers = Identificadores externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-links = External Links
+k_entity-tab-links = Enlaces externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-biblio-refs = Bibliographic references
+k_entity-tab-biblio-refs = Referencias bibliográficas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-metadata-files = Metadata files
+k_entity-tab-metadata-files = Archivos de metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tab-reference-object = Reference object
+k_entity-tab-reference-object = Objeto de referencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-optional-metadata-heading = Optional metadata:
+k_entity-optional-metadata-heading = Metadatos opcionales:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-tooltip-required-fields = Section contains required fields
+k_entity-tooltip-required-fields = La sección contiene campos obligatorios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-title-required = Title is required
+k_entity-validation-title-required = El título es obligatorio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-description-required = Description is required
+k_entity-validation-description-required = Se requiere una descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-licence-required = Licence is required
+k_entity-validation-licence-required = Se requiere licencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-licence-attribution-required = This licence requires an attribution
+k_entity-validation-licence-attribution-required = Esta licencia requiere una atribución
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-agents-required = At least one agent is required
+k_entity-validation-agents-required = Se requiere al menos un agente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-rights-owner-required = At least one rights owner is required
+k_entity-validation-rights-owner-required = Se requiere al menos un titular de derechos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-contact-person-required = At least one contact person is required
+k_entity-validation-contact-person-required = Se requiere al menos una persona de contacto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-validation-place-name-required = Place requires at least a name
+k_entity-validation-place-name-required = El lugar requiere al menos un nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-related-heading = Related persons and institutions
+k_agents-related-heading = Personas e instituciones relacionadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-person-tab = Person
+k_agents-person-tab = Persona
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-institution-tab = Institution
+k_agents-institution-tab = Institución
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-prename-label = Prename
+k_agents-prename-label = Prenombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-name-label = Name
+k_agents-name-label = Nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-mail-label = E-Mail address
+k_agents-mail-label = Dirección de correo electrónico
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-phone-label = Phone number
+k_agents-phone-label = Número de teléfono
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-department-label = Department
+k_agents-department-label = Departamento
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-country-label = Country
+k_agents-country-label = País
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-postal-code-label = Postal Code
+k_agents-postal-code-label = Código postal
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-city-label = City
+k_agents-city-label = Ciudad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-street-label = Street
+k_agents-street-label = Calle
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-number-label = Number
+k_agents-number-label = Número
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-building-label = Building
+k_agents-building-label = Edificio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-autocomplete-you-hint = (you)
+k_agents-autocomplete-you-hint = (tú)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-autocomplete-already-added-hint = (already added, see below to edit)
+k_agents-autocomplete-already-added-hint = (ya añadido, consulte a continuación para editar)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-selection-heading = Assigned role(s)
+k_agents-role-selection-heading = Rol(es) asignado(s)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-custom-role-placeholder = Custom role
+k_agents-custom-role-placeholder = Rol personalizado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-clear-button = Clear
+k_agents-clear-button = Limpio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-update-button = Update
+k_agents-update-button = Actualización
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-add-button = Add
+k_agents-add-button = Añadir
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-default-rights-owner = Rightsowner
+k_agents-role-default-rights-owner = Propietario de los derechos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agents-role-default-contact-person = Contact person
+k_agents-role-default-contact-person = Persona de contacto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-rights-owner-heading = Rightsowner:*
+k_agent-list-rights-owner-heading = Propietario de los derechos:*
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-contact-person-heading = Contact person:*
+k_agent-list-contact-person-heading = Persona de contacto:*
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-agent-list-custom-role-heading = { $role }:
+k_agent-list-custom-role-heading = { $role }:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-country-label = Country
+k_address-country-label = País
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-country-placeholder = Enter a country
+k_address-country-placeholder = Introduzca un país
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-postal-code-label = Postal Code
+k_address-postal-code-label = Código postal
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-postal-code-placeholder = Enter a postal code
+k_address-postal-code-placeholder = Introduzca un código postal
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-city-label = City
+k_address-city-label = Ciudad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-city-placeholder = Enter a city
+k_address-city-placeholder = Introduzca una ciudad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-street-label = Street
+k_address-street-label = Calle
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-street-placeholder = Enter a street
+k_address-street-placeholder = Introduzca una calle
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-number-label = Number
+k_address-number-label = Número
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-number-placeholder = Enter a number
+k_address-number-placeholder = Introduzca un número
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-building-label = Building
+k_address-building-label = Edificio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-address-building-placeholder = Enter a building
+k_address-building-placeholder = Entrar en un edificio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-heading = Dimension
+k_dimension-heading = Dimensión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-description-label = Unit description (e.g. Width of base)
+k_dimension-unit-description-label = Descripción de la unidad (p. ej. anchura de la base)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-description-placeholder = Enter a description
+k_dimension-unit-description-placeholder = Introduzca una descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-value-label = Unit value
+k_dimension-unit-value-label = Valor unitario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-value-placeholder = Enter a value
+k_dimension-unit-value-placeholder = Introduzca un valor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-type-label = Unit type
+k_dimension-unit-type-label = Tipo de unidad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-dimension-unit-type-placeholder = Enter a type
+k_dimension-unit-type-placeholder = Introduzca un tipo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-reference-object-heading = Reference Object
+k_phys-obj-reference-object-heading = Objeto de referencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-heading = Place
+k_phys-obj-place-heading = Lugar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-label = Name
+k_phys-obj-place-name-label = Nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-placeholder = Enter a name
+k_phys-obj-place-name-placeholder = Introduzca un nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-geopolitical-area-label = Geopolitical area
+k_phys-obj-place-geopolitical-area-label = Área geopolítica
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-geopolitical-area-placeholder = Enter a geopolitical area
+k_phys-obj-place-geopolitical-area-placeholder = Ingrese un área geopolítica
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-phys-obj-place-name-required = Place name is required
+k_phys-obj-place-name-required = Se requiere el nombre del lugar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-heading = Creation
+k_creation-heading = Creación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-technique-label = Add technique (e.g. Laserscan or Modelling)
+k_creation-technique-label = Añadir técnica (p. ej., Laserscan o Modelado)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-software-label = Add program
+k_creation-software-label = Añadir programa
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-equipment-label = Add equipment
+k_creation-equipment-label = Añadir equipo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-creation-date-range-label = Add creation date range
+k_creation-date-range-label = Añadir rango de fechas de creación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-heading = External links
+k_links-heading = Enlaces externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-description-label = Description
+k_links-description-label = Descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-description-placeholder = Enter a description
+k_links-description-placeholder = Introduzca una descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-url-label = URL
+k_links-url-label = URL
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-links-url-placeholder = Enter an URL
+k_links-url-placeholder = Introduzca una URL
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-metadata-files-heading = Metadata files
+k_metadata-files-heading = Archivos de metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-metadata-files-hint = Add external meta data files. These files will be available for download.
+k_metadata-files-hint = Añada archivos de metadatos externos. Estos archivos estarán disponibles para su descarga.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-heading = Bibliographic references
+k_biblio-ref-heading = Referencias bibliográficas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-description-label = Description
+k_biblio-ref-description-label = Descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-description-placeholder = Enter a description
+k_biblio-ref-description-placeholder = Introduzca una descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-reference-label = Reference (e.g. Title, Author, Year)
+k_biblio-ref-reference-label = Referencia (p. ej. título, autor, año)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-reference-placeholder = Enter value
+k_biblio-ref-reference-placeholder = Introduzca un valor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-clear-button = Clear
+k_biblio-ref-clear-button = Limpio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-biblio-ref-update-button = Update
+k_biblio-ref-update-button = Actualización
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-heading = External identifiers
+k_external-ids-heading = Identificadores externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-type-label = Type (e.g. DOI)
+k_external-ids-type-label = Tipo (p. ej., DOI)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-type-placeholder = Enter a type
+k_external-ids-type-placeholder = Introduzca un tipo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-value-label = Value
+k_external-ids-value-label = Valor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-external-ids-value-placeholder = Enter a value
+k_external-ids-value-placeholder = Introduzca un valor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-heading = License
+k_licence-heading = Licencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-attribution-label = Attribution*
+k_licence-attribution-label = Atribución*
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-attribution-placeholder = Enter a creator
+k_licence-attribution-placeholder = Introduzca un creador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-heading = INFO
+k_licence-info-heading = INFO
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-message = Copyrighted as well as Creative-Commons-licensed content requires attribution of the original author unless otherwise specified by the license.
+k_licence-info-message = El contenido protegido por derechos de autor, así como el bajo licencia Creative Commons, requiere la atribución del autor original, a menos que la licencia disponga lo contrario.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-licence-info-more-information-link = More information
+k_licence-info-more-information-link = Más información
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-licence-heading = Licensing information
+k_entity-download-dialog-licence-heading = Información de licencias
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-licence-learn-more = Learn more
+k_entity-download-dialog-licence-learn-more = Más información
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-downloads-heading = Available downloads
+k_entity-download-dialog-downloads-heading = Descargas disponibles
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-raw-files-heading = Raw files
+k_entity-download-dialog-raw-files-heading = Archivos brutos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-processed-files-heading = Processed files
+k_entity-download-dialog-processed-files-heading = Archivos procesados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-uncompressed = Uncompressed size
+k_entity-download-dialog-size-uncompressed = Tamaño sin comprimir
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-compressed = Compressed size
+k_entity-download-dialog-size-compressed = Tamaño comprimido
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-size-not-compressed = Not compressed yet
+k_entity-download-dialog-size-not-compressed = Aún no está comprimido
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-file-types = File types
+k_entity-download-dialog-file-types = Tipos de archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-download-archive-button = Download archive
+k_entity-download-dialog-download-archive-button = Descargar archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-prepare-archive-button = Prepare archive
+k_entity-download-dialog-prepare-archive-button = Preparar archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-entity-download-dialog-preparing-archive-button = Preparing archive
+k_entity-download-dialog-preparing-archive-button = Preparación del archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-pagination-page = Page { $currentPage } of { $totalPages }
+k_pagination-page = Página { $currentPage } de { $totalPages }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-pagination-results = Results { $fromItem } - { $toItem } of { $totalItems } results
+k_pagination-results = Resultados { $fromItem } - { $toItem } de { $totalItems } resultados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-heading = Annotate
+k_annotate-heading = Anotar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-what-heading = What are annotations?
+k_annotate-help-what-heading = ¿Qué son las anotaciones?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-what-text = Annotations are multimedia containers that allow you to attach descriptions or references to points in space from a chosen camera perspective on 3D objects in Kompakkt. Through the selection of different perspectives on consecutive annotations you can generate a walk-through. Annotations can contain text, images, AV media, URLs and more. You can annotate your own objects with default annotations visible to everyone else. You can also create your own private annotations or annotate other people’s objects by creating a collection and then annotating the objects you curate into this collection.
+k_annotate-help-what-text = Las anotaciones son contenedores multimedia que le permiten adjuntar descripciones o referencias a puntos espaciales desde una perspectiva de cámara seleccionada sobre objetos 3D en Kompakkt. Al seleccionar diferentes perspectivas en anotaciones consecutivas, puede generar un recorrido. Las anotaciones pueden contener texto, imágenes, contenido audiovisual, URLs y más. Puede anotar sus propios objetos con anotaciones predeterminadas visibles para todos. También puede crear sus propias anotaciones privadas o anotar los objetos de otras personas creando una colección y, a continuación, anotando los objetos que curate en dicha colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-how-heading = How to annotate objects in Kompakkt?
+k_annotate-help-how-heading = ¿Cómo anotar objetos en Kompakkt?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-how-text = You can start annotating objects when you switch to Annotate mode via the Edit menu within your own objects or when you access Annotate mode from the Collection’s page Edit menu.
+k_annotate-help-how-text = Puede comenzar a anotar objetos al cambiar al modo Anotar a través del menú Editar dentro de sus propios objetos o al acceder al modo Anotar desde el menú Editar de la página de la Colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-help-demo-button = Interactive demo
+k_annotate-help-demo-button = Demo interactiva
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-heading = Your annotations
+k_annotate-annotations-heading = Tus anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-message = You have created annotations within the following objects and/or collections:
+k_annotate-annotations-message = Ha creado anotaciones dentro de los siguientes objetos y/o colecciones:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-loading = Loading your objects and collections...
+k_annotate-annotations-loading = Cargando tus objetos y colecciones...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-annotations-empty = You don’t have any annotations yet. Start creating annotations by accessing your existing objects and collections, or creating new ones:
+k_annotate-annotations-empty = Aún no tienes anotaciones. Comienza a crear anotaciones accediendo a tus objetos y colecciones existentes, o creando otros nuevos:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-manage-profile-button = Manage profile
+k_annotate-manage-profile-button = Administrar perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-account-loading = Loading your account...
+k_annotate-account-loading = Cargando tu cuenta...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-annotate-login-required-message = You must be logged in to see your annotations.
+k_annotate-login-required-message = Debes iniciar sesión para ver tus anotaciones.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-privacy-heading = Privacy Policy
+k_privacy-heading = Política de privacidad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-last-edited-label = Last edited
+k_detail-page-last-edited-label = Última edición
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-appears-in-heading = Appears in
+k_detail-page-appears-in-heading = Aparece en
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-appears-in-view-all = View all ({ $count })
+k_detail-page-appears-in-view-all = Ver todos ({ $count })
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-page-no-permission-message = You don’t have permission to view this object. Contact the owner to request access.
+k_detail-page-no-permission-message = No tiene permiso para ver este objeto. Póngase en contacto con el propietario para solicitar acceso.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-heading = General Information
+k_general-heading = Información general
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-title-label = Title *
+k_general-title-label = Título *
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-title-placeholder = Enter a title
+k_general-title-placeholder = Introduzca un título
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-description-label = Description *
+k_general-description-label = Descripción *
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-description-placeholder = Enter a description
+k_general-description-placeholder = Introduzca una descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-collection-label = Collection
+k_general-collection-label = Colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-collection-placeholder = Enter a collection
+k_general-collection-placeholder = Introducir una colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-label = Tags (e.g. object type, discipline,...)
+k_general-tags-label = Etiquetas (p. ej. tipo de objeto, disciplina,...)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-placeholder = Add new or existing tag
+k_general-tags-placeholder = Añadir una etiqueta nueva o existente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-general-tags-hint = Separate many tags by pressing comma or enter/return
+k_general-tags-hint = Separa muchos etiquetados presionando la coma o enter/retorno
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-loading-message = Loading profile data...
+k_profile-page-loading-message = Cargando datos del perfil...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-filters-active-tooltip = You have activated filters, modifying the search results
+k_profile-page-filters-active-tooltip = Has activado filtros, lo que modifica los resultados de búsqueda
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-objects = Objects
+k_profile-page-tab-objects = Objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-drafts = Drafts
+k_profile-page-tab-drafts = Borradores
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-tab-collections = Collections
+k_profile-page-tab-collections = Colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-edit-collection-button = Edit collection
+k_profile-compilations-edit-collection-button = Editar colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-remove-objects-button = Remove objects
+k_profile-compilations-remove-objects-button = Eliminar objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-empty-no-match = No collections found matching your filter criteria
+k_profile-compilations-empty-no-match = No se encontraron colecciones que coincidan con sus criterios de filtrado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-empty-none = You do not have any collections and are not participating in any collections by others
+k_profile-compilations-empty-none = No tienes colecciones y no participas en ninguna colección ajena
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-empty-no-match = No objects found matching your filter criteria
+k_profile-entities-empty-no-match = No se encontraron objetos que coincidan con los criterios de filtrado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-empty-none = You have no objects yet
+k_profile-entities-empty-none = Aún no tienes objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-continue-upload-button = Continue upload
+k_profile-entities-continue-upload-button = Continuar con la carga
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-edit-viewer-settings-button = Edit 3D settings
+k_profile-entities-edit-viewer-settings-button = Editar configuración 3D
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-edit-metadata-button = Edit metadata
+k_profile-entities-edit-metadata-button = Editar metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-page-header-edit-button = Edit
+k_profile-page-header-edit-button = Editar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-tab-objects = Objects
+k_profile-public-view-tab-objects = Objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-tab-collections = Collections
+k_profile-public-view-tab-collections = Colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-filters-active = You have activated filters, modifying the search results
+k_profile-public-view-filters-active = Has activado filtros, lo que modifica los resultados de búsqueda
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-objects-empty = No published objects yet
+k_profile-public-view-objects-empty = Aún no hay objetos publicados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-public-view-collections-empty = No published collections yet
+k_profile-public-view-collections-empty = Aún no hay colecciones publicadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-tooltip = View your history.
+k_navbar-history-tooltip = Consulta tu historial.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-view-object-tooltip = View object.
+k_navbar-history-view-object-tooltip = Ver objeto.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-history-view-collection-tooltip = View compilation.
+k_navbar-history-view-collection-tooltip = Ver compilación.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-image-alt = Profile image
+k_navbar-profile-image-alt = Imagen de perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-type-user = User Profile
+k_navbar-profile-type-user = Perfil de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-type-organization = Organizational Profile
+k_navbar-profile-type-organization = Perfil organizacional
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-profile-view-button = View profile
+k_navbar-profile-view-button = Ver perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-other-profiles-heading = Your other profiles
+k_navbar-other-profiles-heading = Tus otros perfiles
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-navbar-create-organization-button = Create organizational profile
+k_navbar-create-organization-button = Crear perfil organizacional
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-title = User administration
+k_admin-page-title = Administración de usuarios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-description = This page allows you to manage users. You can see all users, change their roles and see their objects and collections.
+k_admin-page-description = Esta página le permite gestionar los usuarios. Puede ver todos los usuarios, cambiar sus roles y consultar sus objetos y colecciones.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-search-hint = Use the search below to filter by a users full name, username or mail.
+k_admin-page-search-hint = Utilice la búsqueda a continuación para filtrar por el nombre completo, el nombre de usuario o el correo electrónico de un usuario.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-filter-users-placeholder = Filter users
+k_admin-page-filter-users-placeholder = Filtrar usuarios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-all = All roles
+k_admin-page-role-filter-all = Todos los roles
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-admin = Admin
+k_admin-page-role-filter-admin = Administrador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-user = User
+k_admin-page-role-filter-user = Usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-upload-requested = Upload requested
+k_admin-page-role-filter-upload-requested = Se solicita la carga
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-filter-uploader = Uploader
+k_admin-page-role-filter-uploader = Subidor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-full-name = Full name
+k_admin-page-column-full-name = Nombre completo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-full-name-sort = Sort by full name
+k_admin-page-column-full-name-sort = Ordenar por nombre completo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-username = Username
+k_admin-page-column-username = Nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-username-sort = Sort by username
+k_admin-page-column-username-sort = Ordenar por nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-mail = Mail
+k_admin-page-column-mail = Correo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-mail-sort = Sort by mail
+k_admin-page-column-mail-sort = Ordenar por correo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-role = Role
+k_admin-page-column-role = Papel
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-role-sort = Sort by role
+k_admin-page-column-role-sort = Ordenar por función
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-created-at = Created at
+k_admin-page-column-created-at = Creado el
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-created-at-sort = Sort by created at
+k_admin-page-column-created-at-sort = Ordenar por fecha de creación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-column-actions = Actions
+k_admin-page-column-actions = Acciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-show-details-button = Show details
+k_admin-page-show-details-button = Mostrar detalles
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-user-heading = Showing information about { $name }
+k_admin-page-user-heading = Mostrando información sobre { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-full-name-value = Full name: { $value }
+k_admin-page-full-name-value = Nombre completo: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-username-value = Username: { $value }
+k_admin-page-username-value = Nombre de usuario: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-mail-value = Mail: { $value }
+k_admin-page-mail-value = Correo: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-id-value = ID: { $value }
+k_admin-page-id-value = ID: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-value = Role: { $value }
+k_admin-page-role-value = Papel: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-option-user = User
+k_admin-page-role-option-user = Usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-role-option-uploader = Uploader
+k_admin-page-role-option-uploader = Subidor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-change-role-button = Change user role
+k_admin-page-change-role-button = Cambiar el rol del usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-objects = Objects
+k_admin-page-tab-objects = Objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-collections = Collections
+k_admin-page-tab-collections = Colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-tags = Tags
+k_admin-page-tab-tags = Etiquetas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-persons = Persons
+k_admin-page-tab-persons = Personas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-institutions = Institutions
+k_admin-page-tab-institutions = Instituciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-annotations = Annotations
+k_admin-page-tab-annotations = Anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tab-metadata = Metadata
+k_admin-page-tab-metadata = Metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-objects-count = Showing { $count } objects
+k_admin-page-objects-count = Mostrando { $count } objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-collections-count = Showing { $count } collections
+k_admin-page-collections-count = Mostrando { $count } colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tags-count = Showing { $count } tags
+k_admin-page-tags-count = Mostrando { $count } etiquetas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-persons-count = Showing { $count } persons
+k_admin-page-persons-count = Mostrando { $count } personas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-institutions-count = Showing { $count } institutions
+k_admin-page-institutions-count = Mostrando { $count } instituciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-annotations-count = Showing { $count } annotations
+k_admin-page-annotations-count = Mostrando { $count } anotaciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-metadata-count = Showing { $count } metadata entries
+k_admin-page-metadata-count = Mostrando { $count } entradas de metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-title-value = Title: { $value }
+k_admin-page-title-value = Título: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-type-value = Type: { $value }
+k_admin-page-type-value = Tipo: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-finished-yes = Finished: Yes
+k_admin-page-finished-yes = Terminado: Sí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-finished-no = Finished: No
+k_admin-page-finished-no = Terminado: No
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-online-yes = Online: Yes
+k_admin-page-online-yes = En línea: Sí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-online-no = Online: No
+k_admin-page-online-no = En línea: No
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-description-value = Description: { $value }
+k_admin-page-description-value = Descripción: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-compilation-entity-count = # of objects: { $count }
+k_admin-page-compilation-entity-count = # de objetos: { $count }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-compilation-annotation-count = # of annotations: { $count }
+k_admin-page-compilation-annotation-count = # de anotaciones: { $count }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-tag-value = Value: { $value }
+k_admin-page-tag-value = Valor: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-person-name-value = Name: { $prename } { $name }
+k_admin-page-person-name-value = Nombre: { $prename } { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-name-value = Name: { $value }
+k_admin-page-name-value = Nombre: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-university-value = University: { $value }
+k_admin-page-university-value = Universidad: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-target-object-value = Target object: { $value }
+k_admin-page-target-object-value = Objetivo: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-target-collection-value = Target collection: { $value }
+k_admin-page-target-collection-value = Colección objetivo: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validated-yes = Validated: Yes
+k_admin-page-validated-yes = Validado: Sí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validated-no = Validated: No
+k_admin-page-validated-no = Validado: No
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-ranking-value = Ranking: { $value }
+k_admin-page-ranking-value = Clasificación: { $value }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-heading = Digest
+k_admin-page-digest-heading = Resumen
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-hint = Hint: First objects were uploaded starting from August 2019
+k_admin-page-digest-hint = Pista: Los primeros objetos se subieron a partir de agosto de 2019
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-year-label = Year
+k_admin-page-digest-year-label = Año
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-month-label = Month
+k_admin-page-digest-month-label = Mes
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-only-finished = Only show finished
+k_admin-page-digest-only-finished = Mostrar solo los terminados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-only-offline = Only show offline
+k_admin-page-digest-only-offline = Mostrar solo sin conexión
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-no-creator = No creator info
+k_admin-page-digest-no-creator = Sin información del creador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-digest-empty = No entities
+k_admin-page-digest-empty = Sin entidades
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-title-edit = Edit news item
+k_news-dialog-title-edit = Editar noticia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-title-create = Create news item
+k_news-dialog-title-create = Crear noticia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-title-label = Title
+k_news-dialog-form-title-label = Título
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-title-placeholder = News title
+k_news-dialog-form-title-placeholder = Título de la noticia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-content-label = Content
+k_news-dialog-form-content-label = Contenido
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-content-placeholder = News content (max { $maxLength } characters)
+k_news-dialog-form-content-placeholder = Contenido de la noticia (máx. { $maxLength } caracteres)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-link-label = Link
+k_news-dialog-form-link-label = Enlace
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-label = Image
+k_news-dialog-form-image-label = Imagen
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-placeholder = Image URL or upload a file
+k_news-dialog-form-image-placeholder = URL de la imagen o sube un archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-image-clear-tooltip = Clear image
+k_news-dialog-form-image-clear-tooltip = Imagen nítida
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-date-label = Date
+k_news-dialog-form-date-label = Fecha
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-date-placeholder = News date
+k_news-dialog-form-date-placeholder = Fecha de la noticia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-form-published-label = Published
+k_news-dialog-form-published-label = Publicado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-news-dialog-preview-heading = Live preview
+k_news-dialog-preview-heading = Vista previa en vivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-username-label = Username
+k_auth-dialog-username-label = Nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-password-label = Password
+k_auth-dialog-password-label = Contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-forgot-username-link = Forgot username?
+k_auth-dialog-forgot-username-link = ¿Olvidaste tu nombre de usuario?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-forgot-password-link = Forgot password?
+k_auth-dialog-forgot-password-link = ¿Olvidaste tu contraseña?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-no-account-hint = Don’t have an account?
+k_auth-dialog-no-account-hint = ¿No tienes cuenta?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-or-label = or
+k_auth-dialog-or-label = o
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-username-required = Username is required
+k_auth-dialog-username-required = Se requiere un nombre de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-password-required = Password is required
+k_auth-dialog-password-required = Se requiere contraseña
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-auth-dialog-error-invalid-credentials = Invalid username or password
+k_auth-dialog-error-invalid-credentials = Nombre de usuario o contraseña no válidos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-title = Ownership
+k_manage-ownership-title = Propiedad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-multi-objects-count = { $count } objects
+k_manage-ownership-multi-objects-count = { $count } objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-multi-collections-count = { $count } collections
+k_manage-ownership-multi-collections-count = { $count } colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-warning-heading = Warning
+k_manage-ownership-warning-heading = Advertencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-warning-message = If you transfer the ownership to another profile, you lose all ownership rights like deletion and changing the owner.
+k_manage-ownership-warning-message = Si transfieres la propiedad a otro perfil, pierdes todos los derechos de propiedad, como la eliminación y el cambio de propietario.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-transfer-heading = Transfer ownership to:
+k_manage-ownership-transfer-heading = Traspaso de propiedad a:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-search-label = Search for a profile
+k_manage-ownership-profile-search-label = Buscar un perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profiles-loading = Search for a profile...
+k_manage-ownership-profiles-loading = Buscar un perfil...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-empty = No data available
+k_manage-ownership-empty = No hay datos disponibles
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-image-alt = Profile image
+k_manage-ownership-profile-image-alt = Imagen de perfil
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-open-profile-tooltip = Open profile in a new tab
+k_manage-ownership-open-profile-tooltip = Abrir perfil en una pestaña nueva
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-no-description = No description
+k_manage-ownership-no-description = Sin descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-transfer-button = Transfer
+k_manage-ownership-transfer-button = Transferencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-type-user = User profile
+k_manage-ownership-profile-type-user = Perfil de usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-type-organization = Organization
+k_manage-ownership-profile-type-organization = Organización
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-option-user = { $name } (User profile)
+k_manage-ownership-profile-option-user = { $name } (Perfil de usuario)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-profile-option-organization = { $name } (Organization)
+k_manage-ownership-profile-option-organization = { $name } (Organización)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-manage-ownership-validate-login-message = Validate login before transferring ownership
+k_manage-ownership-validate-login-message = Validar el inicio de sesión antes de transferir la propiedad
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-validate-login-message = Validate login before saving
+k_visibility-and-access-validate-login-message = Validar el inicio de sesión antes de guardar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-admin-page-validate-login-message = Validate login before receiving admin data
+k_admin-page-validate-login-message = Validar el inicio de sesión antes de recibir datos de administrador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-validate-login-delete-message = Validate login before deleting: { $name }
+k_profile-compilations-validate-login-delete-message = Validar inicio de sesión antes de eliminar: { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-compilations-validate-login-delete-many-message = Validate login before deleting.
+k_profile-compilations-validate-login-delete-many-message = Validar el inicio de sesión antes de eliminar.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-validate-login-delete-message = Validate login before deleting { $name }
+k_profile-entities-validate-login-delete-message = Validar el inicio de sesión antes de eliminar { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-profile-entities-validate-login-delete-many-message = Validate login before deleting.
+k_profile-entities-validate-login-delete-many-message = Validar el inicio de sesión antes de eliminar.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-title-edit = Edit collection
+k_create-or-edit-compilation-title-edit = Editar colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-title-create = Create new collection
+k_create-or-edit-compilation-title-create = Crear nueva colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-name-label = Name
+k_create-or-edit-compilation-name-label = Nombre
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-name-placeholder = Collection of ...
+k_create-or-edit-compilation-name-placeholder = Colección de ...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-description-label = Description
+k_create-or-edit-compilation-description-label = Descripción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-or-edit-compilation-description-placeholder = This collection …
+k_create-or-edit-compilation-description-placeholder = Esta colección …
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-title-edit = Edit metadata
+k_create-new-entity-title-edit = Editar metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-title-create = New object
+k_create-new-entity-title-create = Nuevo objeto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-upload = Upload
+k_create-new-entity-step-upload = Subir
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-settings = Settings
+k_create-new-entity-step-settings = Ajustes
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-metadata = Metadata
+k_create-new-entity-step-metadata = Metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-step-visibility = Visibility and access
+k_create-new-entity-step-visibility = Visibilidad y acceso
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-upload = Upload file(s) or folder
+k_create-new-entity-tab-upload = Subir archivo(s) o carpeta
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-external = External server
+k_create-new-entity-tab-external = Servidor externo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-tab-sketchfab = Import from Sketchfab (Beta)
+k_create-new-entity-tab-sketchfab = Importar desde Sketchfab (Beta)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-upload-reset-button = Reset upload
+k_create-new-entity-upload-reset-button = Restablecer carga
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-upload-begin-button = Begin upload
+k_create-new-entity-upload-begin-button = Iniciar carga
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-intro-message = If the model you want to use is already hosted on a different server, and you wish to keep the actual file there, you can set up an external URL here.
+k_create-new-entity-external-intro-message = Si el modelo que deseas utilizar ya está alojado en otro servidor y quieres conservar el archivo real allí, puedes configurar una URL externa aquí.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-unavailable-message = Please note that if the model, for whatever reason, is temporarily or permanently not available at the specified URL, you will not be able to open it in our viewer.
+k_create-new-entity-external-unavailable-message = Tenga en cuenta que, si por cualquier motivo el modelo no está disponible temporal o permanentemente en la URL especificada, no podrá abrirlo en nuestro visor.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-file-types-message = For compatibility reasons, external models are limited to the following file types:
+k_create-new-entity-external-file-types-message = Por razones de compatibilidad, los modelos externos se limitan a los siguientes tipos de archivo:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-url-label = URL
+k_create-new-entity-url-label = URL
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-continue-button = Continue using external file
+k_create-new-entity-external-continue-button = Continuar utilizando archivo externo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-hint = You can find your token on the Sketchfab settings page:
+k_create-new-entity-sketchfab-token-hint = Puedes encontrar tu token en la página de configuración de Sketchfab:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-label = Token
+k_create-new-entity-sketchfab-token-label = Token
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-preview-label = Detail preview
+k_create-new-entity-sketchfab-preview-label = Vista previa de detalle
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-thumbnail-alt = Thumbnail of Sketchfab model
+k_create-new-entity-sketchfab-thumbnail-alt = Miniatura del modelo de Sketchfab
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-heading = Licence
+k_create-new-entity-sketchfab-licence-heading = Licencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-unknown = No equivalent licence in Kompakkt
+k_create-new-entity-sketchfab-licence-unknown = Sin licencia equivalente en Kompakkt
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-licence-missing = No licence provided
+k_create-new-entity-sketchfab-licence-missing = Sin licencia proporcionada
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-heading = Downloadable
+k_create-new-entity-sketchfab-downloadable-heading = Descargable
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-yes = Yes
+k_create-new-entity-sketchfab-downloadable-yes = Sí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-no = No
+k_create-new-entity-sketchfab-downloadable-no = No
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-downloadable-hint = To import this model you have to modify its download settings on Sketchfab, it might take up to 24 hours for the changes to take effect.
+k_create-new-entity-sketchfab-downloadable-hint = Para importar este modelo, debes modificar sus ajustes de descarga en Sketchfab; puede tardar hasta 24 horas en que los cambios surtan efecto.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-preview-empty = Enter a valid Sketchfab model URL and your token.
+k_create-new-entity-sketchfab-preview-empty = Introduzca una URL de modelo de Sketchfab válida y su token.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-import-button = Import selected Sketchfab model
+k_create-new-entity-sketchfab-import-button = Importar el modelo seleccionado de Sketchfab
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-tooltip-show = Click to show errors
+k_create-new-entity-metadata-errors-tooltip-show = Haga clic para mostrar errores
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-count = { $count ->
-    [one] { $count } error detected
-   *[other] { $count } errors detected
-}
+k_create-new-entity-metadata-errors-count = { $count ->
+        [one] { $count } error detectado
+        *[other] { $count } errores detectados
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-errors-tooltip-jump = Click to jump to relevant section
+k_create-new-entity-metadata-errors-tooltip-jump = Haga clic para saltar a la sección correspondiente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-login-required-message = Only available for logged in Kompakkt users.
+k_create-new-entity-login-required-message = Disponible solo para usuarios de Kompakkt con sesión iniciada.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-url-protocol = Source must start with https://
+k_create-new-entity-external-url-protocol = La fuente debe comenzar con https://
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-external-url-extension = File extension is not supported. URL needs clean file extension, e.g.: https://example.com/public/model.glb
+k_create-new-entity-external-url-extension = La extensión del archivo no es compatible. La URL debe tener una extensión de archivo correcta, por ejemplo: https://example.com/public/model.glb
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-required = Token is required
+k_create-new-entity-sketchfab-token-required = Se requiere un token
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-token-length = Token should be 32 hex characters
+k_create-new-entity-sketchfab-token-length = El token debe tener 32 caracteres hexadecimales
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-required = Model URL is required
+k_create-new-entity-sketchfab-url-required = Se requiere la URL del modelo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-protocol = Model URL must start with https://
+k_create-new-entity-sketchfab-url-protocol = La URL del modelo debe comenzar con https://
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-sketchfab-url-pattern = Model URL must be from Sketchfab: https://sketchfab.com/...
+k_create-new-entity-sketchfab-url-pattern = La URL del modelo debe ser de Sketchfab: https://sketchfab.com/...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-plugin-error-kind = Plugin Error
+k_create-new-entity-metadata-plugin-error-kind = Error del plugin
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-metadata-plugin-error-message = Metadata form is modified by a plugin, and the plugin marked current metadata as invalid. Please check all tabs manually.
+k_create-new-entity-metadata-plugin-error-message = El formulario de metadatos ha sido modificado por un complemento, y el complemento ha marcado los metadatos actuales como inválidos. Por favor, revise todas las pestañas manualmente.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-title-upload = Close upload
+k_create-new-entity-confirm-close-title-upload = Carga cerrada
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-title-metadata = Close metadata editor
+k_create-new-entity-confirm-close-title-metadata = Editor de metadatos cerrado
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-message-upload = Do you want to close the upload?
+k_create-new-entity-confirm-close-message-upload = ¿Quieres cerrar la carga?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-create-new-entity-confirm-close-message-metadata = Do you want to close the metadata editor?
+k_create-new-entity-confirm-close-message-metadata = ¿Quieres cerrar el editor de metadatos?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-title = Embed this object
+k_embed-object-dialog-title = Insertar este objeto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-copy-embed-button = Copy
+k_embed-object-dialog-copy-embed-button = Copiar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-embed-object-dialog-copy-link-button = Copy model link
+k_embed-object-dialog-copy-link-button = Copiar enlace del modelo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-info-heading = Collection information
+k_compilation-detail-info-heading = Información de la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-types-message = Contains { $count } objects across the following types:
+k_compilation-detail-types-message = Contiene { $count } objetos en los siguientes tipos:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-image-tooltip = Images
+k_compilation-detail-type-image-tooltip = Imágenes
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-model-tooltip = 3D Models
+k_compilation-detail-type-model-tooltip = Modelos 3D
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-audio-tooltip = Audio files
+k_compilation-detail-type-audio-tooltip = Archivos de audio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-type-video-tooltip = Video files
+k_compilation-detail-type-video-tooltip = Archivos de vídeo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-annotations-label = Total annotations
+k_compilation-detail-annotations-label = Anotaciones totales
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-objects-heading = Collection objects
+k_compilation-detail-objects-heading = Objetos de la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-compilation-detail-objects-label = Objects in this collection:
+k_compilation-detail-objects-label = Objetos de esta colección:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-title = Visibility and access
+k_visibility-and-access-title = Visibilidad y acceso
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-count-objects = { $count } objects
+k_visibility-and-access-count-objects = { $count } objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-count-collections = { $count } collections
+k_visibility-and-access-count-collections = { $count } colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-publish-label = Publish on Kompakkt
+k_visibility-and-access-publish-label = Publicar en Kompakkt
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-download-label = Allow download
+k_visibility-and-access-download-label = Permitir descarga
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-empty-collection-message = This collection is empty and will not be visible to other users until it contains at least one object.
+k_visibility-and-access-empty-collection-message = Esta colección está vacía y no será visible para otros usuarios hasta que contenga al menos un elemento.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-access-heading = User access
+k_visibility-and-access-access-heading = Acceso del usuario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-add-person-placeholder = Add persons
+k_visibility-and-access-add-person-placeholder = Añadir personas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-accounts-loading = Fetching accounts...
+k_visibility-and-access-accounts-loading = Obteniendo cuentas...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-owner = Owner
+k_visibility-and-access-member-role-owner = Propietario
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-mixed = Mixed roles
+k_visibility-and-access-member-role-mixed = Roles mixtos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-editor = Editor
+k_visibility-and-access-member-role-editor = Editor
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-visibility-and-access-member-role-viewer = Viewer
+k_visibility-and-access-member-role-viewer = Espectador
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-reference-object-heading = Reference object
+k_detail-entity-reference-object-heading = Objeto de referencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-dimensions-heading = Dimensions
+k_detail-entity-dimensions-heading = Dimensiones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-location-heading = Location
+k_detail-entity-location-heading = Ubicación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-persons-institutions-heading = Persons and Institutions
+k_detail-entity-persons-institutions-heading = Personas e instituciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-external-identifiers-heading = External identifiers
+k_detail-entity-external-identifiers-heading = Identificadores externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-external-links-heading = External links
+k_detail-entity-external-links-heading = Enlaces externos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-biblio-refs-heading = Bibliographic references
+k_detail-entity-biblio-refs-heading = Referencias bibliográficas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-attached-files-heading = Attached files
+k_detail-entity-attached-files-heading = Archivos adjuntos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-licence-heading = License
+k_detail-entity-licence-heading = Licencia
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-attribution-label = Attributor: { $name }
+k_detail-entity-attribution-label = Atribuidor: { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-related-persons-institutions-heading = Related Persons and Institutions
+k_detail-entity-related-persons-institutions-heading = Personas e instituciones relacionadas
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-heading = Creation
+k_detail-entity-creation-heading = Creación
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-technique-label = Technique
+k_detail-entity-creation-technique-label = Técnica
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-program-label = Program
+k_detail-entity-creation-program-label = Programa
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-equipment-label = Equipment
+k_detail-entity-creation-equipment-label = Equipo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-detail-entity-creation-date-label = Date
+k_detail-entity-creation-date-label = Fecha
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-tooltip-published = Published. Click to unpublish!
+k_actionbar-publish-tooltip-published = Publicado. ¡Haz clic para despublicarlo!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-tooltip-unpublished = Not public. Click to publish!
+k_actionbar-publish-tooltip-unpublished = No público. ¡Haz clic para publicar!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-updating = Updating...
+k_actionbar-publish-button-updating = Actualizando...
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-unpublish = Unpublish
+k_actionbar-publish-button-unpublish = No publicar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-publish-button-publish = Publish!
+k_actionbar-publish-button-publish = ¡Publica!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-switch-button-show-object = Show object
+k_actionbar-switch-button-show-object = Mostrar objeto
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-switch-button-show-collection = Show collection
+k_actionbar-switch-button-show-collection = Mostrar colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-annotate-tooltip-not-allowed = You are not allowed to annotate right now.
+k_actionbar-annotate-tooltip-not-allowed = No tienes permitido anotar en este momento.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-tooltip-entity = Adjust the viewer settings, metadata or visibility of this object.
+k_actionbar-edit-tooltip-entity = Ajuste la configuración del visor, los metadatos o la visibilidad de este objeto.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-tooltip-compilation = Adjust the visibility of this collection.
+k_actionbar-edit-tooltip-compilation = Ajuste la visibilidad de esta colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-remove-objects-tooltip-allowed = Remove objects from collection
+k_actionbar-remove-objects-tooltip-allowed = Eliminar objetos de la colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-remove-objects-tooltip-denied = You do not have permission to remove objects from this collection
+k_actionbar-remove-objects-tooltip-denied = No tienes permiso para eliminar objetos de esta colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-quick-add-tooltip = Use this object in a collection
+k_actionbar-quick-add-tooltip = Utilice este objeto en una colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-tooltip-empty = This object is not used in any collection.
+k_actionbar-used-in-collections-tooltip-empty = Este objeto no se utiliza en ninguna colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-tooltip-explore = Explore collections containing this object.
+k_actionbar-used-in-collections-tooltip-explore = Explore las colecciones que contienen este objeto.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-tooltip-unavailable = Download not available
+k_actionbar-download-tooltip-unavailable = Descarga no disponible
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-model-button = Download model
+k_actionbar-download-model-button = Descargar modelo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-download-metadata-button = Download metadata
+k_actionbar-download-metadata-button = Descargar metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-embed-model-button = Embed model
+k_actionbar-embed-model-button = Modelo embebido
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-embed-collection-button = Embed collection
+k_actionbar-embed-collection-button = Insertar colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-cite-tooltip-coming-soon = Coming soon
+k_actionbar-cite-tooltip-coming-soon = Próximamente
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-cite-button = Cite
+k_actionbar-cite-button = Citar
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-view-tooltip = View collection
+k_actionbar-used-in-collections-view-tooltip = Ver colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-annotated-recently-tooltip = The current object has been recently annotated in this collection
+k_actionbar-used-in-collections-annotated-recently-tooltip = El objeto actual ha sido anotado recientemente en esta colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-used-in-collections-annotated-tooltip = The current object is annotated in this collection
+k_actionbar-used-in-collections-annotated-tooltip = El objeto actual está anotado en esta colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-menu-viewer-settings-button = Edit 3D settings
+k_actionbar-edit-menu-viewer-settings-button = Editar configuración 3D
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-edit-menu-metadata-button = Edit metadata
+k_actionbar-edit-menu-metadata-button = Editar metadatos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-info-object-count = { $count } objects
+k_actionbar-info-object-count = { $count } objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-actionbar-info-creator-label = Creator: { $name }
+k_actionbar-info-creator-label = Creador: { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-added-new = { $count ->
-    [one] { $count } object added to new collection { $name }
-   *[other] { $count } objects added to new collection { $name }
-}
+k_add-to-compilation-changelog-added-new = { $count ->
+        [one] Objeto { $count } añadido a la nueva colección { $name }
+        *[other] { $count } objetos añadidos a la nueva colección { $name }
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-added = { $count ->
-    [one] { $count } object added to { $name }
-   *[other] { $count } objects added to { $name }
-}
+k_add-to-compilation-changelog-added = { $count ->
+        [one] Objeto { $count } añadido a { $name }
+        *[other] { $count } objetos añadidos a { $name }
+    }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-changelog-no-changes = No changes made to { $name }
+k_add-to-compilation-changelog-no-changes = No se realizaron cambios en { $name }
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-heading = Your collections
+k_add-to-compilation-collections-heading = Tus colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-search-placeholder = Search for collections
+k_add-to-compilation-search-placeholder = Buscar colecciones
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-empty = You don't have any collections yet.
+k_add-to-compilation-collections-empty = Aún no tienes ninguna colección.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-collections-no-match = No collections found.
+k_add-to-compilation-collections-no-match = No se encontraron colecciones.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-new-collection-button = New collection
+k_add-to-compilation-new-collection-button = Nueva colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-all-in-collection = All selected objects are already in this collection
+k_add-to-compilation-tooltip-all-in-collection = Todos los objetos seleccionados ya están en esta colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-some-in-collection = Some selected objects are already in this collection. Selecting this will add the remaining objects
+k_add-to-compilation-tooltip-some-in-collection = Algunos objetos seleccionados ya están en esta colección. Al seleccionar esto, se añadirán los objetos restantes.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-none-in-collection = No selected objects are in this collection. Selecting this will add all selected objects
+k_add-to-compilation-tooltip-none-in-collection = No hay objetos seleccionados en esta colección. Al seleccionar esto, se añadirán todos los objetos seleccionados.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-no-objects-selected = No objects selected
+k_add-to-compilation-tooltip-no-objects-selected = No se han seleccionado objetos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-object-in-collection = This object is already in this collection
+k_add-to-compilation-tooltip-object-in-collection = Este objeto ya está en esta colección
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-add-to-compilation-tooltip-object-not-in-collection = This object is not in this collection. Selecting this will add it
+k_add-to-compilation-tooltip-object-not-in-collection = Este objeto no está en esta colección. Seleccionarlo lo añadirá
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-directories-hint = Note: your browser does not support uploading directories
+k_upload-compatibility-directories-hint = Nota: su navegador no admite la carga de directorios
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-technologies-hint = Kompakkt (and the content you want to upload) works best on the latest web technologies
+k_upload-compatibility-technologies-hint = Kompakkt (y el contenido que quieras subir) funciona mejor con las últimas tecnologías web
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-compatibility-browser-hint = Please consider switching to a different browser!
+k_upload-compatibility-browser-hint = ¡Por favor, considere cambiar a otro navegador!
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-recommended-types-heading = Recommended file types
+k_upload-hints-recommended-types-heading = Tipos de archivos recomendados
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-also-supported-label = Also supported:
+k_upload-hints-also-supported-label = También compatible:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-file-too-large-hint = Is your file too large?
+k_upload-hints-file-too-large-hint = ¿Es demasiado grande tu archivo?
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-hints-guide-link = Visit our guide on optimizing models
+k_upload-hints-guide-link = Consulte nuestra guía sobre la optimización de modelos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-objects-label = 3D objects
+k_upload-format-objects-label = Objetos 3D
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-splat-tooltip = 3D Gaussian Splatting
+k_upload-format-splat-tooltip = 3D Gaussian Splatting
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-splat-label = 3DGS
+k_upload-format-splat-label = 3DGS
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-cloud-label = Pointcloud
+k_upload-format-cloud-label = Nube de puntos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-images-label = Images
+k_upload-format-images-label = Imágenes
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-audio-label = Audio
+k_upload-format-audio-label = Audio
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-format-video-label = Video
+k_upload-format-video-label = Video
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-limit-max-file-size-label = Maximum file size:
+k_upload-limit-max-file-size-label = Tamaño máximo del archivo:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-limit-per-file-label = { $size } GB per file
+k_upload-limit-per-file-label = { $size } GB por archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-heading = Queued files
+k_upload-queue-heading = Archivos en cola
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-cloud = Your point cloud is being calculated to an optimized octree.
+k_upload-queue-processing-cloud = Tu nube de puntos se está calculando en un octree optimizado.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-model = Your meshes are being compressed to a web-optimized format.
+k_upload-queue-processing-model = Tus mallas se están comprimiendo a un formato optimizado para la web.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-queue-processing-generic = Your media is being processed.
+k_upload-queue-processing-generic = Su contenido está en proceso.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-filesize-heading = Maximum file size exceeded
+k_upload-errors-filesize-heading = Se ha excedido el tamaño máximo del archivo
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-filesize-message = Some files exceed the maximum allowed file size.
+k_upload-errors-filesize-message = Algunos archivos superan el tamaño máximo permitido.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-guide-hint = To prevent this:
+k_upload-errors-guide-hint = Para evitar esto:
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-guide-message = If the steps outlined in our guide are not a viable option, please contact us directly.
+k_upload-errors-guide-message = Si los pasos detallados en nuestra guía no son una opción viable, póngase en contacto con nosotros directamente.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-errors-unknown-message = Some files caused an unknown error.
+k_upload-errors-unknown-message = Algunos archivos provocaron un error desconocido.
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-file-input-heading = Upload file(s) or folder
+k_upload-file-input-heading = Subir archivo(s) o carpeta
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-dropzone-hint = Drag and drop file(s) or folder here
+k_upload-dropzone-hint = Arrastra y suelta archivo(s) o carpeta aquí
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-dropzone-or-label = or
+k_upload-dropzone-or-label = o
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-files-tooltip = Select one or multiple files
+k_upload-select-files-tooltip = Seleccione uno o varios archivos
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-files-button = Select file(s)
+k_upload-select-files-button = Seleccionar archivo(s)
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-folder-tooltip = If your 3D object includes folders, choose this option
+k_upload-select-folder-tooltip = Si tu objeto 3D incluye carpetas, elige esta opción
 
-### UNTRANSLATED 2026-11-13T16:35:18.428281Z
-upload-select-folder-button = Select folder
+k_upload-select-folder-button = Seleccionar carpeta
