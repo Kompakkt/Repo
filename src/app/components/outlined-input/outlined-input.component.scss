@@ -54,6 +54,8 @@
 
   textarea {
     height: auto;
+    resize: vertical;
+    min-height: 2em;
   }
 
   mat-icon {
