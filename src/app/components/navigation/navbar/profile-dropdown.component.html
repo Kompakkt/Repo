@@ -1,0 +1,86 @@
+@if (account.isAuthenticated()) {
+  @if (account.user(); as user) {
+    <div class="pill profile-dropdown-button" [matMenuTriggerFor]="profileDropdown">
+      <span>{{ account.currentProfile()?.displayName }}</span>
+
+      @if (currentProfileImageUrl(); as imageUrl) {
+        <img
+          class="account-image account-image-small"
+          [src]="imageUrl"
+          [alt]="'k_navbar-profile-image-alt' | fluent"
+        />
+      }
+    </div>
+  }
+}
+
+<mat-menu #profileDropdown="matMenu" class="profile-dropdown">
+  @for (profile of [account.currentProfile()]; track profile?._id) {
+    @if (profile) {
+      <div class="account-preview">
+        @if (currentProfileImageUrl(); as imgUrl) {
+          <img class="account-image" [src]="imgUrl" [alt]="'k_navbar-profile-image-alt' | fluent" />
+        }
+
+        <div class="account-info">
+          <span class="account-name">{{ profile.displayName }}</span>
+          @if (profile._id === account.userProfile()?._id) {
+            <span class="account-type">{{ 'k_navbar-profile-type-user' | fluent }}</span>
+          } @else {
+            <span class="account-type">{{ 'k_navbar-profile-type-organization' | fluent }}</span>
+          }
+        </div>
+
+        <button
+          mat-flat-button
+          color="primary"
+          routerLink="/profile/{{ profile.type }}/{{ profile._id }}"
+        >
+          {{ 'k_navbar-profile-view-button' | fluent }}
+        </button>
+      </div>
+    }
+  }
+
+  @if (otherProfiles().length > 0) {
+    <p style="text-align: center; margin: 0">
+      <b>{{ 'k_navbar-other-profiles-heading' | fluent }}</b>
+    </p>
+
+    @for (profile of otherProfiles(); track profile._id) {
+      <button
+        mat-menu-item
+        class="menu-organization"
+        (click)="$event.stopPropagation(); switchProfile(profile)"
+      >
+        @if (profile.imageUrl; as imgUrl) {
+          <img matMenuItemIcon class="account-image menu-avatar" [src]="imgUrl" alt="" />
+        } @else {
+          <mat-icon color="primary">{{
+            profile._id === account.userProfile()?._id ? 'account_circle' : 'apartment'
+          }}</mat-icon>
+        }
+        <span>{{ profile.displayName }}</span>
+      </button>
+    }
+  }
+
+  @if (account.flags().testingCanManageOrganizations) {
+    <button mat-menu-item class="menu-create-organization" (click)="editProfile()">
+      <mat-icon color="primary">add</mat-icon>
+      <span>{{ 'k_navbar-create-organization-button' | fluent }}</span>
+    </button>
+  }
+
+  @if (account.roles().isAdmin) {
+    <button mat-menu-item routerLink="/admin">
+      <mat-icon>admin_panel_settings</mat-icon>
+      <span>{{ 'k_admin-heading' | fluent }}</span>
+    </button>
+  }
+
+  <button mat-menu-item (click)="logout()" color="warn">
+    <mat-icon>logout</mat-icon>
+    <span>{{ 'k_button-logout' | fluent }}</span>
+  </button>
+</mat-menu>

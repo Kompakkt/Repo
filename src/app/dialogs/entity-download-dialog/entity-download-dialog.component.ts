@@ -60,9 +60,9 @@ export class EntityDownloadDialogComponent {
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, 1, 1);
     const color = ctx.getImageData(0, 0, 1, 1).data;
-    const r = Math.round(color[0] * (progress / 100) + 255 * (1 - progress / 100));
-    const g = Math.round(color[1] * (progress / 100) + 255 * (1 - progress / 100));
-    const b = Math.round(color[2] * (progress / 100) + 255 * (1 - progress / 100));
+    const r = Math.round((color.at(0) ?? 0) * (progress / 100) + 255 * (1 - progress / 100));
+    const g = Math.round((color.at(1) ?? 0) * (progress / 100) + 255 * (1 - progress / 100));
+    const b = Math.round((color.at(2) ?? 0) * (progress / 100) + 255 * (1 - progress / 100));
 
     // Cleanup
     canvas.remove();

@@ -6,6 +6,7 @@ import {
   delayWhen,
   filter,
   map,
+  scan,
   shareReplay,
   switchMap,
 } from 'rxjs/operators';
@@ -41,7 +42,16 @@ export class AccountService {
   #userdata$ = new Subject<IUserDataWithoutData | undefined>();
 
   updateTrigger$ = new BehaviorSubject<'all' | Collection | 'profile'>('all');
-  updateTrigger = toSignal(this.updateTrigger$, { initialValue: 'all' });
+  // seq makes every .next() notify signal consumers, even for repeated values
+  updateTrigger = toSignal(
+    this.updateTrigger$.pipe(
+      scan(
+        (state, value) => ({ value, seq: state.seq + 1 }),
+        { value: 'all' as 'all' | Collection | 'profile', seq: 0 },
+      ),
+    ),
+    { initialValue: { value: 'all' as 'all' | Collection | 'profile', seq: 0 } },
+  );
 
   constructor() {
     this.restoreSelectedProfile();

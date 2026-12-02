@@ -82,6 +82,9 @@ export class HomeComponent implements AfterViewInit {
     const newsItems = this.#newsItemsResource.hasValue() ? this.#newsItemsResource.value() : [];
     return showUnpublished ? newsItems : newsItems.filter(n => n.published);
   });
+  hasNewsItems = computed(
+    () => this.#newsItemsResource.hasValue() && this.#newsItemsResource.value().length > 0,
+  );
 
   #settingsLoadedEvent = toSignal(
     this.#eventsService.windowMessages$.pipe(filter(event => event.data.type === 'settingsLoaded')),

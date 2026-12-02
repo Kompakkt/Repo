@@ -87,7 +87,8 @@ export class DetailPageComponent implements OnDestroy {
 
   isLoading = computed(() => this.#elementResource.isLoading());
   _updateTrigger = effect(() => {
-    const trigger = this.#account.updateTrigger();
+    const { value: trigger, seq } = this.#account.updateTrigger();
+    if (seq === 0) return;
     if (trigger === 'all' || trigger === Collection.entity || trigger === Collection.compilation) {
       this.#elementResource.reload();
     }

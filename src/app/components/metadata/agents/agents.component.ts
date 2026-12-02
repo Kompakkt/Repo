@@ -8,6 +8,8 @@ import {
   model,
   inject,
   effect,
+  resource,
+  debounced,
   PipeTransform,
   Pipe,
 } from '@angular/core';
@@ -30,12 +32,16 @@ import {
   IContact,
   IInstitutionResolved,
   IPersonResolved,
+  IPublicProfile,
   isAddress,
   isContact,
   isInstitution,
   isPerson,
+  ProfileReference,
+  ProfileType,
 } from '@kompakkt/common';
 import { CacheManagerService } from 'src/app/services/cache-manager.service';
+import { PublicProfileCacheService } from 'src/app/services/public-profile-cache.service';
 import { isAgentInEntity, IsAgentInEntityPipe } from './is-agent-in-entity.pipe';
 import { IsAgentSelfPipe } from './is-agent-self.pipe';
 import { OutlinedInputComponent } from '../../outlined-input/outlined-input.component';
@@ -87,6 +93,7 @@ type PersonModel = WrappedModel<{
   prename: string;
   mail: string;
   phoneNumber: string;
+  profile: ProfileReference | null;
 }> & { __kind: 'person' };
 const emptyPersonModel = (): PersonModel =>
   createWrappedModel(
@@ -95,6 +102,7 @@ const emptyPersonModel = (): PersonModel =>
       surname: '',
       mail: '',
       phoneNumber: '',
+      profile: null,
     },
     'person',
   ) as PersonModel;
@@ -108,6 +116,7 @@ type InstitutionModel = WrappedModel<{
   street: string;
   number: string;
   building: string;
+  profile: ProfileReference | null;
 }> & { __kind: 'institution' };
 const emptyInstitutionModel = () =>
   createWrappedModel(
@@ -120,6 +129,7 @@ const emptyInstitutionModel = () =>
       street: '',
       number: '',
       building: '',
+      profile: null,
     },
     'institution',
   ) as InstitutionModel;
@@ -159,6 +169,7 @@ export class AgentsComponent implements OnInit {
   account = inject(AccountService);
   backend = inject(BackendService);
   cache = inject(CacheManagerService);
+  #profileCache = inject(PublicProfileCacheService);
 
   entity = model.required<AnyEntity>();
   entityId = computed(() => this.entity()._id);
@@ -426,6 +437,90 @@ export class AgentsComponent implements OnInit {
 
   selectedTabIndex = model<number>(0);
 
+  profileSearchModel = model('');
+  profileSearchForm = form(this.profileSearchModel, path => {
+    disabled(path, {
+      when: () =>
+        this.isPrefilled() && !this.currentAgentForm().value().__editing.includes('profile'),
+    });
+  });
+  debouncedProfileSearch = debounced(this.profileSearchForm().value, 300);
+  #profileSearchType = computed(() =>
+    this.selectedKind() === 'institution' ? ProfileType.organization : ProfileType.user,
+  );
+  #profileSearchResource = resource({
+    params: () => ({
+      query: this.debouncedProfileSearch.value().trim(),
+      type: this.#profileSearchType(),
+    }),
+    loader: ({ params }) => this.backend.searchProfiles(params.query, params.type),
+  });
+  selectedProfile = signal<IPublicProfile | null>(null);
+  ownProfileIds = computed(() => new Set(this.account.profiles().map(p => p._id)));
+
+  profileOptions = computed(() => {
+    const results = this.#profileSearchResource.hasValue()
+      ? this.#profileSearchResource.value()
+      : [];
+    const query = this.debouncedProfileSearch.value().trim().toLowerCase();
+    const data = this.currentAgentForm().value();
+    const agentName = (data.__kind === 'person' ? `${data.prename} ${data.surname}` : data.name)
+      .trim()
+      .toLowerCase();
+
+    const ownProfiles = this.account.profiles().filter(p => p.type === this.#profileSearchType());
+    const ownIds = new Set(ownProfiles.map(p => p._id));
+    const matchesQuery = (profile: IPublicProfile) =>
+      !query || (profile.displayName ?? '').toLowerCase().includes(query);
+    const isCloseMatch = (profile: IPublicProfile) => {
+      if (!agentName) return false;
+      const name = (profile.displayName ?? '').toLowerCase();
+      return name.includes(agentName) || agentName.includes(name);
+    };
+
+    const ownMatches = ownProfiles.filter(matchesQuery);
+    const otherMatches = results.filter(
+      profile => !ownIds.has(profile._id) && matchesQuery(profile),
+    );
+
+    const options: IPublicProfile[] = [];
+    const push = (profile: IPublicProfile) => {
+      if (options.some(option => option._id === profile._id)) return;
+      options.push(profile);
+    };
+    for (const profile of otherMatches) {
+      if (isCloseMatch(profile)) push(profile);
+    }
+    for (const profile of ownMatches) push(profile);
+    for (const profile of otherMatches) {
+      if (!isCloseMatch(profile)) push(profile);
+    }
+    return options;
+  });
+
+  _profileLinkSyncRef = effect(() => {
+    const text = this.profileSearchForm().value().trim().toLowerCase();
+    const selected = this.selectedProfile();
+    if (!selected) return;
+    if (text === (selected.displayName ?? '').trim().toLowerCase()) return;
+    this.currentAgentForm().value.update(v => ({ ...v, profile: null }));
+    this.selectedProfile.set(null);
+  });
+
+  public selectProfile(event: MatAutocompleteSelectedEvent) {
+    const profile = event.option.value as IPublicProfile;
+    this.currentAgentForm().value.update(v => ({
+      ...v,
+      profile: { profileId: profile._id, type: profile.type },
+    }));
+    this.selectedProfile.set(profile);
+    this.profileSearchForm().value.set(profile.displayName ?? '');
+  }
+
+  public isProfileLinked(): boolean {
+    return !!this.selectedProfile() || !!this.currentAgentForm().value().profile;
+  }
+
   roleModel = model<RoleEntry[]>([...DEFAULT_ROLES, emptyRoleEntry()]);
   roleForm = form(this.roleModel, path => {
     validate(path, ctx => {
@@ -452,13 +547,13 @@ export class AgentsComponent implements OnInit {
   #getAddress(): IAddress | undefined {
     const data = this.currentAgentForm().value();
     if (data.__kind !== 'institution') return undefined;
-    return { ...emptyAddress(), ...data };
+    return { ...emptyAddress(), ...withoutProps(data, 'profile') };
   }
 
   #getContactRef(): IContact | undefined {
     const data = this.currentAgentForm().value();
     if (data.__kind !== 'person') return undefined;
-    return { ...emptyContactRef(), ...data };
+    return { ...emptyContactRef(), ...withoutProps(data, 'profile') };
   }
 
   public updateCustomRole(role: RoleEntry, value: string) {
@@ -524,6 +619,7 @@ export class AgentsComponent implements OnInit {
             surname: agent.name,
             mail: mostRecentContactRef.mail,
             phoneNumber: mostRecentContactRef.phonenumber,
+            profile: agent.profile ?? null,
             __prefilled: true,
           };
         }
@@ -540,12 +636,25 @@ export class AgentsComponent implements OnInit {
             street: mostRecentAdress.street,
             number: mostRecentAdress.number,
             building: mostRecentAdress.building,
+            profile: agent.profile ?? null,
             __prefilled: true,
           };
         }
       }
       return { ...v };
     });
+
+    const profileRef = agent.profile;
+    if (profileRef) {
+      void this.#profileCache.get(profileRef.profileId).then(profile => {
+        if (!profile) return;
+        this.selectedProfile.set(profile);
+        this.profileSearchForm().value.set(profile.displayName ?? '');
+      });
+    } else {
+      this.selectedProfile.set(null);
+      this.profileSearchForm().value.set('');
+    }
 
     if (clearRoles) {
       this.clearRoleSelection();
@@ -568,6 +677,7 @@ export class AgentsComponent implements OnInit {
         prename: data.prename,
         name: data.surname,
       };
+      personInstance.profile = data.profile ?? null;
       personInstance.contact_references[entityId] = contactRef;
       personInstance.roles[entityId] = roles;
       this.agentsForm().value.update(arr => [...arr, personInstance]);
@@ -578,6 +688,7 @@ export class AgentsComponent implements OnInit {
         ...emptyInstitution(),
         name: data.name,
       };
+      institutionInstance.profile = data.profile ?? null;
       institutionInstance.addresses[entityId] = address;
       institutionInstance.roles[entityId] = roles;
       this.agentsForm().value.update(arr => [...arr, institutionInstance]);
@@ -642,6 +753,7 @@ export class AgentsComponent implements OnInit {
         }
         person.contact_references[entityId] = contactRef;
         const newPerson: IPersonResolved = { ...emptyPerson(), ...person };
+        newPerson.profile = data.profile ?? null;
         newPerson.roles[entityId] = this.#getCurrentRoleSelection();
         persons[index] = newPerson;
         return persons;
@@ -677,6 +789,7 @@ export class AgentsComponent implements OnInit {
         institution.university = data.__kind === 'institution' ? data.university : '';
 
         const newInstitution: IInstitutionResolved = { ...emptyInstitution(), ...institution };
+        newInstitution.profile = data.profile ?? null;
         newInstitution.roles[entityId] = this.#getCurrentRoleSelection();
         institutions[index] = newInstitution;
         return institutions;
@@ -719,6 +832,8 @@ export class AgentsComponent implements OnInit {
     this.currentAgentForm().value.set(
       this.selectedTabIndex() === 0 ? emptyPersonModel() : emptyInstitutionModel(),
     );
+    this.selectedProfile.set(null);
+    this.profileSearchForm().value.set('');
     this.clearRoleSelection();
   }
 

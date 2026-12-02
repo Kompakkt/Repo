@@ -5,7 +5,6 @@ import { MatMenuModule } from '@angular/material/menu';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatTooltipModule } from '@angular/material/tooltip';
 import { Router, RouterLink, RouterLinkActive } from '@angular/router';
-import { firstValueFrom } from 'rxjs';
 import { CustomBrandingPlugin } from '@kompakkt/plugins/custom-branding';
 import { IsCompilationPipe } from 'src/app/pipes/is-compilation.pipe';
 import { IsEntityPipe } from 'src/app/pipes/is-entity.pipe';
@@ -15,26 +14,16 @@ import {
   ICompilation,
   IEntity,
   ProfileMemberRole,
-  ProfileType,
   isCompilation,
   isEntity,
-  IPublicProfile,
 } from '@kompakkt/common';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { SidenavListComponent } from '../sidenav-list/sidenav-list.component';
 import { MatDividerModule } from '@angular/material/divider';
-import { getServerUrl } from 'src/app/util/get-server-url';
 import { AccountService } from 'src/app/services/account.service';
 import { DialogHelperService } from 'src/app/services/dialog-helper.service';
 import { SelectHistoryService } from 'src/app/services/select-history.service';
-
-const constructProfileImageUrl = (
-  profile: IPublicProfile | null | undefined,
-): string | undefined => {
-  const imageUrl = profile?.imageUrl;
-  if (!imageUrl) return undefined;
-  return imageUrl.startsWith('data:') ? imageUrl : getServerUrl(imageUrl);
-};
+import { ProfileDropdownComponent } from './profile-dropdown.component';
 
 @Component({
   selector: 'app-navbar',
@@ -53,6 +42,7 @@ const constructProfileImageUrl = (
     IsEntityPipe,
     IsCompilationPipe,
     TruncatePipe,
+    ProfileDropdownComponent,
   ],
 })
 export class NavbarComponent {
@@ -74,16 +64,6 @@ export class NavbarComponent {
     return settings?.base64Assets?.headerLogo;
   });
 
-  otherProfiles = computed(() =>
-    this.account
-      .profiles()
-      .filter(profile => profile._id !== this.account.currentProfile()?._id)
-      .map(profile => ({
-        ...profile,
-        imageUrl: constructProfileImageUrl(profile),
-      })),
-  );
-
   canCreateInCurrentProfile = computed(() => {
     const profile = this.account.currentProfile();
     if (!profile) return false;
@@ -93,11 +73,6 @@ export class NavbarComponent {
     const membership = profile.members?.find(member => member.userId === userId);
     return !!membership && membership.role !== ProfileMemberRole.viewer;
   });
-
-  currentProfileImageUrl = computed(
-    () =>
-      constructProfileImageUrl(this.account.currentProfile()) ?? '/assets/kompakkt-logo-cube.svg',
-  );
 
   public navigate(element: IEntity | ICompilation) {
     return this.#router.navigateByUrl(
@@ -109,15 +84,6 @@ export class NavbarComponent {
     return this.#dialogHelper.editEntity(entity);
   }
 
-  public logout() {
-    void this.account.logout().then(() => this.#router.navigate(['/']));
-  }
-
-  #sidenavService = inject(SidenavService);
-  async onToggleSidenav() {
-    await this.#sidenavService.openWithResult(SidenavListComponent);
-  }
-
   public openLoginDialog() {
     this.#dialogHelper.openLoginDialog();
   }
@@ -126,16 +92,8 @@ export class NavbarComponent {
     this.#dialogHelper.openRegisterDialog();
   }
 
-  public editProfile(profile?: IPublicProfile) {
-    const isCreate = !profile;
-    void firstValueFrom(
-      this.#dialogHelper
-        .editProfile(profile ? profile : { type: ProfileType.organization })
-        .afterClosed(),
-    ).then(createdProfile => {
-      if (!isCreate || !createdProfile) return;
-      this.account.switchToProfile(createdProfile);
-      void this.#router.navigateByUrl(`/profile/${createdProfile.type}/${createdProfile._id}`);
-    });
+  #sidenavService = inject(SidenavService);
+  async onToggleSidenav() {
+    await this.#sidenavService.openWithResult(SidenavListComponent);
   }
 }

@@ -3,7 +3,7 @@
 @if (digitalEntity(); as digitalEntity) {
   <div class="block">
     <h2>{{ digitalEntity.title }}</h2>
-    <p>{{ digitalEntity.description }}</p>
+    <p class="description">{{ digitalEntity.description }}</p>
     @if (hasTags()) {
       <div class="chip-row">
         <mat-icon class="material-symbols-filled">sell</mat-icon>

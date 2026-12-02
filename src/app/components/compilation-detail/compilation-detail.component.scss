@@ -82,3 +82,9 @@ div.collection-objects-list {
     }
   }
 }
+
+p.description {
+  white-space: pre-wrap;
+  max-height: 200px;
+  overflow-y: scroll;
+}

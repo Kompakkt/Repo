@@ -60,7 +60,13 @@ export class ProfilePageEditComponent {
 
   isOrganization = signal(this.data?.type === ProfileType.organization);
 
-  model = model({ displayName: '', location: '', imageUrl: '', description: '', website: '' });
+  model = model({
+    displayName: this.data?.displayName ?? '',
+    location: this.data?.location ?? '',
+    imageUrl: this.data?.imageUrl ?? '',
+    description: this.data?.description ?? '',
+    website: this.data?.socials?.website ?? '',
+  });
 
   form = form(this.model, path => {
     required(path.displayName, { message: 'Display name is required' });
@@ -192,7 +198,7 @@ export class ProfilePageEditComponent {
 
   async save() {
     let updatedProfile: IPublicProfile | undefined = undefined;
-    const success = submit(this.form, async form => {
+    const success = await submit(this.form, async form => {
       const existing = this.data;
       const data = form().value();
       const payload = {
@@ -223,7 +229,6 @@ export class ProfilePageEditComponent {
       return undefined;
     });
     if (!success) return;
-    this.#account.updateTrigger$.next('profile');
     this.dialogRef.close(updatedProfile);
   }
 

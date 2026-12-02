@@ -148,3 +148,18 @@ modules.xml
 .eslintcache
 
 src/app/custom-plugins.ts
+
+# Reduce LLM artifacts
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
+.beads
+.cursor
+.claude
+.codex
+.agents
+AGENTS.md
+CLAUDE.md
+docs

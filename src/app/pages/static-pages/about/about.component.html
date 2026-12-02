@@ -52,7 +52,7 @@
 
   @for (team of teams; track team.name) {
     <div class="grid-row-content">
-      <img class="team-logo" src="{{ team.logoUrl }}" alt="{{ team.name }}" height="36" />
+      <img class="team-logo" [src]="team.logoUrl" [alt]="team.name" height="36" />
       <div class="list">
         <h3>Project coordinaton:</h3>
         @for (person of team.projectCoordinators; track person.name) {

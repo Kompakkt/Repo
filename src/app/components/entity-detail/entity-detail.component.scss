@@ -54,4 +54,13 @@
   display: flex;
   gap: 0.5rem;
   align-items: center;
+  > mat-icon {
+    min-width: 1em;
+  }
+}
+
+p.description {
+  white-space: pre-wrap;
+  max-height: 200px;
+  overflow-y: scroll;
 }

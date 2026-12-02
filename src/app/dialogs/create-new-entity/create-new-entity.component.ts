@@ -791,6 +791,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
   // mark steps as interacted with on selection
   stepInteraction(event: StepperSelectionEvent) {
     event.selectedStep.interacted = true;
+    this.selectedStep.set(event.selectedStep);
   }
 
   async closeWindow() {

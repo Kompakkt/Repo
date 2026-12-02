@@ -111,16 +111,17 @@ export class CreationComponent {
   onDateInput(event: Event): void {
     const value = (event.target as HTMLInputElement).value;
     const parts = value.split(/\s*[–-]\s*/).map(s => s.trim());
-    if (parts.length !== 2) return;
+    const startDate = parts.at(0);
+    const endDate = parts.at(1);
+    if (!startDate || !endDate) return;
 
-    const start = this.parseDate(parts[0]);
-    const end = this.parseDate(parts[1]);
+    const start = this.parseDate(startDate);
+    const end = this.parseDate(endDate);
 
-    if (start && end) {
-      this.creationForm.start().value.set(start);
-      this.creationForm.end().value.set(end);
-      this.dateRangeForm().value.set(value);
-    }
+    if (!start || !end) return;
+    this.creationForm.start().value.set(start);
+    this.creationForm.end().value.set(end);
+    this.dateRangeForm().value.set(value);
   }
 
   private parseDate(str: string): Date | null {

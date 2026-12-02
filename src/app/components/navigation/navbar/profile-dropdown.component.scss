@@ -1,0 +1,62 @@
+@keyframes accountPreviewFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+img.account-image {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center center;
+
+  &-small {
+    width: 36px;
+    height: 36px;
+  }
+
+  &.menu-avatar {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-right: var(--mat-menu-item-spacing, 12px);
+  }
+}
+
+.account-preview {
+  padding: 16px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transform-origin: center center;
+  animation: accountPreviewFadeIn 200ms ease-out;
+
+  div.account-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    span.account-type {
+      color: gray;
+      font-size: 12px !important;
+      margin-top: -4px;
+    }
+  }
+}
+
+div.profile-dropdown-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding-left: 8px;
+  font-weight: 500;
+}

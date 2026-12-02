@@ -69,9 +69,9 @@ const findTranslationsMatchingInDefault = (locale: string) => {
   if (defaultLocale === locale) return [];
   const bundle = fluentBundles[locale];
   if (!bundle) return [];
-  return [...bundle._messages].filter(m => {
-    const defaultMessage = defaultBundle._messages.get(m[0]);
-    return defaultMessage?.value === m[1]?.value;
+  return [...bundle._messages].filter(([key, message]) => {
+    const defaultMessage = defaultBundle._messages.get(key);
+    return defaultMessage?.value === message.value;
   });
 };
 
@@ -80,8 +80,8 @@ const findKeysNotMatchingDefault = (locale: string) => {
   const bundle = fluentBundles[locale];
   if (!bundle) return [];
   return {
-    missingInDefault: [...bundle._messages].filter(m => !defaultBundle._messages.has(m[0])),
-    missingInLocale: [...defaultBundle._messages].filter(m => !bundle._messages.has(m[0])),
+    missingInDefault: [...bundle._messages].filter(([key]) => !defaultBundle._messages.has(key)),
+    missingInLocale: [...defaultBundle._messages].filter(([key]) => !bundle._messages.has(key)),
   };
 };
 
@@ -109,7 +109,10 @@ for (const [locale, _] of Object.entries(keysPerBundle)) {
     console.log(
       `Keys in ${locale} matching keys in ${defaultLocale}`,
       Object.fromEntries(
-        findTranslationsMatchingInDefault(locale).map(m => [m[0], m[1].value ?? '']),
+        findTranslationsMatchingInDefault(locale).map(([key, message]) => [
+          key,
+          message.value ?? '',
+        ]),
       ),
     );
   }
@@ -130,7 +133,7 @@ const templateContent: Record<string, string> = Object.fromEntries(
 console.timeEnd('Scanning .html and .ts files');
 console.log('Template files with keys:', Object.keys(templateContent).length);
 
-const keyRegex = new RegExp(/['"]k_(\w+[-_]?)+['"]/g);
+const keyRegex = new RegExp(/['"]k_(\w+[-_]?)+['"]/, 'g');
 
 const templateKeys = new Set<string>(
   Object.values(templateContent)

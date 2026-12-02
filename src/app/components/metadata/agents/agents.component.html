@@ -103,6 +103,32 @@
           </button>
         }
       </app-outlined-input>
+
+      <app-outlined-input
+        [formField]="profileSearchForm"
+        [autocomplete]="personProfileAutocomplete"
+        [label]="'k_agents-profile-label' | fluent"
+        icon="search"
+      >
+        @if (isPrefilled()) {
+          <button inputSuffix class="editButton" (click)="onEditAgent('profile')">
+            <mat-icon color="primary">edit</mat-icon>
+          </button>
+        }
+        <mat-autocomplete
+          #personProfileAutocomplete="matAutocomplete"
+          (optionSelected)="selectProfile($event)"
+        >
+          @for (profile of profileOptions(); track profile._id) {
+            <mat-option [value]="profile">
+              @if (ownProfileIds().has(profile._id)) {
+                <small class="text-blue">{{ 'k_agents-autocomplete-you-hint' | fluent }}</small>
+              }
+              {{ profile.displayName }}
+            </mat-option>
+          }
+        </mat-autocomplete>
+      </app-outlined-input>
     }
   </mat-tab>
   <mat-tab [label]="'k_agents-institution-tab' | fluent">
@@ -218,6 +244,32 @@
           }
         </app-outlined-input>
       </div>
+
+      <app-outlined-input
+        [formField]="profileSearchForm"
+        [autocomplete]="institutionProfileAutocomplete"
+        [label]="'k_agents-profile-label' | fluent"
+        icon="search"
+      >
+        @if (isPrefilled()) {
+          <button inputSuffix class="editButton" (click)="onEditAgent('profile')">
+            <mat-icon color="primary">edit</mat-icon>
+          </button>
+        }
+        <mat-autocomplete
+          #institutionProfileAutocomplete="matAutocomplete"
+          (optionSelected)="selectProfile($event)"
+        >
+          @for (profile of profileOptions(); track profile._id) {
+            <mat-option [value]="profile">
+              @if (ownProfileIds().has(profile._id)) {
+                <small class="text-blue">{{ 'k_agents-autocomplete-you-hint' | fluent }}</small>
+              }
+              {{ profile.displayName }}
+            </mat-option>
+          }
+        </mat-autocomplete>
+      </app-outlined-input>
     }
   </mat-tab>
 </mat-tab-group>

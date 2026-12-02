@@ -225,6 +225,7 @@ k_agents-city-label = City
 k_agents-street-label = Street
 k_agents-number-label = Number
 k_agents-building-label = Building
+k_agents-profile-label = Associated profile
 k_agents-autocomplete-you-hint = (you)
 k_agents-autocomplete-already-added-hint = (already added, see below to edit)
 k_agents-role-selection-heading = Assigned role(s)

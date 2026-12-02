@@ -1,6 +1,6 @@
 @if (newsItem().imageUrl) {
   <div class="image-wrapper">
-    <img [src]="newsItem().imageUrl" alt="{{ newsItem().title }}" />
+    <img [src]="newsItem().imageUrl" [alt]="newsItem().title" />
     @if (!newsItem().published && !isPreview()) {
       <span class="unpublished-badge">{{ 'k_news-card-badge-unpublished' | fluent }}</span>
     }

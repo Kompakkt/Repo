@@ -113,14 +113,12 @@ export class AddToCompilationComponent {
 
     // Count how many entities are being added to each compilation
     for (const compilation of selectedCompilations) {
-      const missing = Object.keys(compilation.entities).filter(entityId =>
-        entityIds.includes(entityId),
-      );
-      const count = compilation.isNew ? entityIds.length : missing.length;
+      const missing = entityIds.filter(entityId => !Object.hasOwn(compilation.entities, entityId));
+      const count = missing.length;
       changelog.push({
         compilationName: compilation.name,
         count,
-        changesMade: compilation.isNew ? true : missing.length > 0,
+        changesMade: compilation.isNew || count > 0,
         isNew: !!compilation.isNew,
       });
     }
@@ -134,6 +132,9 @@ export class AddToCompilationComponent {
     const compilationIds = Array.from(selectedCompilations);
     const entityIds = this.dialogData.map(e => e._id);
 
+    // Aggregate before saving: the snapshot must reflect pre-save membership
+    const changelog = this.#aggregateChangeLog();
+
     const result = await this.#backend
       .addToCompilations({
         compilationIds,
@@ -143,8 +144,6 @@ export class AddToCompilationComponent {
         console.error('Failed to add entities to compilations', err);
         return;
       });
-
-    const changelog = this.#aggregateChangeLog();
 
     this.isSaving.set(false);
     if (!result) {

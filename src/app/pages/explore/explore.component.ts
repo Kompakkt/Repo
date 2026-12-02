@@ -299,7 +299,7 @@ export class ExploreComponent implements OnInit {
       this.#backend
         .getPopularExploreSeachTerms(mappedName)
         .then(terms => {
-          this.popularSearches.set(terms.sort((a, b) => a[1] - b[1]).map(t => t[0]));
+          this.popularSearches.set(terms.sort(([_, a], [__, b]) => a - b).map(t => t[0]));
         })
         .catch(() => {});
     });

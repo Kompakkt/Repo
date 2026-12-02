@@ -3,7 +3,7 @@
     @if (customLogoAsset(); as asset) {
       <div class="custom-logo">
         <img class="cube" src="assets/kompakkt-logo-cube.svg" alt="Kompakkt" />
-        <img class="text" src="{{ asset }}" [alt]="'k_logo-custom-alt' | fluent" />
+        <img class="text" [src]="asset" [alt]="'k_logo-custom-alt' | fluent" />
         @if (customLogoText(); as text) {
           <p class="subtitle" [style.color]="customLogoTextColor() ?? 'white'">{{ text }}</p>
         }
@@ -61,46 +61,50 @@
   {{ 'k_button-explore' | fluent }}
 </button>
 
-<div class="news">
-  <h2>{{ 'k_home-news' | fluent }}</h2>
+@if (hasNewsItems() || account.flags().canModifyNews) {
+  <div class="news">
+    <h2>{{ 'k_home-news' | fluent }}</h2>
 
-  @if (account.flags().canModifyNews) {
-    <div class="news-editor-actions">
-      <button mat-flat-button color="primary" class="rounded" (click)="openCreateNewsDialog()">
-        <mat-icon class="material-symbols-outlined">add</mat-icon>
-        {{ 'k_home-news-add' | fluent }}
-      </button>
-
-      @if (showUnpublishedNews()) {
-        <button
-          mat-flat-button
-          color="primary"
-          class="rounded"
-          (click)="showUnpublishedNews.set(false)"
-        >
-          <mat-icon class="material-symbols-outlined">visibility</mat-icon>
-          {{ 'k_home-news-unpublished-hide' | fluent }}
+    @if (account.flags().canModifyNews) {
+      <div class="news-editor-actions">
+        <button mat-flat-button color="primary" class="rounded" (click)="openCreateNewsDialog()">
+          <mat-icon class="material-symbols-outlined">add</mat-icon>
+          {{ 'k_home-news-add' | fluent }}
         </button>
-      } @else {
-        <button
-          mat-flat-button
-          color="primary"
-          class="rounded"
-          (click)="showUnpublishedNews.set(true)"
-        >
-          <mat-icon class="material-symbols-outlined">visibility_off</mat-icon>
-          {{ 'k_home-news-unpublished-show' | fluent }}
-        </button>
-      }
-    </div>
-  }
 
-  @for (newsItem of visibleNewsItems(); track newsItem._id) {
-    <app-news-card
-      [newsItem]="newsItem"
-      [showActions]="account.flags().canModifyNews"
-      (edit)="openEditNewsDialog($event)"
-      (delete)="deleteNewsItem($event)"
-    />
-  }
-</div>
+        @if (showUnpublishedNews()) {
+          <button
+            mat-flat-button
+            color="primary"
+            class="rounded"
+            (click)="showUnpublishedNews.set(false)"
+          >
+            <mat-icon class="material-symbols-outlined">visibility</mat-icon>
+            {{ 'k_home-news-unpublished-hide' | fluent }}
+          </button>
+        } @else {
+          <button
+            mat-flat-button
+            color="primary"
+            class="rounded"
+            (click)="showUnpublishedNews.set(true)"
+          >
+            <mat-icon class="material-symbols-outlined">visibility_off</mat-icon>
+            {{ 'k_home-news-unpublished-show' | fluent }}
+          </button>
+        }
+      </div>
+    }
+
+    @for (newsItem of visibleNewsItems(); track newsItem._id) {
+      <app-news-card
+        [newsItem]="newsItem"
+        [showActions]="account.flags().canModifyNews"
+        (edit)="openEditNewsDialog($event)"
+        (delete)="deleteNewsItem($event)"
+      />
+    } @empty {
+      <p>{{ 'k_home-news-no-news' | fluent }}</p>
+    }
+  </div>
+}
