@@ -7,6 +7,7 @@
     "start:docker": "ng serve --host=0.0.0.0 --disable-host-check",
     "start:prod": "ng serve --configuration=production",
     "build": "ng build",
+    "build:check": "ng build --output-path dist/repo-test",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "format": "bun fmt",

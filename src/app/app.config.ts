@@ -44,7 +44,6 @@ import { httpOptionsInterceptor } from 'src/app/services/interceptors/http-optio
 import { jwtInterceptor } from './services/interceptors/jwt-interceptor';
 import { pluginProviders } from './app.plugin';
 import { routes } from './app.routes';
-import { languageSources } from './app.fluent-sources';
 import { provideTranslateService } from './services/translate.service';
 import { FluentPipe } from './pipes/fluent.pipe';
 
@@ -90,7 +89,7 @@ export const appConfig: ApplicationConfig = {
       withRouterResources(),
     ),
     FluentPipe,
-    provideTranslateService({ defaultLocale: 'en', sources: languageSources }),
+    provideTranslateService(),
     { provide: DATE_PIPE_DEFAULT_OPTIONS, useValue: { dateFormat: 'full' } },
     { provide: LOCALE_ID, useValue: 'en-US' },
     provideAnimations(),
