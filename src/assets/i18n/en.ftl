@@ -11,6 +11,7 @@ k_home-news = Latest updates and blog posts
 k_home-news-add = Add news
 k_home-news-unpublished-hide = Hide unpublished news
 k_home-news-unpublished-show = Show unpublished news
+k_home-news-no-news = No news yet
 
 # src/app/pages/explore/explore.component.html
 k_explore-heading = Explore
@@ -225,6 +226,7 @@ k_agents-city-label = City
 k_agents-street-label = Street
 k_agents-number-label = Number
 k_agents-building-label = Building
+k_agents-profile-label = Associated profile
 k_agents-profile-label = Associated profile
 k_agents-autocomplete-you-hint = (you)
 k_agents-autocomplete-already-added-hint = (already added, see below to edit)

@@ -20,6 +20,7 @@ k_home-news-add = Додати новини
 k_home-news-unpublished-hide = Скрыть непропущенные новости
 
 k_home-news-unpublished-show = Покажи непропущенные новости
+k_home-news-no-news = Одоогоор мэдээ байхгүй
 
 k_explore-heading = Исследовать
 
@@ -344,6 +345,7 @@ k_agents-street-label = улица
 k_agents-number-label = Число
 
 k_agents-building-label = Зграда
+k_agents-profile-label = Холбогдсон профайл
 
 k_agents-autocomplete-you-hint = (ты)
 

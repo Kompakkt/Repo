@@ -21,6 +21,7 @@ k_home-news-add = Añadir noticia
 k_home-news-unpublished-hide = Ocultar noticias no publicadas
 
 k_home-news-unpublished-show = Mostrar noticias no publicadas
+k_home-news-no-news = Aún no hay noticias
 
 k_explore-heading = Explorar
 
@@ -345,6 +346,7 @@ k_agents-street-label = Calle
 k_agents-number-label = Número
 
 k_agents-building-label = Edificio
+k_agents-profile-label = Perfil asociado
 
 k_agents-autocomplete-you-hint = (tú)
 
