@@ -216,6 +216,13 @@ export class ActionbarComponent {
     return element ? this.#permission.canEditCompilationObjects(element) : false;
   });
 
+  canChangeObjectOrder = computed(() => {
+    const element = this.element();
+    return element && isCompilation(element)
+      ? this.#permission.canEditCompilationObjects(element)
+      : false;
+  });
+
   canTransferOwnership = computed(() => {
     const element = this.element();
     return element ? this.#permission.canTransferOwnership(element) : false;
@@ -265,6 +272,12 @@ export class ActionbarComponent {
     } else if (isCompilation(element)) {
       return this.#dialogHelper.createOrEditCompilation(element);
     }
+  }
+
+  changeObjectOrder() {
+    const element = this.element();
+    if (!isCompilation(element)) return;
+    this.#dialogHelper.changeObjectOrder({ compilationId: element._id });
   }
 
   editVisibility() {

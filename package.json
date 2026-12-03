@@ -57,7 +57,7 @@
     "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#780d60f7f02b574a61acc81cd203d887e02716b0",
     "@kompakkt/komponents": "git+https://github.com/Kompakkt/Komponents.git#2368fff192ba9a268b25503520739e41d9d3517b",
     "@kompakkt/plugins": "git+https://github.com/Kompakkt/Plugins.git#d7cac8a3bb8305e65939cd53291b1b330718ffd9",
-    "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#57bdd605e8426173afedc8ffbac6adb1186bfc64",
+    "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#f2d599e3005883636b08f1f10fd88da381c8ddd8",
     "bson-objectid": "^2.0.4",
     "fast-deep-equal": "^3.1.3",
     "fast-is-equal": "^1.3.3",

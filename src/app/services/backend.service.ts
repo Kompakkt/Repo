@@ -789,6 +789,14 @@ export class BackendService {
     });
   }
 
+  async reorderEntitiesInCompilation(data: { compilationId: string; orderedEntityIds: string[] }) {
+    return this.createPost('/server/api/v2/compilation/reorder-entities', {
+      body: data,
+      pathParams: {},
+      queryParams: {},
+    });
+  }
+
   // Sketchfab Import
   async getSketchfabModels(token: string) {
     return this.createPost('/server/sketchfab-import/get-models', {

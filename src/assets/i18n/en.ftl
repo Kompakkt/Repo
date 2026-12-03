@@ -89,6 +89,7 @@ k_button-transfer-ownership = Transfer ownership
 k_button-delete = Delete
 k_button-cancel = Cancel
 k_button-save = Save
+k_button-change-object-order = Change object order
 k_button-next = Next
 k_button-back = Back
 k_button-ok = Ok
@@ -128,6 +129,8 @@ k_news-card-preview-content = Preview content text...
 # src/app/dialogs/remove-from-compilation/remove-from-compilation.component.html
 k_remove-from-compilation-dialog-title = Remove objects from collection
 k_remove-from-compilation-dialog-hint = Select the objects you want to remove from this collection.
+k_change-object-order-dialog-title = Change order of objects in collection
+k_change-object-order-dialog-hint = Drag the objects to change their order in this collection. Press Save to apply the new order.
 k_remove-from-compilation-dialog-submit = Remove selected
 
 # src/app/components/selection/selection-tab/selection-tab.component.html

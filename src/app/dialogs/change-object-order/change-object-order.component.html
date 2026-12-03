@@ -1,0 +1,41 @@
+<h1>
+  <span>{{ 'k_change-object-order-dialog-title' | fluent }}</span>
+  <button mat-icon-button mat-dialog-close [disabled]="saving()">
+    <mat-icon class="material-symbols-outlined">close</mat-icon>
+  </button>
+</h1>
+
+<p>
+  {{ 'k_change-object-order-dialog-hint' | fluent }}
+</p>
+
+@if (loading()) {
+  <div class="loading-container">
+    <mat-spinner />
+  </div>
+} @else {
+  <div
+    class="entity-grid"
+    cdkDropList
+    cdkDropListOrientation="mixed"
+    [cdkDropListData]="entities()"
+    (cdkDropListDropped)="drop($event)"
+  >
+    @for (element of entities(); track element._id) {
+      <div class="grid-item" cdkDrag>
+        <app-grid-element #gridItem [element]="element" [disableNavigationOnClick]="true" />
+        <span class="order-number">{{ $index + 1 }}</span>
+        <mat-icon class="material-symbols-outlined drag-handle" cdkDragHandle> menu </mat-icon>
+      </div>
+    }
+  </div>
+}
+
+<div class="actions">
+  <button mat-stroked-button mat-dialog-close [disabled]="saving()">
+    {{ 'k_button-cancel' | fluent }}
+  </button>
+  <button mat-flat-button color="primary" (click)="save()" [disabled]="loading() || saving()">
+    {{ 'k_button-save' | fluent }}
+  </button>
+</div>

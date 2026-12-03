@@ -36,6 +36,11 @@ import {
   RemoveFromCompilationComponent,
   RemoveFromCompilationResult,
 } from '../dialogs/remove-from-compilation/remove-from-compilation.component';
+import {
+  ChangeObjectOrderComponent,
+  ChangeObjectOrderData,
+  ChangeObjectOrderResult,
+} from '../dialogs/change-object-order/change-object-order.component';
 import { ManageOwnershipComponent } from '../dialogs/manage-ownership/manage-ownership.component';
 import { EmbedObjectDialogComponent } from '../dialogs/embed-object-dialog/embed-object-dialog.component';
 import { NewsDialogComponent } from '../dialogs/news-dialog/news-dialog.component';
@@ -85,6 +90,23 @@ export class DialogHelperService {
       { data, disableClose: true },
     );
     void firstValueFrom(ref.afterClosed()).then(() => {
+      this.#account.updateTrigger$.next(Collection.compilation);
+      this.#events.updateSearchEvent();
+    });
+    return ref;
+  }
+
+  public changeObjectOrder(data: ChangeObjectOrderData) {
+    const ref = this.#dialog.open<
+      ChangeObjectOrderComponent,
+      ChangeObjectOrderData,
+      ChangeObjectOrderResult
+    >(ChangeObjectOrderComponent, {
+      data,
+      disableClose: true,
+    });
+    void firstValueFrom(ref.afterClosed()).then(result => {
+      if (!result) return;
       this.#account.updateTrigger$.next(Collection.compilation);
       this.#events.updateSearchEvent();
     });

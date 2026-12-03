@@ -45,10 +45,10 @@ export class AccountService {
   // seq makes every .next() notify signal consumers, even for repeated values
   updateTrigger = toSignal(
     this.updateTrigger$.pipe(
-      scan(
-        (state, value) => ({ value, seq: state.seq + 1 }),
-        { value: 'all' as 'all' | Collection | 'profile', seq: 0 },
-      ),
+      scan((state, value) => ({ value, seq: state.seq + 1 }), {
+        value: 'all' as 'all' | Collection | 'profile',
+        seq: 0,
+      }),
     ),
     { initialValue: { value: 'all' as 'all' | Collection | 'profile', seq: 0 } },
   );

@@ -48,7 +48,7 @@ export class TranslateService {
 
   async #loadLocale(locale: string) {
     const sources = this.sourceMap();
-    console.log('Loading', locale)
+    console.log('Loading', locale);
     if (!sources[locale]) {
       console.warn(
         '[TranslateService] Requested locale does not exist in sourceMap, returning to defaultLocale',
@@ -61,17 +61,17 @@ export class TranslateService {
     if (bundles[locale]) return;
 
     this.#http
-        .get(sources[locale], { responseType: 'text' })
-        .pipe(first())
-        .subscribe(content => {
-          if (!content) return;
-          const resource = new FluentResource(content);
-          const bundle = new FluentBundle(locale);
-          bundle.addResource(resource);
-          this.bundleMap.update(map => {
-            return { ...map, [locale]: bundle };
-          });
+      .get(sources[locale], { responseType: 'text' })
+      .pipe(first())
+      .subscribe(content => {
+        if (!content) return;
+        const resource = new FluentResource(content);
+        const bundle = new FluentBundle(locale);
+        bundle.addResource(resource);
+        this.bundleMap.update(map => {
+          return { ...map, [locale]: bundle };
         });
+      });
   }
 
   requestLanguage(locale: string) {

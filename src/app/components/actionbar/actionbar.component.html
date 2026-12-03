@@ -241,6 +241,12 @@
         <span>{{ 'k_actionbar-edit-menu-metadata-button' | fluent }}</span>
       </button>
     }
+    @if (isCompilation()) {
+      <button mat-menu-item (click)="changeObjectOrder()" [disabled]="!canChangeObjectOrder()">
+        <mat-icon color="primary">swap_vert</mat-icon>
+        <span>{{ 'k_button-change-object-order' | fluent }}</span>
+      </button>
+    }
     <button mat-menu-item (click)="editVisibility()">
       <mat-icon color="primary">visibility</mat-icon>
       <span>{{ 'k_button-visibility-and-access' | fluent }}</span>

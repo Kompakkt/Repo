@@ -35,7 +35,7 @@
           (click)="editCompilation(singleSelectedCompilation()!)"
         >
           <mat-icon color="primary">edit</mat-icon>
-          {{ 'k_profile-compilations-edit-collection-button' | fluent }}
+          {{ 'k_actionbar-edit-menu-metadata-button' | fluent }}
         </button>
 
         <button
@@ -113,7 +113,7 @@
                   (click)="editCompilation(element)"
                 >
                   <mat-icon color="primary">edit</mat-icon>
-                  {{ 'k_profile-compilations-edit-collection-button' | fluent }}
+                  {{ 'k_actionbar-edit-menu-metadata-button' | fluent }}
                 </button>
                 <button
                   mat-menu-item
@@ -130,6 +130,14 @@
                 >
                   <mat-icon color="primary">location_on</mat-icon>
                   {{ 'k_button-annotate' | fluent }}
+                </button>
+                <button
+                  mat-menu-item
+                  (click)="openChangeObjectOrderDialog(element)"
+                  [disabled]="!permission.canEditCompilationObjects(element)"
+                >
+                  <mat-icon color="primary">swap_vert</mat-icon>
+                  <span>{{ 'k_button-change-object-order' | fluent }}</span>
                 </button>
                 <button mat-menu-item (click)="openVisibilityAndAccessDialog(element)">
                   <mat-icon color="primary">visibility</mat-icon>

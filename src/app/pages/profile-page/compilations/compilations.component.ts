@@ -220,6 +220,10 @@ export class ProfileCompilationsComponent implements AfterViewInit {
     });
   }
 
+  openChangeObjectOrderDialog(compilation: ICompilation) {
+    this.#dialogHelper.changeObjectOrder({ compilationId: compilation._id });
+  }
+
   openVisibilityAndAccessDialog(compilation?: ICompilation) {
     const selection = this.selectionService().selectedElements();
     const data = compilation ? [compilation] : selection.filter(isCompilation);

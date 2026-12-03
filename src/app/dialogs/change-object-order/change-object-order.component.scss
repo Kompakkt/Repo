@@ -1,0 +1,52 @@
+@use '../../styles/dialog.scss' as *;
+
+:host {
+  @include dialog-style();
+  max-width: 1024px;
+}
+
+div.entity-grid {
+  --optimal-card-width: 320px;
+  min-height: 192px;
+  min-width: calc(var(--optimal-card-width) * 2.5);
+}
+
+div.loading-container {
+  display: grid;
+  place-items: center;
+  min-height: 192px;
+}
+
+.grid-item {
+  .order-number {
+    position: absolute !important;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--brand-color);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .drag-handle {
+    position: absolute !important;
+    top: 16px;
+    right: 16px;
+    z-index: 2;
+    color: #f5f5f6;
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+    cursor: grab;
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+  }
+}

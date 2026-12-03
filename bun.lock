@@ -19,7 +19,7 @@
         "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#780d60f7f02b574a61acc81cd203d887e02716b0",
         "@kompakkt/komponents": "git+https://github.com/Kompakkt/Komponents.git#2368fff192ba9a268b25503520739e41d9d3517b",
         "@kompakkt/plugins": "git+https://github.com/Kompakkt/Plugins.git#d7cac8a3bb8305e65939cd53291b1b330718ffd9",
-        "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#57bdd605e8426173afedc8ffbac6adb1186bfc64",
+        "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#f2d599e3005883636b08f1f10fd88da381c8ddd8",
         "bson-objectid": "^2.0.4",
         "fast-deep-equal": "^3.1.3",
         "fast-is-equal": "^1.3.3",
@@ -446,7 +446,7 @@
 
     "@kompakkt/plugins": ["@kompakkt/plugins@github:Kompakkt/Plugins#d7cac8a", { "dependencies": { "@angular/animations": "22.2.3", "@angular/cdk": "22.2.4", "@angular/common": "22.2.3", "@angular/compiler": "22.2.3", "@angular/core": "22.2.3", "@angular/forms": "22.2.3", "@angular/material": "22.2.4", "@angular/platform-browser": "22.2.3", "@angular/platform-browser-dynamic": "22.2.3", "@angular/router": "22.2.3", "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#780d60f7f02b574a61acc81cd203d887e02716b0", "@kompakkt/komponents": "git+https://github.com/Kompakkt/Komponents.git#2368fff192ba9a268b25503520739e41d9d3517b", "bson": "^7.2.0", "bson-objectid": "^2.0.4", "fast-is-equal": "^1.3.3", "rxjs": "7.8.2", "slugify": "^1.6.6", "tslib": "^2.3.0", "uuid": "^14.0.0", "zone.js": "0.16.1" }, "hasInstallScript": true }, "Kompakkt-Plugins-d7cac8a", "sha512-DTWRfOiob4utjAo562dgiPbNddonYn/60+IP+Pws3WpTy8CbC8P5JkUGjgzVXNA0M01uc/ppFdI0OH9KoDMtGw=="],
 
-    "@kompakkt/server-openapi": ["@kompakkt/server-openapi@github:Kompakkt/Server#57bdd60", {}, "Kompakkt-Server-57bdd60", "sha512-0OoNc/DFCROlGS8/YStbDa7L6TTXgN3nwjE/5g5XEjP7bBtCxJwXSnan2ypTRZj1eycboY16O9P9E29VrNJfsw=="],
+    "@kompakkt/server-openapi": ["@kompakkt/server-openapi@github:Kompakkt/Server#f2d599e", {}, "Kompakkt-Server-f2d599e", "sha512-vNuwTOq+4Erm5BdG6C3fWvxDMb6vMkIsbnsOU2cRKT8Gy1fbQKTEClo4k1hgoVB2Q/l7jEK3b4vBiyiWyNkiRA=="],
 
     "@leichtgewicht/ip-codec": ["@leichtgewicht/ip-codec@2.0.5", "", {}, "sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw=="],
 

@@ -144,6 +144,8 @@ k_button-cancel = Отмена
 
 k_button-save = Сохранить
 
+k_button-change-object-order = Змінити порядок об'єктів
+
 k_button-next = Следующий
 
 k_button-back = Зад</center>
@@ -189,6 +191,8 @@ k_news-card-preview-content = Текст содержимого предвари
 k_remove-from-compilation-dialog-title = Удалить объекты из коллекции
 
 k_remove-from-compilation-dialog-hint = Выберите объекты, которые вы хотите удалить из этого сборника.
+k_change-object-order-dialog-title = Змінити порядок об'єктів у колекції
+k_change-object-order-dialog-hint = Перетягніть об'єкти, щоб змінити їх порядок у цій колекції. Натисніть «Зберегти», щоб застосувати новий порядок.
 
 k_remove-from-compilation-dialog-submit = Удалить выбранное
 

@@ -145,6 +145,8 @@ k_button-cancel = Annulla
 
 k_button-save = Salva
 
+k_button-change-object-order = Modifica l'ordine degli oggetti
+
 k_button-next = Successivo
 
 k_button-back = Indietro
@@ -190,6 +192,8 @@ k_news-card-preview-content = Testo del contenuto in anteprima...
 k_remove-from-compilation-dialog-title = Rimuovere oggetti dalla collezione
 
 k_remove-from-compilation-dialog-hint = Seleziona gli oggetti che desideri rimuovere da questa collezione.
+k_change-object-order-dialog-title = Cambiare l'ordine degli oggetti nella collezione
+k_change-object-order-dialog-hint = Trascina gli oggetti per modificare il loro ordine in questa collezione. Premi Salva per applicare il nuovo ordine.
 
 k_remove-from-compilation-dialog-submit = Rimuovere selezionato
 
