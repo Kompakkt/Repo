@@ -1,30 +1,28 @@
-import { Component, computed, effect, inject, input, signal } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
+import { MatIconModule } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
-import {
-  isProfileType,
-  isPublicProfile,
-  type CreatorField,
-  type IPublicProfile,
-  type ProfileReference,
-} from '@kompakkt/common';
-import { AnimatedImageDirective } from 'src/app/directives/animated-image.directive';
+import { isProfileType, type CreatorField, type ProfileReference } from '@kompakkt/common';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
-import { BackendService } from 'src/app/services/backend.service';
-import { getServerUrl } from 'src/app/util/get-server-url';
+import { ProfileCardComponent } from 'src/app/components/profile-card/profile-card.component';
+import { DatePipe } from '@angular/common';
 
 @Component({
   selector: 'app-uploaded-by',
   templateUrl: './uploaded-by.component.html',
   styleUrls: ['./uploaded-by.component.scss'],
-  imports: [RouterLink, FluentPipe, AnimatedImageDirective],
+  imports: [RouterLink, MatButtonModule, MatIconModule, FluentPipe, ProfileCardComponent, DatePipe],
 })
 export class UploadedByComponent {
-  #backend = inject(BackendService);
-  #requestedProfileId: string | undefined = undefined;
-
   creator = input<CreatorField | undefined>();
+  creationDate = input<number | undefined>();
 
-  profile = signal<IPublicProfile | undefined>(undefined);
+  profileId = computed<string | undefined>(() => this.#profileReference()?.profileId);
+
+  creatorName = computed(() => {
+    const creator = this.creator();
+    return creator?.fullname || creator?.username;
+  });
 
   #profileReference = computed<ProfileReference | undefined>(() => {
     const profile: unknown = this.creator()?.profile;
@@ -34,40 +32,4 @@ export class UploadedByComponent {
     if (!isProfileType(type)) return undefined;
     return { profileId, type };
   });
-
-  name = computed(
-    () => this.profile()?.displayName || this.creator()?.fullname || this.creator()?.username || '',
-  );
-
-  description = computed(() => this.profile()?.description ?? '');
-
-  imageUrl = computed(() => {
-    const imageUrl = this.profile()?.imageUrl;
-    if (!imageUrl) return '/assets/kompakkt-logo-cube.svg';
-    return imageUrl.startsWith('data:') ? imageUrl : getServerUrl(imageUrl);
-  });
-
-  constructor() {
-    effect(() => {
-      const reference = this.#profileReference();
-      if (!reference) {
-        this.#requestedProfileId = undefined;
-        this.profile.set(undefined);
-        return;
-      }
-      if (reference.profileId === this.#requestedProfileId) return;
-      this.#requestedProfileId = reference.profileId;
-      this.profile.set(undefined);
-      this.#backend
-        .getProfileById(reference.profileId)
-        .then(profile => {
-          if (this.#requestedProfileId !== reference.profileId) return;
-          this.profile.set(isPublicProfile(profile) ? profile : undefined);
-        })
-        .catch(() => {
-          if (this.#requestedProfileId !== reference.profileId) return;
-          this.profile.set(undefined);
-        });
-    });
-  }
 }

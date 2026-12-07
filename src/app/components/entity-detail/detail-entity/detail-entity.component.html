@@ -69,14 +69,17 @@
     @if (hasPersonsOrInstitutions()) {
       <p class="title">{{ 'k_detail-entity-persons-institutions-heading' | fluent }}:</p>
       <div class="wrap-container">
-        @if (persons(); as persons) {
-          @for (person of persons; track person) {
-            <app-detail-person class="wrap-item" [person]="person" />
+        @for (entry of personsAndInstitutions(); track entry.value._id; let last = $last) {
+          @switch (entry.kind) {
+            @case ('person') {
+              <app-detail-person class="wrap-item" [person]="entry.value" />
+            }
+            @case ('institution') {
+              <app-detail-institution class="wrap-item" [institution]="entry.value" />
+            }
           }
-        }
-        @if (institutions(); as institutions) {
-          @for (institution of institutions; track institution) {
-            <app-detail-institution class="wrap-item" [institution]="institution" />
+          @if (!last) {
+            <mat-divider />
           }
         }
       </div>
@@ -167,14 +170,17 @@
           {{ 'k_detail-entity-related-persons-institutions-heading' | fluent }}
         </p>
         <div>
-          @if (persons(); as persons) {
-            @for (person of persons; track person) {
-              <app-detail-person [person]="person" />
+          @for (entry of personsAndInstitutions(); track entry.value._id; let last = $last) {
+            @switch (entry.kind) {
+              @case ('person') {
+                <app-detail-person class="wrap-item" [person]="entry.value" />
+              }
+              @case ('institution') {
+                <app-detail-institution class="wrap-item" [institution]="entry.value" />
+              }
             }
-          }
-          @if (institutions(); as institutions) {
-            @for (institution of institutions; track institution) {
-              <app-detail-institution class="wrap-item" [institution]="institution" />
+            @if (!last) {
+              <mat-divider />
             }
           }
         </div>

@@ -171,6 +171,8 @@ k_grid-element-badge-private = Privado
 
 k_uploaded-by-heading = Publicado por
 
+k_uploaded-by-timestamp = Publicado el { $date }
+
 k_profile-image-alt = Foto de perfil de { $name }
 
 k_logo-custom-alt = Logotipo personalizado de Kompakkt
@@ -246,6 +248,18 @@ k_register-dialog-submit = Crear una cuenta nueva
 k_register-dialog-has-account-hint = ¿Ya tienes una cuenta?
 
 k_register-dialog-login-link = Iniciar sesión
+
+k_onboarding-dialog-title = Completa tu cuenta
+k_onboarding-dialog-explanation = El método de autenticación elegido no proporcionó algunos de los campos requeridos por nuestro servicio. Introdúcelos a continuación para terminar de configurar tu cuenta.
+k_onboarding-dialog-prename-label = Nombre
+k_onboarding-dialog-surname-label = Apellido
+k_onboarding-dialog-prename-required = Introduce tu nombre
+k_onboarding-dialog-surname-required = Introduce tu apellido
+k_onboarding-dialog-confirm-label = Entiendo que estos datos no podrán modificarse más adelante
+k_onboarding-dialog-submit = Completar la configuración
+k_onboarding-dialog-error-submit = No se pudo completar la configuración. Inténtalo de nuevo.
+k_onboarding-dialog-success-text = Tu cuenta se ha configurado correctamente. ¡Bienvenido a Kompakkt!
+k_onboarding-dialog-close = Cerrar
 
 k_profile-page-edit-title-profile = Editar perfil
 
@@ -369,12 +383,6 @@ k_agents-add-button = Añadir
 k_agents-role-default-rights-owner = Propietario de los derechos
 
 k_agents-role-default-contact-person = Persona de contacto
-
-k_agent-list-rights-owner-heading = Propietario de los derechos:*
-
-k_agent-list-contact-person-heading = Persona de contacto:*
-
-k_agent-list-custom-role-heading = { $role }:
 
 k_address-country-label = País
 
@@ -582,7 +590,7 @@ k_profile-page-tab-drafts = Borradores
 
 k_profile-page-tab-collections = Colecciones
 
-k_profile-compilations-edit-collection-button = Editar colección
+k_profile-card-component-click-hint = Haz clic para abrir el perfil en una pestaña nueva
 
 k_profile-compilations-remove-objects-button = Eliminar objetos
 
@@ -833,10 +841,6 @@ k_manage-ownership-profile-search-label = Buscar un perfil
 k_manage-ownership-profiles-loading = Buscar un perfil...
 
 k_manage-ownership-empty = No hay datos disponibles
-
-k_manage-ownership-profile-image-alt = Imagen de perfil
-
-k_manage-ownership-open-profile-tooltip = Abrir perfil en una pestaña nueva
 
 k_manage-ownership-no-description = Sin descripción
 

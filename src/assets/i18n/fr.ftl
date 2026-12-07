@@ -171,6 +171,8 @@ k_grid-element-badge-private = Privé
 
 k_uploaded-by-heading = Publié par
 
+k_uploaded-by-timestamp = Publié le { $date }
+
 k_profile-image-alt = Photo de profil de { $name }
 
 k_logo-custom-alt = Logo personnalisé de Kompakkt
@@ -246,6 +248,18 @@ k_register-dialog-submit = Créer un nouveau compte
 k_register-dialog-has-account-hint = Vous avez déjà un compte ?
 
 k_register-dialog-login-link = Connexion
+
+k_onboarding-dialog-title = Compléter votre compte
+k_onboarding-dialog-explanation = Votre méthode d'authentification choisie n'a pas fourni certains champs requis par notre service. Veuillez les saisir ci-dessous pour terminer la configuration de votre compte.
+k_onboarding-dialog-prename-label = Prénom
+k_onboarding-dialog-surname-label = Nom
+k_onboarding-dialog-prename-required = Veuillez saisir votre prénom
+k_onboarding-dialog-surname-required = Veuillez saisir votre nom
+k_onboarding-dialog-confirm-label = Je comprends que ces informations ne pourront plus être modifiées ultérieurement
+k_onboarding-dialog-submit = Terminer la configuration
+k_onboarding-dialog-error-submit = Échec de la configuration. Veuillez réessayer.
+k_onboarding-dialog-success-text = Votre compte a été configuré avec succès. Bienvenue sur Kompakkt !
+k_onboarding-dialog-close = Fermer
 
 k_profile-page-edit-title-profile = Modifier le profil
 
@@ -369,12 +383,6 @@ k_agents-add-button = Ajouter
 k_agents-role-default-rights-owner = Détenteur des droits
 
 k_agents-role-default-contact-person = Personne de contact
-
-k_agent-list-rights-owner-heading = Détenteur des droits :*
-
-k_agent-list-contact-person-heading = Personne de contact :*
-
-k_agent-list-custom-role-heading = { $role }:
 
 k_address-country-label = Pays
 
@@ -582,7 +590,7 @@ k_profile-page-tab-drafts = Ébauches
 
 k_profile-page-tab-collections = Collections
 
-k_profile-compilations-edit-collection-button = Modifier la collection
+k_profile-card-component-click-hint = Cliquer pour ouvrir le profil dans un nouvel onglet
 
 k_profile-compilations-remove-objects-button = Supprimer les objets
 
@@ -833,10 +841,6 @@ k_manage-ownership-profile-search-label = Rechercher un profil
 k_manage-ownership-profiles-loading = Rechercher un profil...
 
 k_manage-ownership-empty = Aucune donnée disponible
-
-k_manage-ownership-profile-image-alt = Image de profil
-
-k_manage-ownership-open-profile-tooltip = Ouvrir le profil dans un nouvel onglet
 
 k_manage-ownership-no-description = Aucune description
 

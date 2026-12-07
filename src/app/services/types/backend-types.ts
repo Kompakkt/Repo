@@ -49,6 +49,13 @@ export type GetUsersResponse = Response<Endpoint<'get', '/server/api/v1/get/user
 
 export type LogoutResponse = Response<Endpoint<'post', '/server/user-management/logout'>>;
 
+export type CompleteOnboardingResponse = Response<
+  Endpoint<'post', '/server/user-management/onboarding/complete'>
+>;
+export type CompleteOnboardingRequestBody = RequestBody<
+  Endpoint<'post', '/server/user-management/onboarding/complete'>
+>;
+
 export type ExploreRequestBody = RequestBody<Endpoint<'post', '/server/api/v2/explore'>>;
 export type ExploreResponse = Response<Endpoint<'post', '/server/api/v2/explore'>>;
 

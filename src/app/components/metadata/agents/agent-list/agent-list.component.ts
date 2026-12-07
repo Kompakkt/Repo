@@ -1,13 +1,16 @@
-import { Component, computed, input, model, output } from '@angular/core';
-import { FluentPipe } from 'src/app/pipes/fluent.pipe';
-import { IInstitutionResolved, IPersonResolved, isPhysicalEntity } from '@kompakkt/common';
-import { AgentCardComponent } from '../agent-card/agent-card.component';
+import { Component, input, model, output } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
+import { MatIconModule } from '@angular/material/icon';
+import { MatChipsModule } from '@angular/material/chips';
+import { IInstitutionResolved, IPersonResolved, isInstitution, isPerson } from '@kompakkt/common';
 import { AnyEntity } from 'src/app/metadata';
-import { DEFAULT_ROLE_TYPES, formatRoleLabel } from '../shared';
+import { ProfileCardComponent } from 'src/app/components/profile-card/profile-card.component';
+import { DEFAULT_ROLES, formatRoleLabel } from '../shared';
+import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 
 @Component({
   selector: 'app-agent-list',
-  imports: [AgentCardComponent, FluentPipe],
+  imports: [MatIconModule, MatButtonModule, MatChipsModule, ProfileCardComponent, FluentPipe],
   templateUrl: './agent-list.component.html',
   styleUrl: './agent-list.component.scss',
 })
@@ -15,45 +18,25 @@ export class AgentListComponent {
   agents = model.required<Array<IPersonResolved | IInstitutionResolved>>();
   entity = input.required<AnyEntity>();
 
-  rightsOwners = computed(() => {
-    const _id = this.entity()._id;
-    const agents = this.agents();
-    return agents.filter(a => a.roles[_id].includes('RIGHTS_OWNER'));
-  });
-  contactPersons = computed(() => {
-    const _id = this.entity()._id;
-    const agents = this.agents();
-    return agents.filter(a => a.roles[_id].includes('CONTACT_PERSON'));
-  });
-  customRoleAgents = computed(() => {
-    const _id = this.entity()._id;
-    const agents = this.agents();
-    const customRoles = agents.flatMap(a =>
-      a.roles[_id].filter(role => !DEFAULT_ROLE_TYPES.includes(role)),
-    );
-    const uniqueCustomRoles = Array.from(new Set(customRoles));
-    return uniqueCustomRoles.map(role => ({
-      role,
-      label: formatRoleLabel(role),
-      agents: agents.filter(a => a.roles[_id].includes(role)),
-    }));
-  });
-
-  rightsOwnerTitleClass = computed(() => {
-    const entity = this.entity();
-    const rightsOwners = this.rightsOwners();
-    if (isPhysicalEntity(entity)) return '';
-    return rightsOwners.length > 0 ? 'black-text' : 'accent-text';
-  });
-
-  contactPersonTitleClass = computed(() => {
-    const entity = this.entity();
-    const contactPersons = this.contactPersons();
-    if (isPhysicalEntity(entity)) return '';
-    return contactPersons.length > 0 ? 'black-text' : 'accent-text';
-  });
-
   selectAgent = output<IPersonResolved | IInstitutionResolved>();
+
+  rolesFor(agent: IPersonResolved | IInstitutionResolved): string[] {
+    return agent.roles[this.entity()._id];
+  }
+
+  contactFor(agent: IPersonResolved | IInstitutionResolved) {
+    return isPerson(agent) ? agent.contact_references[this.entity()._id] : undefined;
+  }
+
+  addressFor(agent: IPersonResolved | IInstitutionResolved) {
+    return isInstitution(agent) ? agent.addresses[this.entity()._id] : undefined;
+  }
+
+  // Defaults resolve to their translation key, custom roles are passed through as-is
+  roleKey(role: string): string {
+    const defaultRole = DEFAULT_ROLES.find(entry => entry.type === role);
+    return defaultRole?.value ?? formatRoleLabel(role);
+  }
 
   removeAgentRole(agent: IPersonResolved | IInstitutionResolved, role: string) {
     const entityId = this.entity()._id;
@@ -71,6 +54,19 @@ export class AgentListComponent {
         if (agentIndex > -1) clone.splice(agentIndex, 1);
       }
 
+      return clone;
+    });
+  }
+
+  removeAgent(agent: IPersonResolved | IInstitutionResolved) {
+    const entityId = this.entity()._id;
+    this.agents.update(agents => {
+      const clone = [...agents];
+      const currentAgent = clone.find(a => a._id == agent._id);
+      if (!currentAgent) return clone;
+      delete currentAgent.roles[entityId];
+      const agentIndex = clone.indexOf(currentAgent);
+      if (agentIndex > -1) clone.splice(agentIndex, 1);
       return clone;
     });
   }

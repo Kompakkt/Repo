@@ -54,10 +54,10 @@
     "@angular/platform-browser-dynamic": "22.2.3",
     "@angular/router": "22.2.3",
     "@fluent/bundle": "^0.19.1",
-    "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#780d60f7f02b574a61acc81cd203d887e02716b0",
+    "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#b6deb1638df76cd50e7101267f5f0d28973ec21a",
     "@kompakkt/komponents": "git+https://github.com/Kompakkt/Komponents.git#2368fff192ba9a268b25503520739e41d9d3517b",
     "@kompakkt/plugins": "git+https://github.com/Kompakkt/Plugins.git#d7cac8a3bb8305e65939cd53291b1b330718ffd9",
-    "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#f2d599e3005883636b08f1f10fd88da381c8ddd8",
+    "@kompakkt/server-openapi": "git+https://github.com/Kompakkt/Server.git#39f4703e0e9bc281232cbc173dba34b78c3e970a",
     "bson-objectid": "^2.0.4",
     "fast-deep-equal": "^3.1.3",
     "fast-is-equal": "^1.3.3",
@@ -93,7 +93,7 @@
     },
     "@kompakkt/plugins": {
       "@angular/core": "22.2.3",
-      "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#780d60f7f02b574a61acc81cd203d887e02716b0",
+      "@kompakkt/common": "git+https://github.com/Kompakkt/Common.git#b6deb1638df76cd50e7101267f5f0d28973ec21a",
       "@kompakkt/komponents": "git+https://github.com/Kompakkt/Komponents.git#2368fff192ba9a268b25503520739e41d9d3517b"
     }
   },

@@ -1,15 +1,15 @@
 import { Component, computed, input } from '@angular/core';
-
 import { IContact, IInstitution, IPerson, isContact, isInstitution } from '@kompakkt/common';
-import { DetailInstitutionComponent } from '../detail-institution/detail-institution.component';
-import { FluentPipe } from 'src/app/pipes/fluent.pipe';
-import { MatMenuModule } from '@angular/material/menu';
+import { ProfileCardComponent } from '../../profile-card/profile-card.component';
+import { MatIconModule } from '@angular/material/icon';
+import { MatChipsModule } from '@angular/material/chips';
+import { DEFAULT_ROLES, formatRoleLabel } from '../../metadata/agents/shared';
 
 @Component({
   selector: 'app-detail-person',
   templateUrl: './detail-person.component.html',
   styleUrls: ['./detail-person.component.scss'],
-  imports: [DetailInstitutionComponent, FluentPipe, MatMenuModule],
+  imports: [MatIconModule, MatChipsModule, ProfileCardComponent],
 })
 export class DetailPersonComponent {
   person = input.required<IPerson>();
@@ -47,4 +47,10 @@ export class DetailPersonComponent {
   imageUrl = computed(() => {
     return '/assets/kompakkt-logo-cube.svg';
   });
+
+  // Defaults resolve to their translation key, custom roles are passed through as-is
+  roleKey(role: string): string {
+    const defaultRole = DEFAULT_ROLES.find(entry => entry.type === role);
+    return defaultRole?.value ?? formatRoleLabel(role);
+  }
 }

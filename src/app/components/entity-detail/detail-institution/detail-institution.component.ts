@@ -1,14 +1,14 @@
 import { Component, computed, input } from '@angular/core';
 
 import { IAddress, IInstitution, isAddress } from '@kompakkt/common';
-import { FluentPipe } from 'src/app/pipes/fluent.pipe';
-import { MatMenuModule } from '@angular/material/menu';
+import { MatChipsModule } from '@angular/material/chips';
+import { ProfileCardComponent } from '../../profile-card/profile-card.component';
 
 @Component({
   selector: 'app-detail-institution',
   templateUrl: './detail-institution.component.html',
   styleUrls: ['./detail-institution.component.scss'],
-  imports: [FluentPipe, MatMenuModule],
+  imports: [MatChipsModule, ProfileCardComponent],
 })
 export class DetailInstitutionComponent {
   institution = input.required<IInstitution>();
@@ -27,9 +27,5 @@ export class DetailInstitutionComponent {
       isAddress(value),
     );
     return firstContactRef;
-  });
-
-  imageUrl = computed(() => {
-    return '/assets/kompakkt-logo-cube.svg';
   });
 }

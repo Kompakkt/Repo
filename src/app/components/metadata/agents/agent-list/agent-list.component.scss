@@ -1,7 +1,27 @@
-.black-text {
-  color: black;
+app-profile-card:not(:last-child) {
+  margin-bottom: 10px;
 }
 
-.accent-text {
-  color: #e91e63 !important;
+::ng-deep {
+  .mat-mdc-chip-grid.roles .mdc-evolution-chip-set__chips {
+    margin: unset !important;
+  }
+}
+
+.contact {
+  p {
+    margin: 0;
+    line-height: 1.3;
+  }
+}
+
+.address {
+  span + span {
+    margin-left: 0.5rem;
+  }
+
+  p {
+    margin: 0;
+    line-height: 1.3;
+  }
 }

@@ -108,6 +108,7 @@ k_grid-element-badge-private = Private
 
 # src/app/components/uploaded-by/uploaded-by.component.html
 k_uploaded-by-heading = Published by
+k_uploaded-by-timestamp = Published at { $date }
 
 # Alt text of profile and agent pictures, used by multiple components
 k_profile-image-alt = Profile picture of { $name }
@@ -170,6 +171,18 @@ k_register-dialog-submit = Create new account
 k_register-dialog-has-account-hint = Already have an account?
 k_register-dialog-login-link = Login
 
+k_onboarding-dialog-title = Complete your account
+k_onboarding-dialog-explanation = Your chosen authentication method did not provide some of the required fields for our service. Please enter them below to finish setting up your account.
+k_onboarding-dialog-prename-label = First name
+k_onboarding-dialog-surname-label = Last name
+k_onboarding-dialog-prename-required = Please enter your first name
+k_onboarding-dialog-surname-required = Please enter your last name
+k_onboarding-dialog-confirm-label = I understand that these details cannot be changed at a later point
+k_onboarding-dialog-submit = Complete setup
+k_onboarding-dialog-error-submit = Failed to complete onboarding. Please try again.
+k_onboarding-dialog-success-text = Your account has been set up successfully. Welcome to Kompakkt!
+k_onboarding-dialog-close = Close
+
 # src/app/dialogs/profile-page-edit/profile-page-edit.component.html
 k_profile-page-edit-title-profile = Edit profile
 k_profile-page-edit-title-organization = Edit organizational profile
@@ -230,7 +243,6 @@ k_agents-street-label = Street
 k_agents-number-label = Number
 k_agents-building-label = Building
 k_agents-profile-label = Associated profile
-k_agents-profile-label = Associated profile
 k_agents-autocomplete-you-hint = (you)
 k_agents-autocomplete-already-added-hint = (already added, see below to edit)
 k_agents-role-selection-heading = Assigned role(s)
@@ -242,11 +254,6 @@ k_agents-add-button = Add
 # src/app/components/metadata/agents/shared.ts
 k_agents-role-default-rights-owner = Rightsowner
 k_agents-role-default-contact-person = Contact person
-
-# src/app/components/metadata/agents/agent-list/agent-list.component.html
-k_agent-list-rights-owner-heading = Rightsowner:*
-k_agent-list-contact-person-heading = Contact person:*
-k_agent-list-custom-role-heading = { $role }:
 
 # src/app/components/metadata/address/address.component.html
 k_address-country-label = Country
@@ -387,8 +394,10 @@ k_profile-page-tab-objects = Objects
 k_profile-page-tab-drafts = Drafts
 k_profile-page-tab-collections = Collections
 
+# src/app/components/profile-card/profile-card.component.ts
+k_profile-card-component-click-hint = Click to open profile in new tab
+
 # src/app/pages/profile-page/compilations/compilations.component.html
-k_profile-compilations-edit-collection-button = Edit collection
 k_profile-compilations-remove-objects-button = Remove objects
 k_profile-compilations-empty-no-match = No collections found matching your filter criteria
 k_profile-compilations-empty-none = You do not have any collections and are not participating in any collections by others
@@ -530,8 +539,6 @@ k_manage-ownership-transfer-heading = Transfer ownership to:
 k_manage-ownership-profile-search-label = Search for a profile
 k_manage-ownership-profiles-loading = Search for a profile...
 k_manage-ownership-empty = No data available
-k_manage-ownership-profile-image-alt = Profile image
-k_manage-ownership-open-profile-tooltip = Open profile in a new tab
 k_manage-ownership-no-description = No description
 k_manage-ownership-transfer-button = Transfer
 

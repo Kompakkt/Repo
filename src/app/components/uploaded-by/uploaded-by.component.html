@@ -1,20 +1,14 @@
-@if (profile(); as profile) {
+@if (profileId(); as profileId) {
   <div class="uploaded-by">
     <p class="title">{{ 'k_uploaded-by-heading' | fluent }}</p>
-    <a class="profile-card" [routerLink]="['/profile', profile.type, profile._id]">
-      <div class="profile-image">
-        <img
-          [src]="imageUrl()"
-          [alt]="'k_profile-image-alt' | fluent: { name: name() }"
-          appAnimatedImage
-        />
-      </div>
-      <div class="profile-text">
-        <span class="profile-name">{{ name() }}</span>
-        @if (description(); as description) {
-          <span class="profile-description">{{ description }}</span>
-        }
-      </div>
-    </a>
+    <app-profile-card #card [profileId]="profileId" [fallbackName]="creatorName()">
+      @if (creationDate(); as creationDate) {
+        <div belowName>
+          <span>{{
+            'k_uploaded-by-timestamp' | fluent: { date: creationDate | date: 'medium' }
+          }}</span>
+        </div>
+      }
+    </app-profile-card>
   </div>
 }

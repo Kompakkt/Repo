@@ -46,6 +46,7 @@ import { EmbedObjectDialogComponent } from '../dialogs/embed-object-dialog/embed
 import { NewsDialogComponent } from '../dialogs/news-dialog/news-dialog.component';
 import type { INewsItem } from '@kompakkt/common';
 import { RegisterDialogComponent } from '../dialogs/register-dialog/register-dialog.component';
+import { OnboardingDialogComponent } from '../dialogs/onboarding-dialog/onboarding-dialog.component';
 import { EditEntityDialogComponent } from '../dialogs/edit-entity-dialog/edit-entity-dialog.component';
 import { VisibilityAndAccessDialogComponent } from '../dialogs/visibility-and-access-dialog/visibility-and-access-dialog.component';
 import { EventsService } from './events.service';
@@ -69,6 +70,10 @@ export class DialogHelperService {
 
   public openRegisterDialog() {
     return this.#dialog.open(RegisterDialogComponent);
+  }
+
+  public openOnboardingDialog() {
+    return this.#dialog.open(OnboardingDialogComponent, { disableClose: true });
   }
 
   public openEmbedDialog(data: IEntity | ICompilation) {

@@ -72,6 +72,7 @@ import { PrettyPrintContactRefPipe } from 'src/app/pipes/pretty-print-contact-re
 import { DEFAULT_ROLES, emptyRoleEntry, formatRoleLabel, RoleEntry } from './shared';
 import { AccountService } from 'src/app/services/account.service';
 import { BackendService } from 'src/app/services/backend.service';
+import { ProfileCardComponent } from '../../profile-card/profile-card.component';
 
 const withoutProps = <T, K extends keyof T>(obj: T, ...props: K[]): Omit<T, K> => {
   const copy = { ...obj };
@@ -161,6 +162,7 @@ type InstitutionModelKeys = UnwrappedModelKeys<InstitutionModel>;
     MostRecentContactRefPipe,
     PrettyPrintAddressPipe,
     PrettyPrintContactRefPipe,
+    ProfileCardComponent,
   ],
   templateUrl: './agents.component.html',
   styleUrl: './agents.component.scss',
@@ -305,6 +307,9 @@ export class AgentsComponent implements OnInit {
   });
 
   selectedAgent = signal<IPersonResolved | IInstitutionResolved | null>(null);
+
+  // setAgentInForm switches tabs programmatically; the resulting selectedTabChange must not reset the prefill
+  #skipNextTabReset = false;
 
   #selfAsPerson = computed(() => {
     const user = this.account.user();
@@ -547,13 +552,25 @@ export class AgentsComponent implements OnInit {
   #getAddress(): IAddress | undefined {
     const data = this.currentAgentForm().value();
     if (data.__kind !== 'institution') return undefined;
-    return { ...emptyAddress(), ...withoutProps(data, 'profile') };
+    return {
+      ...emptyAddress(),
+      street: data.street,
+      number: data.number,
+      building: data.building,
+      postcode: data.postal,
+      city: data.city,
+      country: data.country,
+    };
   }
 
   #getContactRef(): IContact | undefined {
     const data = this.currentAgentForm().value();
     if (data.__kind !== 'person') return undefined;
-    return { ...emptyContactRef(), ...withoutProps(data, 'profile') };
+    return {
+      ...emptyContactRef(),
+      mail: data.mail,
+      phonenumber: data.phoneNumber,
+    };
   }
 
   public updateCustomRole(role: RoleEntry, value: string) {
@@ -596,53 +613,45 @@ export class AgentsComponent implements OnInit {
     this.setAgentInForm(currentAgent, false);
   }
 
-  _onSelectedAgentEffectRef = effect(() => {
-    const agent = this.selectedAgent();
-    if (!agent) return;
+  onSelectAgent(agent: IPersonResolved | IInstitutionResolved) {
+    this.selectedAgent.set(agent);
     this.setAgentInForm(agent, true);
-  });
+  }
 
   setAgentInForm(agent: IPersonResolved | IInstitutionResolved, clearRoles: boolean) {
     if (isPerson(agent)) {
+      this.#skipNextTabReset = this.selectedTabIndex() !== 0;
       this.selectedTabIndex.set(0);
+      const entityContact = agent.contact_references[this.entityId()];
+      const contactRef = isContact(entityContact) ? entityContact : getMostRecentContactRef(agent);
+      this.currentAgentForm().value.set({
+        ...emptyPersonModel(),
+        prename: agent.prename,
+        surname: agent.name,
+        mail: contactRef?.mail ?? '',
+        phoneNumber: contactRef?.phonenumber ?? '',
+        profile: agent.profile ?? null,
+        __prefilled: !!contactRef,
+      });
     } else if (isInstitution(agent)) {
+      this.#skipNextTabReset = this.selectedTabIndex() !== 1;
       this.selectedTabIndex.set(1);
+      const entityAddress = agent.addresses[this.entityId()];
+      const address = isAddress(entityAddress) ? entityAddress : getMostRecentAddress(agent);
+      this.currentAgentForm().value.set({
+        ...emptyInstitutionModel(),
+        name: agent.name,
+        university: agent.university,
+        country: address?.country ?? '',
+        postal: address?.postcode ?? '',
+        city: address?.city ?? '',
+        street: address?.street ?? '',
+        number: address?.number ?? '',
+        building: address?.building ?? '',
+        profile: agent.profile ?? null,
+        __prefilled: !!address,
+      });
     }
-
-    this.currentAgentForm().value.update(v => {
-      if (v.__kind === 'person' && 'prename' in agent) {
-        const mostRecentContactRef = getMostRecentContactRef(agent);
-        if (mostRecentContactRef) {
-          return {
-            ...v,
-            prename: agent.prename,
-            surname: agent.name,
-            mail: mostRecentContactRef.mail,
-            phoneNumber: mostRecentContactRef.phonenumber,
-            profile: agent.profile ?? null,
-            __prefilled: true,
-          };
-        }
-      } else if (v.__kind === 'institution' && 'university' in agent) {
-        const mostRecentAdress = getMostRecentAddress(agent);
-        if (mostRecentAdress) {
-          return {
-            ...v,
-            name: agent.name,
-            university: agent.university,
-            country: mostRecentAdress.country,
-            postal: mostRecentAdress.postcode,
-            city: mostRecentAdress.city,
-            street: mostRecentAdress.street,
-            number: mostRecentAdress.number,
-            building: mostRecentAdress.building,
-            profile: agent.profile ?? null,
-            __prefilled: true,
-          };
-        }
-      }
-      return { ...v };
-    });
 
     const profileRef = agent.profile;
     if (profileRef) {
@@ -823,10 +832,15 @@ export class AgentsComponent implements OnInit {
 
   changeTab(event: MatTabChangeEvent) {
     this.selectedTabIndex.set(event.index);
+    if (this.#skipNextTabReset) {
+      this.#skipNextTabReset = false;
+      return;
+    }
     this.resetAgentForm();
   }
 
   resetAgentForm() {
+    this.#skipNextTabReset = false;
     this.selectedAgent.set(null);
     this.currentAgentForm().reset();
     this.currentAgentForm().value.set(

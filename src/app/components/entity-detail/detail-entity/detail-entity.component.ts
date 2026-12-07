@@ -4,6 +4,8 @@ import { Licences } from 'src/app/metadata/licences';
 import {
   ICreationTuple,
   IDigitalEntity,
+  IInstitution,
+  IPerson,
   IPhysicalEntity,
   isAddress,
   isDigitalEntity,
@@ -83,6 +85,14 @@ export class DetailEntityComponent {
   institutions = computed(() => {
     return this.entity().institutions.filter(i => isInstitution(i));
   });
+
+  personsAndInstitutions = computed(
+    () =>
+      [
+        ...this.persons().map(p => ({ kind: 'person', value: p })),
+        ...this.institutions().map(i => ({ kind: 'institution', value: i })),
+      ] as Array<{ kind: 'person'; value: IPerson } | { kind: 'institution'; value: IInstitution }>,
+  );
 
   hasPersonsOrInstitutions = computed(() => {
     return this.persons().length + this.institutions().length > 0;

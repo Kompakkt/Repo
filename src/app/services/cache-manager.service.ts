@@ -1,4 +1,4 @@
-import { Service } from '@angular/core';
+import { ResourceRef, Service } from '@angular/core';
 import { rxResource } from '@angular/core/rxjs-interop';
 import equal from 'fast-deep-equal';
 import { openDB, type IDBPDatabase } from 'idb';
@@ -52,9 +52,38 @@ export class CacheManagerService {
     );
   }
 
-  cachedResource<T>(key: () => string, retrieve: () => Promise<T | undefined>) {
+  // Overload cachedResource to accept either just a retrieve method, or full rxResource options
+  cachedResource<T>(
+    key: () => string,
+    retrieve: () => Promise<T | undefined>,
+  ): ResourceRef<T | null>;
+  cachedResource<T, P>(options: {
+    params: () => P;
+    key: (params: P) => string;
+    retrieve: (params: P) => Promise<T | undefined>;
+  }): ResourceRef<T | null>;
+  cachedResource<T, P>(
+    keyOrOptions:
+      | (() => string)
+      | {
+          params: () => P;
+          key: (params: P) => string;
+          retrieve: (params: P) => Promise<T | undefined>;
+        },
+    retrieve?: () => Promise<T | undefined>,
+  ) {
+    if (typeof keyOrOptions === 'function') {
+      return rxResource({
+        stream: () =>
+          this.getItem$<T>(keyOrOptions(), retrieve).pipe(map(v => (v === undefined ? null : v))),
+      });
+    }
     return rxResource({
-      stream: () => this.getItem$<T>(key(), retrieve).pipe(map(v => v ?? null)),
+      params: keyOrOptions.params,
+      stream: ({ params }) =>
+        this.getItem$<T>(keyOrOptions.key(params), () => keyOrOptions.retrieve(params)).pipe(
+          map(v => (v === undefined ? null : v)),
+        ),
     });
   }
 }

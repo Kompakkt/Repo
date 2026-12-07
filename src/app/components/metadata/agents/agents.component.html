@@ -120,11 +120,14 @@
           (optionSelected)="selectProfile($event)"
         >
           @for (profile of profileOptions(); track profile._id) {
-            <mat-option [value]="profile">
-              @if (ownProfileIds().has(profile._id)) {
-                <small class="text-blue">{{ 'k_agents-autocomplete-you-hint' | fluent }}</small>
-              }
-              {{ profile.displayName }}
+            <mat-option [value]="profile" class="profile-option">
+              <app-profile-card [clickable]="false" [profileId]="profile._id" [small]="true">
+                @if (ownProfileIds().has(profile._id)) {
+                  <div belowName>
+                    <small class="text-blue">{{ 'k_agents-autocomplete-you-hint' | fluent }}</small>
+                  </div>
+                }
+              </app-profile-card>
             </mat-option>
           }
         </mat-autocomplete>
@@ -313,5 +316,5 @@
 <app-agent-list
   [entity]="entity()"
   [(agents)]="agentsModel"
-  (selectAgent)="selectedAgent.set($event)"
+  (selectAgent)="onSelectAgent($event)"
 />

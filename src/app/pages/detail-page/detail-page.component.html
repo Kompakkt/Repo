@@ -24,7 +24,7 @@
       </div>
 
       <div class="block footer">
-        <app-uploaded-by [creator]="element.creator" />
+        <app-uploaded-by [creator]="element.creator" [creationDate]="element.__createdAt" />
         @if (element.__updatedAt; as updatedAt) {
           <p class="last-edited">
             {{ 'k_detail-page-last-edited-label' | fluent }} {{ updatedAt | date: 'medium' }}

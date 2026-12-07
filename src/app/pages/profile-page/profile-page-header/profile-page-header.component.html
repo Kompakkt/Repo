@@ -2,14 +2,14 @@
   <div id="profile-page-header-image" class="profile-header-image">
     <img
       [src]="imageUrl()"
-      [alt]="'k_profile-image-alt' | fluent: { name: availableName() }"
+      [alt]="'k_profile-image-alt' | fluent: { name: fullName() }"
       appAnimatedImage
     />
   </div>
 
   <div class="profile-data">
     <div class="profile-header-row">
-      <h1>{{ availableName() }}</h1>
+      <h1>{{ fullName() }}</h1>
 
       @if (isOwnProfile()) {
         <button mat-flat-button class="pill" color="primary" (click)="editProfile.emit()">

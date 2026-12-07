@@ -2,7 +2,8 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  width: 320px;
+  min-width: 320px;
+  width: 100%;
 }
 
 .titleAndClose {
@@ -77,4 +78,10 @@ div.auth-divider-pre-slot {
     text-transform: lowercase;
     font-size: 0.9rem;
   }
+}
+
+div.alternative-auth-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }

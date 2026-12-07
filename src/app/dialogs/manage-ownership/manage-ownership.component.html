@@ -68,45 +68,29 @@
 }
 
 @if (targetProfile(); as targetProfile) {
-  <div class="profile-card">
-    <div class="profile-card-header">
-      <div class="profile-avatar">
-        <img
-          [src]="profileImageUrl(targetProfile)"
-          [alt]="'k_manage-ownership-profile-image-alt' | fluent"
-        />
-      </div>
-      <div class="name-stack">
-        <span>{{ targetProfile.displayName }}</span>
-        <small>{{ profileTypeLabel(targetProfile) | fluent }}</small>
-      </div>
-      <div class="profile-card-actions">
-        <a
-          mat-icon-button
-          [routerLink]="['/profile', targetProfile.type, targetProfile._id]"
-          target="_blank"
-          rel="noopener noreferrer"
-          [matTooltip]="'k_manage-ownership-open-profile-tooltip' | fluent"
-        >
-          <mat-icon>open_in_new</mat-icon>
-        </a>
-        <button mat-icon-button (click)="removeTarget()">
-          <mat-icon color="warn">close</mat-icon>
-        </button>
-      </div>
+  <app-profile-card #card [profileId]="targetProfile._id">
+    <div belowName>
+      <small>{{ profileTypeLabel(targetProfile) | fluent }}</small>
+    </div>
+    <div class="actions" actions>
+      <button mat-icon-button (click)="removeTarget()">
+        <mat-icon color="warn">close</mat-icon>
+      </button>
     </div>
 
     <div class="profile-meta">
-      @if (targetProfile.location) {
-        <span class="profile-location">
-          <mat-icon>place</mat-icon>{{ targetProfile.location }}
-        </span>
+      @if (card.profile()?.location; as location) {
+        <span class="profile-location"> <mat-icon>place</mat-icon>{{ location }} </span>
       }
-      <p class="profile-description" [class.placeholder]="!targetProfile.description">
-        {{ targetProfile.description || ('k_manage-ownership-no-description' | fluent) }}
-      </p>
+      @if (card.profile()?.description; as description) {
+        <p class="profile-description">{{ description }}</p>
+      } @else {
+        <p class="profile-description placeholder">
+          {{ 'k_manage-ownership-no-description' | fluent }}
+        </p>
+      }
     </div>
-  </div>
+  </app-profile-card>
 }
 
 <div class="end-dialog-buttons">

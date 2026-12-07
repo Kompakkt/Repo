@@ -80,8 +80,12 @@ const findKeysNotMatchingDefault = (locale: string) => {
   const bundle = fluentBundles[locale];
   if (!bundle) return [];
   return {
-    missingInDefault: [...bundle._messages].filter(([key]) => !defaultBundle._messages.has(key)),
-    missingInLocale: [...defaultBundle._messages].filter(([key]) => !bundle._messages.has(key)),
+    missingInDefault: [...bundle._messages]
+      .filter(([key]) => !defaultBundle._messages.has(key))
+      .map(([key]) => key),
+    missingInLocale: [...defaultBundle._messages]
+      .filter(([key]) => !bundle._messages.has(key))
+      .map(([key]) => key),
   };
 };
 

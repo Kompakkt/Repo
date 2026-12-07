@@ -1,0 +1,41 @@
+<div
+  class="agent-image"
+  (click)="onClick()"
+  [matTooltip]="
+    hasProfileUrl() && clickable() ? ('k_profile-card-component-click-hint' | fluent) : ''
+  "
+>
+  @if (showSkeleton()) {
+    <div class="skeleton avatar"></div>
+  } @else {
+    <img
+      [src]="imageUrl()"
+      [alt]="'k_profile-image-alt' | fluent: { name: fullName() }"
+      appAnimatedImage
+    />
+  }
+</div>
+<div class="center">
+  @if (showSkeleton()) {
+    <div class="skeleton name-bar"></div>
+  } @else {
+    <div
+      class="name"
+      (click)="onClick()"
+      [matTooltip]="
+        hasProfileUrl() && clickable() ? ('k_profile-card-component-click-hint' | fluent) : ''
+      "
+    >
+      {{ fullName() }}
+    </div>
+  }
+  <div class="below-name">
+    <ng-content select="[belowName]" />
+  </div>
+</div>
+<div class="actions">
+  <ng-content select="[actions]" />
+</div>
+<div class="profile-card-content">
+  <ng-content />
+</div>

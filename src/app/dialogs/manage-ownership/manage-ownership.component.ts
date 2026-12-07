@@ -21,12 +21,12 @@ import {
 } from '@kompakkt/common';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
-import { getServerUrl } from 'src/app/util/get-server-url';
 import { form, FormField } from '@angular/forms/signals';
 import { BackendService } from 'src/app/services/backend.service';
 import { AccountService } from 'src/app/services/account.service';
 import { DialogHelperService } from 'src/app/services/dialog-helper.service';
 import { SnackbarService } from 'src/app/services/snackbar.service';
+import { ProfileCardComponent } from 'src/app/components/profile-card/profile-card.component';
 
 @Component({
   selector: 'app-manage-ownership',
@@ -42,6 +42,7 @@ import { SnackbarService } from 'src/app/services/snackbar.service';
     FluentPipe,
     OutlinedInputComponent,
     RouterLink,
+    ProfileCardComponent,
   ],
   templateUrl: './manage-ownership.component.html',
   styleUrl: './manage-ownership.component.scss',
@@ -122,12 +123,6 @@ export class ManageOwnershipComponent {
     const profile = event.option.value as IPublicProfile;
     this.targetProfile.set(profile);
     this.targetUserId.set(await this.#resolveTargetUserId(profile));
-  }
-
-  public profileImageUrl(profile: IPublicProfile): string {
-    const imageUrl = profile.imageUrl;
-    if (!imageUrl) return '/assets/kompakkt-logo-cube.svg';
-    return imageUrl.startsWith('data:') ? imageUrl : getServerUrl(imageUrl);
   }
 
   public profileTypeLabel(profile: IPublicProfile): string {

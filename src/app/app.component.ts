@@ -8,8 +8,11 @@ import {
   viewChild,
 } from '@angular/core';
 import { MatSidenavModule } from '@angular/material/sidenav';
+import { firstValueFrom } from 'rxjs';
+import { MatDialogRef } from '@angular/material/dialog';
 import { RouterOutlet } from '@angular/router';
 import { CustomBrandingPlugin } from '@kompakkt/plugins/custom-branding';
+import { UserFlag } from '@kompakkt/common';
 import { FooterComponent } from './components/navigation/footer/footer.component';
 import { NavbarComponent } from './components/navigation/navbar/navbar.component';
 import { SidenavContainerComponent } from './components/sidenav-container/sidenav-container.component';
@@ -17,6 +20,7 @@ import { NotificationAreaComponent } from './components/notification-area/notifi
 import { environment } from 'src/environment';
 import { MatButtonModule } from '@angular/material/button';
 import { AccountService } from './services/account.service';
+import { DialogHelperService } from './services/dialog-helper.service';
 import { SnackbarService } from './services/snackbar.service';
 import { QueryActionService } from './services/query-action.service';
 
@@ -43,6 +47,7 @@ export class AppComponent implements AfterViewInit {
   #account = inject(AccountService);
   #snackbar = inject(SnackbarService);
   #queryAction = inject(QueryActionService);
+  #dialogHelper = inject(DialogHelperService);
   #customBrandingPlugin = inject<CustomBrandingPlugin>(CustomBrandingPlugin.providerToken, {
     optional: true,
   });
@@ -56,7 +61,24 @@ export class AppComponent implements AfterViewInit {
     'isDevelopmentInstance' in environment && !!environment.isDevelopmentInstance,
   );
 
+  #onboardingDialogRef = signal<MatDialogRef<unknown> | undefined>(undefined);
+  #onboardingReopenNonce = signal(0);
+
   constructor() {
+    effect(() => {
+      const user = this.#account.user();
+      this.#onboardingReopenNonce();
+      if (!user || !user.flags?.includes(UserFlag.needsOnboarding)) return;
+      if (this.#onboardingDialogRef()) return;
+
+      const ref = this.#dialogHelper.openOnboardingDialog();
+      this.#onboardingDialogRef.set(ref);
+      void firstValueFrom(ref.afterClosed()).then(() => {
+        this.#onboardingDialogRef.set(undefined);
+        this.#onboardingReopenNonce.update(n => n + 1);
+      });
+    });
+
     effect(() => {
       const settings = this.#customBrandingPlugin?.settings();
       if (settings?.customBrandColors)

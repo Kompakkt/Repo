@@ -1,55 +1,26 @@
 @if (person(); as person) {
-  <div class="person-card" [matMenuTriggerFor]="personMenu" #trigger="matMenuTrigger">
-    <div class="agent-image">
-      <img
-        [src]="imageUrl()"
-        [alt]="'k_profile-image-alt' | fluent: { name: fullName() }"
-        appAnimatedImage
-      />
-    </div>
-    <div>
-      <p>{{ person.prename }} {{ person.name }}</p>
-      @if (roles(); as roles) {
-        <p class="capitalize format-title-agents">
-          @for (role of roles; track role; let last = $last) {
-            {{ role }}{{ last ? '' : ',' }}
-          }
-        </p>
-      }
-    </div>
-  </div>
+  <app-profile-card [profileId]="person.profile?.profileId" [agent]="person">
+    @if (roles(); as roles) {
+      <mat-chip-set class="roles">
+        @for (role of roles; track role) {
+          <mat-chip class="capitalize"> {{ role }} </mat-chip>
+        }
+      </mat-chip-set>
+    }
 
-  <mat-menu #personMenu="matMenu" class="person-menu" xPosition="after">
-    <div class="person-menu-content" (click)="$event.stopPropagation()">
-      <div class="agent-image">
-        <img
-          [src]="imageUrl()"
-          [alt]="'k_profile-image-alt' | fluent: { name: fullName() }"
-          appAnimatedImage
-        />
-      </div>
-      <div class="menu-text">
-        <p class="menu-title">{{ person.prename }} {{ person.name }}</p>
-        @if (contactRef(); as contact) {
-          @if (contact.mail) {
-            <p>{{ contact.mail }}</p>
-          }
-          @if (contact.note) {
-            <p>{{ contact.note }}</p>
-          }
-          @if (contact.phonenumber) {
-            <p>{{ contact.phonenumber }}</p>
-          }
+    @if (contactRef(); as contact) {
+      <div class="contact">
+        <small>Contact</small>
+        @if (contact.mail) {
+          <p>{{ contact.mail }}</p>
+        }
+        @if (contact.note) {
+          <p>{{ contact.note }}</p>
+        }
+        @if (contact.phonenumber) {
+          <p>{{ contact.phonenumber }}</p>
         }
       </div>
-    </div>
-  </mat-menu>
-
-  @if (institutions(); as institutions) {
-    <div class="block">
-      @for (institution of institutions; track institution) {
-        <app-detail-institution [institution]="institution" />
-      }
-    </div>
-  }
+    }
+  </app-profile-card>
 }

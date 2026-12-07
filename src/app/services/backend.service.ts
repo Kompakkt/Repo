@@ -667,6 +667,14 @@ export class BackendService {
     });
   }
 
+  async completeOnboarding(prename: string, surname: string) {
+    return this.createPost('/server/user-management/onboarding/complete', {
+      body: { prename, surname },
+      pathParams: {},
+      queryParams: {},
+    });
+  }
+
   // API V2
   async getUserDataPersons(options: { depth?: number; full?: boolean; profileId?: string }) {
     return this.createGet('/server/api/v2/user-data/get-collection/person', {

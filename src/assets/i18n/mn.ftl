@@ -170,6 +170,8 @@ k_grid-element-badge-private = частный
 
 k_uploaded-by-heading = Опубликовано издательством
 
+k_uploaded-by-timestamp = Опубликовано { $date }
+
 k_profile-image-alt = Портретный снимок { $name }
 
 k_logo-custom-alt = Индивидуальный логотип Kompakkt
@@ -245,6 +247,18 @@ k_register-dialog-submit = Создать новый аккаунт
 k_register-dialog-has-account-hint = Уже есть учётная запись?
 
 k_register-dialog-login-link = Войти
+
+k_onboarding-dialog-title = Завершить настройку аккаунта
+k_onboarding-dialog-explanation = Выбранный способ аутентификации не предоставил некоторые обязательные поля нашего сервиса. Введите их ниже, чтобы завершить настройку аккаунта.
+k_onboarding-dialog-prename-label = Имя
+k_onboarding-dialog-surname-label = Фамилия
+k_onboarding-dialog-prename-required = Введите ваше имя
+k_onboarding-dialog-surname-required = Введите вашу фамилию
+k_onboarding-dialog-confirm-label = Я понимаю, что эти данные нельзя будет изменить позже
+k_onboarding-dialog-submit = Завершить настройку
+k_onboarding-dialog-error-submit = Не удалось завершить настройку. Попробуйте ещё раз.
+k_onboarding-dialog-success-text = Ваш аккаунт успешно настроен. Добро пожаловать в Kompakkt!
+k_onboarding-dialog-close = Закрыть
 
 k_profile-page-edit-title-profile = Редагувати профіль
 
@@ -368,12 +382,6 @@ k_agents-add-button = Додай
 k_agents-role-default-rights-owner = Власник прав
 
 k_agents-role-default-contact-person = Персона, с которой можно связаться
-
-k_agent-list-rights-owner-heading = Владелец прав:*
-
-k_agent-list-contact-person-heading = Контактная особа:*
-
-k_agent-list-custom-role-heading = { $role }:
 
 k_address-country-label = Страна
 
@@ -581,7 +589,7 @@ k_profile-page-tab-drafts = Наброски
 
 k_profile-page-tab-collections = Колекції
 
-k_profile-compilations-edit-collection-button = Редагувати колекцію
+k_profile-card-component-click-hint = Нажмите, чтобы открыть профиль в новой вкладке
 
 k_profile-compilations-remove-objects-button = Удалить объекты
 
@@ -832,10 +840,6 @@ k_manage-ownership-profile-search-label = Поиск профиля
 k_manage-ownership-profiles-loading = Поиск профиля...
 
 k_manage-ownership-empty = Данные отсутствуют
-
-k_manage-ownership-profile-image-alt = Изображение профиля
-
-k_manage-ownership-open-profile-tooltip = Открыть профиль в новой вкладке
 
 k_manage-ownership-no-description = Жодного опису
 

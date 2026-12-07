@@ -1,0 +1,47 @@
+<div class="titleRow">
+  <h3>{{ 'k_onboarding-dialog-title' | fluent }}</h3>
+</div>
+
+@if (!completed()) {
+  <p class="explanation">{{ 'k_onboarding-dialog-explanation' | fluent }}</p>
+
+  <app-outlined-input
+    [formField]="form.prename"
+    [label]="'k_onboarding-dialog-prename-label' | fluent"
+    autofillHint="given-name"
+    type="text"
+  />
+
+  <app-outlined-input
+    [formField]="form.surname"
+    [label]="'k_onboarding-dialog-surname-label' | fluent"
+    autofillHint="last-name"
+    type="text"
+  />
+
+  <app-combined-form-errors [form]="form" [kinds]="['required', 'serverError']" />
+
+  <mat-checkbox [checked]="confirmed()" (change)="confirmed.set($event.checked)">
+    {{ 'k_onboarding-dialog-confirm-label' | fluent }}
+  </mat-checkbox>
+
+  <div class="submitRow">
+    <button
+      mat-flat-button
+      type="submit"
+      color="primary"
+      (click)="trySubmit()"
+      [disabled]="form().invalid() || form().submitting() || !confirmed()"
+    >
+      {{ 'k_onboarding-dialog-submit' | fluent }}
+    </button>
+  </div>
+} @else {
+  <p class="success">{{ 'k_onboarding-dialog-success-text' | fluent }}</p>
+
+  <div class="submitRow">
+    <button mat-flat-button type="button" color="primary" (click)="close()">
+      {{ 'k_onboarding-dialog-close' | fluent }}
+    </button>
+  </div>
+}

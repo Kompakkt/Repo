@@ -224,6 +224,7 @@ export class AccountService {
       canModifyNews: user?.flags?.includes(UserFlag.canModifyNews) ?? false,
       testingCanManageOrganizations:
         user?.flags?.includes(UserFlag.testingCanManageOrganizations) ?? false,
+      needsOnboarding: user?.flags?.includes(UserFlag.needsOnboarding) ?? false,
     };
   });
 
