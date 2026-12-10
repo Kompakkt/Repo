@@ -30,14 +30,13 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
 import {
   EntityAccessRole,
-  IContact,
   IEntity,
   IEntitySettings,
   IFile,
   CreatorField,
   isEntitySettings,
   isDigitalEntity,
-  IDigitalEntityResolved,
+  IDigitalEntity,
   IEntityResolved,
 } from '@kompakkt/common';
 import { ExtenderSlotManager } from '@kompakkt/plugins/extender';
@@ -98,7 +97,7 @@ const emptyEntity = ({
   _id: string;
   name: string;
   creator: CreatorField;
-  relatedDigitalEntity: IDigitalEntityResolved;
+  relatedDigitalEntity: IDigitalEntity;
   mediaType: string;
 }): IEntityResolved =>
   ({
@@ -205,7 +204,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
     validationErrors: [],
   });
 
-  digitalEntity = model<IDigitalEntityResolved>(emptyDigitalEntity());
+  digitalEntity = model<IDigitalEntity>(emptyDigitalEntity());
   digitalEntityForm = form(this.digitalEntity, _ => {
     applyWhen(
       _,
@@ -398,14 +397,6 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
     });*/
   }
 
-  getMail(contactReferences: Record<string, IContact>): string | null {
-    if (!contactReferences) {
-      return null;
-    }
-    const mail = Object.values(contactReferences)[0];
-    return mail?.mail || null;
-  }
-
   serverEntityFinished = computed(() => this.serverEntity()?.finished);
 
   isDigitalEntityValid = computed(() => {
@@ -467,7 +458,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
       const { relatedDigitalEntity } = entity;
       this.serverEntity.set(entity);
       console.log('AddEntityWizard DialogData', this.dialogData, relatedDigitalEntity);
-      this.digitalEntity.set(structuredClone(relatedDigitalEntity as IDigitalEntityResolved));
+      this.digitalEntity.set(structuredClone(relatedDigitalEntity as IDigitalEntity));
       this.entitySettings.set(
         this.dialogData.settings.preview !== '' ? { ...this.dialogData.settings } : undefined,
       );
@@ -496,7 +487,7 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
       viewContainerRef: this.#viewContainerRef,
     }).subscribe(slotEvent => {
       const { detail } = slotEvent.event as CustomEvent<{
-        entity: IDigitalEntityResolved;
+        entity: IDigitalEntity;
         isValid: boolean;
         validationErrors?: ValidationError[];
       }>;
@@ -689,7 +680,9 @@ export class CreateNewEntityComponent implements AfterViewInit, OnInit, OnDestro
 
     if (!settings || !visibilitySettings) return;
 
-    digitalEntity.phyObjs = digitalEntity.phyObjs.filter(obj => isPhysicalEntityValid(obj));
+    if (digitalEntity.phyObjs && !isPhysicalEntityValid(digitalEntity.phyObjs)) {
+      delete digitalEntity.phyObjs;
+    }
 
     const serverEntityResult = await this.#backend
       .pushDigitalEntity(digitalEntity)

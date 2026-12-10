@@ -1,18 +1,17 @@
 import ObjectID from 'bson-objectid';
 import {
   IAddress,
-  IBaseEntityResolved,
+  IBaseEntity,
   IContact,
   ICreationTuple,
   IDescriptionValueTuple,
-  IDigitalEntityResolved,
+  IDigitalEntity,
   IDimensionTuple,
   IFile,
-  IInstitutionResolved,
-  IPersonResolved,
-  IPhysicalEntityResolved,
+  IInstitution,
+  IPerson,
+  IPhysicalEntity,
   IPlaceTuple,
-  ITag,
   ITypeValueTuple,
 } from '@kompakkt/common';
 import { isFreeLicence } from './licences';
@@ -32,14 +31,11 @@ const emptyProps = (arr: unknown[], props?: string[]) =>
     return false;
   });
 
-export const entityHasRole = (
-  { persons, institutions, _id }: IBaseEntityResolved,
-  role: string,
-): boolean => {
-  return [...persons, ...institutions].some(a => a.roles[_id.toString()].includes(role));
+export const entityHasRole = ({ persons, institutions }: IBaseEntity, role: string): boolean => {
+  return [...persons, ...institutions].some(a => a.roles.includes(role));
 };
 
-const emptyBaseEntity = (): IBaseEntityResolved =>
+const emptyBaseEntity = (): IBaseEntity =>
   ({
     _id: getObjectId(),
     extensions: {},
@@ -52,8 +48,8 @@ const emptyBaseEntity = (): IBaseEntityResolved =>
     metadata_files: [],
     persons: [],
     institutions: [],
-  }) satisfies IBaseEntityResolved;
-export const isBaseEntityValid = (entity: IBaseEntityResolved): boolean => {
+  }) satisfies IBaseEntity;
+export const isBaseEntityValid = (entity: Omit<IBaseEntity, '_id'>): boolean => {
   // Every entity needs a title
   if (empty(entity.title)) return false;
 
@@ -61,10 +57,10 @@ export const isBaseEntityValid = (entity: IBaseEntityResolved): boolean => {
   if (empty(entity.description)) return false;
 
   // Every person of an entity needs to be valid
-  if (entity.persons.some(p => !isPersonValid(p, entity._id))) return false;
+  if (entity.persons.some(p => !isPersonValid(p))) return false;
 
   // Every institution of an entity needs to be valid
-  if (entity.institutions.some(i => !isInstitutionValid(i, entity._id))) return false;
+  if (entity.institutions.some(i => !isInstitutionValid(i))) return false;
 
   // Any existing external identifier needs all fields filled
   if (emptyProps(entity.externalId)) return false;
@@ -84,7 +80,7 @@ export const isBaseEntityValid = (entity: IBaseEntityResolved): boolean => {
   return true;
 };
 
-export const emptyDigitalEntity = (): IDigitalEntityResolved =>
+export const emptyDigitalEntity = (): IDigitalEntity =>
   ({
     ...emptyBaseEntity(),
     type: '',
@@ -97,9 +93,8 @@ export const emptyDigitalEntity = (): IDigitalEntityResolved =>
     files: [],
     statement: '',
     objecttype: '',
-    phyObjs: [],
-  }) satisfies IDigitalEntityResolved;
-export const isDigitalEntityValid = (entity: IDigitalEntityResolved): boolean => {
+  }) satisfies IDigitalEntity;
+export const isDigitalEntityValid = (entity: IDigitalEntity): boolean => {
   if (!isBaseEntityValid(entity)) return false;
 
   const { persons, institutions, phyObjs } = entity;
@@ -115,7 +110,7 @@ export const isDigitalEntityValid = (entity: IDigitalEntityResolved): boolean =>
   if (!entityHasRole(entity, 'CONTACT_PERSON')) return false;
 
   // Every physical entity needs to be valid
-  if (phyObjs.some(p => !isPhysicalEntityValid(p))) return false;
+  if (phyObjs && !isPhysicalEntityValid(phyObjs)) return false;
 
   // Every digital entity needs a licence with attribution if neccessary
   if (!entity.licence || (!isFreeLicence(entity.licence) && !entity.licenceAttribution?.trim()))
@@ -161,7 +156,7 @@ export const FormFieldGroupKindKeys: Record<string, string> = Object.fromEntries
   ]),
 );
 
-export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolved>) => {
+export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntity>) => {
   validateTree(path, ctx => {
     const value = ctx.value();
     const errors = new Array<ValidationError>();
@@ -224,7 +219,7 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
   });
 
   validateTree(path, ctx => {
-    const value = ctx.value().phyObjs.at(0);
+    const value = ctx.value().phyObjs;
     if (!value) return;
     const allEmpty = empty(value.title) && empty(value.description) && empty(value.place.name);
     if (allEmpty) return;
@@ -251,30 +246,27 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntityResolve
   });
 };
 
-export const emptyPhysicalEntity = (): IPhysicalEntityResolved =>
-  ({
-    ...emptyBaseEntity(),
+export const emptyPhysicalEntity = (): IPhysicalEntity => {
+  const { _id, ...base } = emptyBaseEntity();
+  return {
+    ...base,
     place: {
       name: '',
       geopolarea: '',
       address: {
-        _id: getObjectId(),
         building: '',
         city: '',
         country: '',
         number: '',
         postcode: '',
         street: '',
-        creation_date: Date.now(),
       },
     },
     collection: '',
     dimensions: [],
-  }) satisfies IPhysicalEntityResolved;
-export const isPhysicalEntityValid = (
-  entity: IPhysicalEntityResolved,
-  allowEmpty = true,
-): boolean => {
+  } satisfies IPhysicalEntity;
+};
+export const isPhysicalEntityValid = (entity: IPhysicalEntity, allowEmpty = true): boolean => {
   const { title, description, place } = entity;
   const allEmpty = empty(title) && empty(description) && empty(place.name);
   const someEmpty = empty(title) || empty(description) || empty(place.name);
@@ -289,16 +281,15 @@ export const isPhysicalEntityValid = (
   return true;
 };
 
-export const emptyPerson = (): IPersonResolved =>
+export const emptyPerson = (): IPerson =>
   ({
     _id: getObjectId(),
     prename: '',
     name: '',
-    roles: {},
-    institutions: {},
-    contact_references: {},
-  }) satisfies IPersonResolved;
-export const isPersonValid = (person: IPersonResolved, entityId: string) => {
+    roles: [],
+    contactReference: emptyContactRef(),
+  }) satisfies IPerson;
+export const isPersonValid = (person: IPerson) => {
   const { prename, name } = person;
 
   // Every person needs a prename
@@ -308,89 +299,46 @@ export const isPersonValid = (person: IPersonResolved, entityId: string) => {
   if (empty(name)) return false;
 
   // Every person needs atleast 1 role
-  const roles = person.roles[entityId] ?? [];
-  if (empty(roles)) return false;
+  if (empty(person.roles)) return false;
 
   // Contact persons need a mail address
-  const contact = person.contact_references[entityId] as IContact | undefined;
-  const mail = contact?.mail ?? '';
-  if (roles?.includes('CONTACT_PERSON') && empty(mail)) return false;
-
-  // Every institution attached to a person needs to be valid
-  // Institutions in persons should only be shallow references, so they don't
-  // actually need to be valid
-  /*const institutions = Person.getRelatedInstitutions(person, entityId);
-  if (institutions.find(i => !Institution.checkIsValid(i, entityId))) return false;*/
+  const mail = person.contactReference?.mail ?? '';
+  if (person.roles.includes('CONTACT_PERSON') && empty(mail)) return false;
 
   return true;
 };
 
-const getMostRecentOf = <T extends { creation_date: number }>(
-  agent: IPersonResolved | IInstitutionResolved,
-  field: 'contact_references' | 'addresses',
-): T | undefined => {
-  const validityCheck = field === 'contact_references' ? isContactRefValid : isAddressValid;
-  let mostRecent: T | undefined;
-  for (const obj of Object.values(agent[field])) {
-    if (
-      typeof obj !== 'object' ||
-      obj === null ||
-      !('creation_date' in obj) ||
-      typeof obj.creation_date !== 'number'
-    )
-      continue;
-    if (!validityCheck(obj as any)) continue;
-    if (obj.creation_date > (mostRecent?.creation_date ?? 0)) mostRecent = obj as T;
-  }
-  return mostRecent;
-};
-
-export const getMostRecentContactRef = (person: IPersonResolved): IContact | undefined =>
-  getMostRecentOf(person, 'contact_references');
-export const getMostRecentAddress = (institution: IInstitutionResolved): IAddress | undefined =>
-  getMostRecentOf(institution, 'addresses');
-
-export const emptyInstitution = (): IInstitutionResolved =>
+export const emptyInstitution = (): IInstitution =>
   ({
     _id: getObjectId(),
     name: '',
     university: '',
-    roles: {},
-    notes: {},
-    addresses: {},
-  }) satisfies IInstitutionResolved;
-export const isInstitutionValid = (institution: IInstitutionResolved, entityId: string) => {
+    roles: [],
+    note: '',
+    address: emptyAddress(),
+  }) satisfies IInstitution;
+export const isInstitutionValid = (institution: IInstitution) => {
   // Every institution needs a name
   if (empty(institution.name)) return false;
 
   // Every institution needs atleast 1 role
-  const roles = institution.roles[entityId] ?? [];
-  if (empty(roles)) return false;
+  if (empty(institution.roles)) return false;
 
   // Every institution needs a valid address
-  const address = institution.addresses[entityId] as IAddress | undefined;
+  const address = institution.address;
   if (!address || !isAddressValid(address)) return false;
 
   return true;
 };
 
-export const emptyTag = (): ITag =>
-  ({
-    _id: getObjectId(),
-    value: '',
-  }) satisfies ITag;
-export const isTagValid = (tag: ITag): boolean => tag.value.trim().length > 0;
-
 export const emptyAddress = (): IAddress =>
   ({
-    _id: getObjectId(),
     building: '',
     number: '',
     street: '',
     postcode: '',
     city: '',
     country: '',
-    creation_date: Date.now(),
   }) satisfies IAddress;
 export const formatAddress = (address: IAddress) => {
   const lines = [
@@ -412,7 +360,6 @@ export const isAddressValid = (address: IAddress): boolean => {
 
 export const emptyContactRef = (): IContact =>
   ({
-    _id: getObjectId(),
     mail: '',
     phonenumber: '',
     note: '',
@@ -500,4 +447,4 @@ export const isFileTupleValid = (tuple: IFile) => {
   return true;
 };
 
-export type AnyEntity = IDigitalEntityResolved | IPhysicalEntityResolved;
+export type AnyEntity = IDigitalEntity | IPhysicalEntity;

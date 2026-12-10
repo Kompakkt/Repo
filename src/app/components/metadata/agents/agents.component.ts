@@ -30,10 +30,9 @@ import { AgentListComponent } from './agent-list/agent-list.component';
 import {
   IAddress,
   IContact,
-  IInstitutionResolved,
-  IPersonResolved,
+  IInstitution,
+  IPerson,
   IPublicProfile,
-  isAddress,
   isContact,
   isInstitution,
   isPerson,
@@ -62,8 +61,6 @@ import {
   emptyContactRef,
   emptyInstitution,
   emptyPerson,
-  getMostRecentAddress,
-  getMostRecentContactRef,
 } from 'src/app/metadata';
 import { MostRecentAddressPipe } from 'src/app/pipes/most-recent-address.pipe';
 import { PrettyPrintAddressPipe } from 'src/app/pipes/pretty-print-address.pipe';
@@ -174,23 +171,21 @@ export class AgentsComponent implements OnInit {
   #profileCache = inject(PublicProfileCacheService);
 
   entity = model.required<AnyEntity>();
-  entityId = computed(() => this.entity()._id);
-
   isPhysicalObject = input<boolean>(false);
 
   agentGroup = viewChild.required<MatTabGroup>('agentGroup');
 
-  agentsModel = model<Array<IPersonResolved | IInstitutionResolved>>([]);
+  agentsModel = model<Array<IPerson | IInstitution>>([]);
   agentsForm = form(this.agentsModel, path => {
     minLength(path, 1, { message: 'At least one agent is required' });
     validate(path, ({ value }) => {
       const agents = value();
-      if (!agents.some(a => a.roles[this.entity()._id].includes('CONTACT_PERSON')))
+      if (!agents.some(a => a.roles.includes('CONTACT_PERSON')))
         return {
           kind: 'required',
           message: 'At least one contact person is required',
         };
-      if (!agents.some(a => a.roles[this.entity()._id].includes('RIGHTS_OWNER')))
+      if (!agents.some(a => a.roles.includes('RIGHTS_OWNER')))
         return {
           kind: 'required',
           message: 'At least one rights owner is required',
@@ -299,14 +294,10 @@ export class AgentsComponent implements OnInit {
     const entity = this.entity();
     const agent = this.selectedAgent();
     if (!agent) return false;
-    return isAgentInEntity({
-      entity,
-      agent,
-      entityId: entity._id,
-    });
+    return isAgentInEntity({ entity, agent });
   });
 
-  selectedAgent = signal<IPersonResolved | IInstitutionResolved | null>(null);
+  selectedAgent = signal<IPerson | IInstitution | null>(null);
 
   // setAgentInForm switches tabs programmatically; the resulting selectedTabChange must not reset the prefill
   #skipNextTabReset = false;
@@ -314,109 +305,52 @@ export class AgentsComponent implements OnInit {
   #selfAsPerson = computed(() => {
     const user = this.account.user();
     if (!user) return null;
-    const entityId = this.entityId();
-    if (!entityId) return null;
-    const selfAsPerson = {
+    return {
       ...emptyPerson(),
       prename: user.prename,
       name: user.surname,
-    } as IPersonResolved;
-    selfAsPerson.contact_references[entityId] = {
-      ...emptyContactRef(),
-      mail: user.mail,
-    };
-    return selfAsPerson;
+      contactReference: { ...emptyContactRef(), mail: user.mail },
+    } satisfies IPerson;
   });
 
-  #personsResource = this.cache.cachedResource(
-    () => 'metadata-agents-persons',
-    () => this.backend.getUserDataPersons({ full: true }) as Promise<IPersonResolved[]>,
+  #agentsResource = this.cache.cachedResource(
+    () => 'metadata-agents',
+    () => this.backend.getAllAgents(),
   );
   #mappedPersons = computed(() => {
-    const persons = this.#personsResource.value() ?? [];
-    // De-duplication of suggested persons based on their contact references
-    const map = new Map<string, IPersonResolved>();
+    const persons = this.#agentsResource.value()?.persons ?? [];
+    // De-duplication of suggested persons based on their contact reference
+    const map = new Map<string, IPerson>();
     for (const person of persons) {
-      const pairs = Object.values(person.contact_references)
-        .filter(isContact)
-        .map(cr => withoutProps(cr, '_id', 'creation_date', 'note'))
-        .filter(pair => Object.values(pair).filter(_ => _).length > 0)
-        .flat();
-      for (const pair of pairs) {
-        const pairString = Object.values(pair).join('-');
-        map.set(pairString, {
-          ...person,
-          contact_references: {
-            ...person.contact_references,
-            [this.entityId()]: person.contact_references[this.entityId()] ?? {
-              ...emptyContactRef(),
-              mail: pair.mail,
-              phonenumber: pair.phonenumber,
-            },
-          },
-        });
-      }
+      const pair = withoutProps(person.contactReference, 'creation_date', 'note');
+      if (Object.values(pair).filter(_ => _).length === 0) continue;
+      const pairString = Object.values(pair).join('-');
+      map.set(pairString, { ...emptyPerson(), ...person });
     }
-    return Array.from(map.values()).map(p => ({
-      ...emptyPerson(),
-      ...p,
-    }));
+    return Array.from(map.values());
   });
   availablePersons = computed(() => {
     const persons = this.#mappedPersons();
     const self = this.#selfAsPerson();
     if (!self) return persons;
-    if (persons.find(p => getMostRecentContactRef(p)?.mail === getMostRecentContactRef(self)?.mail))
-      return persons;
+    if (persons.find(p => p.contactReference.mail === self.contactReference.mail)) return persons;
     // Prepend self as option
     return [self, ...persons];
   });
 
-  #institutionsResource = this.cache.cachedResource(
-    () => 'metadata-agents-institutions',
-    () => this.backend.getUserDataInstitutions({ full: true }) as Promise<IInstitutionResolved[]>,
-  );
   #mappedInstitutions = computed(() => {
-    const institutions = this.#institutionsResource.value() ?? [];
-    // De-duplication of suggested institutions based on their addresses
-    const map = new Map<string, IInstitutionResolved>();
+    const institutions = this.#agentsResource.value()?.institutions ?? [];
+    // De-duplication of suggested institutions based on their address
+    const map = new Map<string, IInstitution>();
     for (const institution of institutions) {
-      const pairs = Object.values(institution.addresses)
-        .filter(isAddress)
-        .map(cr => withoutProps(cr, '_id', 'creation_date'))
-        .filter(pair => Object.values(pair).filter(_ => _).length > 0)
-        .flat();
-      for (const pair of pairs) {
-        const pairString = Object.values(pair).join('-');
-        map.set(pairString, {
-          ...institution,
-          addresses: {
-            ...institution.addresses,
-            [this.entityId()]: institution.addresses[this.entityId()] ?? {
-              ...emptyAddress(),
-              building: pair.building,
-              number: pair.number,
-              street: pair.street,
-              postcode: pair.postcode,
-              city: pair.city,
-              country: pair.country,
-            },
-          },
-        });
-      }
+      const pair = institution.address;
+      if (Object.values(pair).filter(_ => _).length === 0) continue;
+      const pairString = Object.values(pair).join('-');
+      map.set(pairString, { ...emptyInstitution(), ...institution });
     }
-    return Array.from(map.values()).map(i => ({
-      ...emptyInstitution(),
-      ...i,
-    }));
+    return Array.from(map.values());
   });
   availableInstitutions = computed(() => this.#mappedInstitutions());
-
-  #tagsResource = this.cache.cachedResource(
-    () => 'metadata-agents-tags',
-    () => this.backend.getUserDataTags({}),
-  );
-  availableTags = computed(() => this.#tagsResource.value() ?? []);
 
   filteredPersons = computed(() => {
     const data = this.currentAgentForm().value();
@@ -613,17 +547,16 @@ export class AgentsComponent implements OnInit {
     this.setAgentInForm(currentAgent, false);
   }
 
-  onSelectAgent(agent: IPersonResolved | IInstitutionResolved) {
+  onSelectAgent(agent: IPerson | IInstitution) {
     this.selectedAgent.set(agent);
     this.setAgentInForm(agent, true);
   }
 
-  setAgentInForm(agent: IPersonResolved | IInstitutionResolved, clearRoles: boolean) {
+  setAgentInForm(agent: IPerson | IInstitution, clearRoles: boolean) {
     if (isPerson(agent)) {
       this.#skipNextTabReset = this.selectedTabIndex() !== 0;
       this.selectedTabIndex.set(0);
-      const entityContact = agent.contact_references[this.entityId()];
-      const contactRef = isContact(entityContact) ? entityContact : getMostRecentContactRef(agent);
+      const contactRef = agent.contactReference;
       this.currentAgentForm().value.set({
         ...emptyPersonModel(),
         prename: agent.prename,
@@ -631,13 +564,12 @@ export class AgentsComponent implements OnInit {
         mail: contactRef?.mail ?? '',
         phoneNumber: contactRef?.phonenumber ?? '',
         profile: agent.profile ?? null,
-        __prefilled: !!contactRef,
+        __prefilled: !!(contactRef?.mail || contactRef?.phonenumber),
       });
     } else if (isInstitution(agent)) {
       this.#skipNextTabReset = this.selectedTabIndex() !== 1;
       this.selectedTabIndex.set(1);
-      const entityAddress = agent.addresses[this.entityId()];
-      const address = isAddress(entityAddress) ? entityAddress : getMostRecentAddress(agent);
+      const address = agent.address;
       this.currentAgentForm().value.set({
         ...emptyInstitutionModel(),
         name: agent.name,
@@ -649,7 +581,7 @@ export class AgentsComponent implements OnInit {
         number: address?.number ?? '',
         building: address?.building ?? '',
         profile: agent.profile ?? null,
-        __prefilled: !!address,
+        __prefilled: !!(address?.street || address?.city || address?.postcode),
       });
     }
 
@@ -667,7 +599,7 @@ export class AgentsComponent implements OnInit {
 
     if (clearRoles) {
       this.clearRoleSelection();
-      const rolesToActivate = agent.roles[this.entityId()] ?? [];
+      const rolesToActivate = agent.roles;
       this.roleForm().value.update(roles =>
         roles.map(role => ({ ...role, checked: rolesToActivate.includes(role.type) })),
       );
@@ -676,30 +608,29 @@ export class AgentsComponent implements OnInit {
 
   public addNewAgentToEntity() {
     const data = this.currentAgentForm().value();
-    const entityId = this.entityId();
     const roles = this.#getCurrentRoleSelection();
     if (data.__kind === 'person') {
       const contactRef = this.#getContactRef();
       if (!contactRef) return;
-      const personInstance: IPersonResolved = {
+      const personInstance: IPerson = {
         ...emptyPerson(),
         prename: data.prename,
         name: data.surname,
+        profile: data.profile ?? null,
+        contactReference: contactRef,
+        roles,
       };
-      personInstance.profile = data.profile ?? null;
-      personInstance.contact_references[entityId] = contactRef;
-      personInstance.roles[entityId] = roles;
       this.agentsForm().value.update(arr => [...arr, personInstance]);
     } else if (data.__kind === 'institution') {
       const address = this.#getAddress();
       if (!address) return;
-      const institutionInstance: IInstitutionResolved = {
+      const institutionInstance: IInstitution = {
         ...emptyInstitution(),
         name: data.name,
+        profile: data.profile ?? null,
+        address,
+        roles,
       };
-      institutionInstance.profile = data.profile ?? null;
-      institutionInstance.addresses[entityId] = address;
-      institutionInstance.roles[entityId] = roles;
       this.agentsForm().value.update(arr => [...arr, institutionInstance]);
     }
     this.resetAgentForm();
@@ -731,7 +662,6 @@ export class AgentsComponent implements OnInit {
     const currentAgent = this.selectedAgent();
     const currentAgentId = currentAgent?._id.toString();
     const data = this.currentAgentForm().value();
-    const entityId = this.entityId();
 
     if (data.__kind === 'person') {
       this.agentsForm().value.update(arr => {
@@ -760,10 +690,13 @@ export class AgentsComponent implements OnInit {
           });
           return persons;
         }
-        person.contact_references[entityId] = contactRef;
-        const newPerson: IPersonResolved = { ...emptyPerson(), ...person };
-        newPerson.profile = data.profile ?? null;
-        newPerson.roles[entityId] = this.#getCurrentRoleSelection();
+        const newPerson: IPerson = {
+          ...emptyPerson(),
+          ...person,
+          contactReference: contactRef,
+          profile: data.profile ?? null,
+          roles: this.#getCurrentRoleSelection(),
+        };
         persons[index] = newPerson;
         return persons;
       });
@@ -787,19 +720,21 @@ export class AgentsComponent implements OnInit {
           return institutions;
         }
         const address = this.#getAddress();
-        if (!isAddress(address)) {
+        if (!address) {
           console.warn('Could not find address for institution in entity. No changes', {
             data,
             currentAgent,
           });
           return institutions;
         }
-        institution.addresses[entityId] = address;
-        institution.university = data.__kind === 'institution' ? data.university : '';
-
-        const newInstitution: IInstitutionResolved = { ...emptyInstitution(), ...institution };
-        newInstitution.profile = data.profile ?? null;
-        newInstitution.roles[entityId] = this.#getCurrentRoleSelection();
+        const newInstitution: IInstitution = {
+          ...emptyInstitution(),
+          ...institution,
+          university: data.university,
+          address,
+          profile: data.profile ?? null,
+          roles: this.#getCurrentRoleSelection(),
+        };
         institutions[index] = newInstitution;
         return institutions;
       });

@@ -1,20 +1,18 @@
 import { Pipe, PipeTransform } from '@angular/core';
-import { IInstitutionResolved, IPersonResolved, isInstitution, isPerson } from '@kompakkt/common';
+import { IInstitution, IPerson, isInstitution, isPerson } from '@kompakkt/common';
 import { AnyEntity } from 'src/app/metadata';
 
 export const isAgentInEntity = ({
   entity,
   agent,
-  entityId,
 }: {
   entity: AnyEntity;
-  agent: IPersonResolved | IInstitutionResolved;
-  entityId: string;
+  agent: IPerson | IInstitution;
 }) => {
   if (isPerson(agent)) {
     return entity.persons.some(
       p =>
-        p.contact_references[entityId]?.mail === agent.contact_references[entityId]?.mail &&
+        p.contactReference.mail === agent.contactReference.mail &&
         p.prename === agent.prename &&
         p.name === agent.name,
     );
@@ -22,8 +20,8 @@ export const isAgentInEntity = ({
     return entity.institutions.some(
       i =>
         i.name === agent.name &&
-        i.addresses[entityId]?.street === agent.addresses[entityId]?.street &&
-        i.addresses[entityId]?.number === agent.addresses[entityId]?.number,
+        i.address.street === agent.address.street &&
+        i.address.number === agent.address.number,
     );
   }
   return false;
@@ -31,11 +29,7 @@ export const isAgentInEntity = ({
 
 @Pipe({ name: 'isAgentInEntity' })
 export class IsAgentInEntityPipe implements PipeTransform {
-  transform(
-    entity: AnyEntity,
-    agent: IPersonResolved | IInstitutionResolved,
-    entityId: string,
-  ): boolean {
-    return isAgentInEntity({ entity, agent, entityId });
+  transform(entity: AnyEntity, agent: IPerson | IInstitution): boolean {
+    return isAgentInEntity({ entity, agent });
   }
 }

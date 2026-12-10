@@ -1,10 +1,10 @@
 import { Pipe, PipeTransform } from '@angular/core';
-import { IAddress, IInstitutionResolved, IPersonResolved } from '@kompakkt/common';
-import { getMostRecentAddress } from '../metadata';
+import { IAddress, IInstitution, IPerson, isInstitution } from '@kompakkt/common';
+import { isAddressValid } from '../metadata';
 
 @Pipe({ name: 'mostRecentAddress' })
 export class MostRecentAddressPipe implements PipeTransform {
-  transform(agent: IPersonResolved | IInstitutionResolved): IAddress | undefined {
-    return 'addresses' in agent ? getMostRecentAddress(agent) : undefined;
+  transform(agent: IPerson | IInstitution): IAddress | undefined {
+    return isInstitution(agent) && isAddressValid(agent.address) ? agent.address : undefined;
   }
 }

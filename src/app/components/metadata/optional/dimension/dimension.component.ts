@@ -7,7 +7,7 @@ import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OptionalCardListComponent } from '../optional-card-list/optional-card-list.component';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
 import { form, FormField, required } from '@angular/forms/signals';
-import { IPhysicalEntityResolved } from '@kompakkt/common';
+import { IPhysicalEntity } from '@kompakkt/common';
 import { emptyDimensionTuple } from 'src/app/metadata';
 
 @Component({
@@ -26,7 +26,7 @@ import { emptyDimensionTuple } from 'src/app/metadata';
   styleUrl: './dimension.component.scss',
 })
 export class DimensionComponent {
-  entity = model.required<IPhysicalEntityResolved>();
+  entity = model.required<IPhysicalEntity>();
 
   dimensionModel = model(emptyDimensionTuple());
   dimensionForm = form(this.dimensionModel, path => {

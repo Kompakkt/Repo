@@ -13,11 +13,6 @@ import {
   ProfileMemberRole,
   ProfileType,
   isEntity,
-  isPerson,
-  isResolvedPerson,
-  isResolvedInstitution,
-  isTag,
-  isInstitution,
   isCompilation,
   isDigitalEntity,
   UserRank,
@@ -262,24 +257,12 @@ export class BackendService {
   }
 
   // GETs
-  async #getAllOfCollection(collection: Collection) {
-    return this.createGet('/server/api/v1/get/findall/{collection}', {
-      pathParams: { collection },
-      queryParams: {},
-    });
-  }
-  async getAllPersons() {
-    return this.#getAllOfCollection(Collection.person).then(arr => arr.filter(isResolvedPerson));
+  async getAllAgents(): Promise<{ persons: IPerson[]; institutions: IInstitution[] }> {
+    return this.createGet('/server/api/v2/agents', { pathParams: {}, queryParams: {} });
   }
 
-  async getAllInstitutions() {
-    return this.#getAllOfCollection(Collection.institution).then(arr =>
-      arr.filter(isResolvedInstitution),
-    );
-  }
-
-  async getAllTags() {
-    return this.#getAllOfCollection(Collection.tag).then(arr => arr.filter(isTag));
+  async getAllTags(): Promise<string[]> {
+    return this.createGet('/server/api/v2/tags', { pathParams: {}, queryParams: {} });
   }
 
   async #getSingleOfCollectionById(collection: Collection, identifier: string) {
@@ -444,14 +427,6 @@ export class BackendService {
 
   async pushEntity(entity: IEntity, options?: { profileId?: string }) {
     return this.#pushSingleDocumentToCollection(Collection.entity, entity, isEntity, options);
-  }
-
-  async pushPerson(person: IPerson) {
-    return this.#pushSingleDocumentToCollection(Collection.person, person, isPerson);
-  }
-
-  async pushInstitution(institution: IInstitution) {
-    return this.#pushSingleDocumentToCollection(Collection.institution, institution, isInstitution);
   }
 
   async pushCompilation(compilation: ICompilation) {
@@ -676,27 +651,6 @@ export class BackendService {
   }
 
   // API V2
-  async getUserDataPersons(options: { depth?: number; full?: boolean; profileId?: string }) {
-    return this.createGet('/server/api/v2/user-data/get-collection/person', {
-      pathParams: {},
-      queryParams: options,
-    });
-  }
-
-  async getUserDataInstitutions(options: { depth?: number; full?: boolean; profileId?: string }) {
-    return this.createGet('/server/api/v2/user-data/get-collection/institution', {
-      pathParams: {},
-      queryParams: options,
-    });
-  }
-
-  async getUserDataTags(options: { depth?: number; full?: boolean; profileId?: string }) {
-    return this.createGet('/server/api/v2/user-data/get-collection/tag', {
-      pathParams: {},
-      queryParams: options,
-    });
-  }
-
   async getUserDataEntities(options: { depth?: number; full?: boolean; profileId?: string }) {
     return this.createGet('/server/api/v2/user-data/get-collection/entity', {
       pathParams: {},
@@ -722,22 +676,8 @@ export class BackendService {
     });
   }
 
-  async getUserDataAddresses(options: { depth?: number; full?: boolean; profileId?: string }) {
-    return this.createGet('/server/api/v2/user-data/get-collection/address', {
-      pathParams: {},
-      queryParams: options,
-    });
-  }
-
   async getUserDataAnnotations(options: { depth?: number; full?: boolean; profileId?: string }) {
     return this.createGet('/server/api/v2/user-data/get-collection/annotation', {
-      pathParams: {},
-      queryParams: options,
-    });
-  }
-
-  async getUserDataContacts(options: { depth?: number; full?: boolean; profileId?: string }) {
-    return this.createGet('/server/api/v2/user-data/get-collection/contact', {
       pathParams: {},
       queryParams: options,
     });

@@ -2,8 +2,8 @@ import { Component, input, model, output } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatChipsModule } from '@angular/material/chips';
-import { IInstitutionResolved, IPersonResolved, isInstitution, isPerson } from '@kompakkt/common';
-import { AnyEntity } from 'src/app/metadata';
+import { IInstitution, IPerson, isInstitution, isPerson } from '@kompakkt/common';
+import { AnyEntity, isAddressValid, isContactRefValid } from 'src/app/metadata';
 import { ProfileCardComponent } from 'src/app/components/profile-card/profile-card.component';
 import { DEFAULT_ROLES, formatRoleLabel } from '../shared';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
@@ -15,21 +15,23 @@ import { FluentPipe } from 'src/app/pipes/fluent.pipe';
   styleUrl: './agent-list.component.scss',
 })
 export class AgentListComponent {
-  agents = model.required<Array<IPersonResolved | IInstitutionResolved>>();
+  agents = model.required<Array<IPerson | IInstitution>>();
   entity = input.required<AnyEntity>();
 
-  selectAgent = output<IPersonResolved | IInstitutionResolved>();
+  selectAgent = output<IPerson | IInstitution>();
 
-  rolesFor(agent: IPersonResolved | IInstitutionResolved): string[] {
-    return agent.roles[this.entity()._id];
+  rolesFor(agent: IPerson | IInstitution): string[] | undefined {
+    return agent.roles.length > 0 ? agent.roles : undefined;
   }
 
-  contactFor(agent: IPersonResolved | IInstitutionResolved) {
-    return isPerson(agent) ? agent.contact_references[this.entity()._id] : undefined;
+  contactFor(agent: IPerson | IInstitution) {
+    if (!isPerson(agent)) return undefined;
+    return isContactRefValid(agent.contactReference) ? agent.contactReference : undefined;
   }
 
-  addressFor(agent: IPersonResolved | IInstitutionResolved) {
-    return isInstitution(agent) ? agent.addresses[this.entity()._id] : undefined;
+  addressFor(agent: IPerson | IInstitution) {
+    if (!isInstitution(agent)) return undefined;
+    return isAddressValid(agent.address) ? agent.address : undefined;
   }
 
   // Defaults resolve to their translation key, custom roles are passed through as-is
@@ -38,18 +40,16 @@ export class AgentListComponent {
     return defaultRole?.value ?? formatRoleLabel(role);
   }
 
-  removeAgentRole(agent: IPersonResolved | IInstitutionResolved, role: string) {
-    const entityId = this.entity()._id;
+  removeAgentRole(agent: IPerson | IInstitution, role: string) {
     this.agents.update(agents => {
       const clone = [...agents];
       const currentAgent = clone.find(a => a._id == agent._id);
       if (!currentAgent) return clone;
 
-      const roleIndex = currentAgent.roles[entityId].indexOf(role);
-      if (roleIndex > -1) currentAgent.roles[entityId].splice(roleIndex, 1);
+      const roleIndex = currentAgent.roles.indexOf(role);
+      if (roleIndex > -1) currentAgent.roles.splice(roleIndex, 1);
 
-      if (currentAgent.roles[entityId].length === 0) {
-        delete currentAgent.roles[entityId];
+      if (currentAgent.roles.length === 0) {
         const agentIndex = clone.indexOf(currentAgent);
         if (agentIndex > -1) clone.splice(agentIndex, 1);
       }
@@ -58,13 +58,11 @@ export class AgentListComponent {
     });
   }
 
-  removeAgent(agent: IPersonResolved | IInstitutionResolved) {
-    const entityId = this.entity()._id;
+  removeAgent(agent: IPerson | IInstitution) {
     this.agents.update(agents => {
       const clone = [...agents];
       const currentAgent = clone.find(a => a._id == agent._id);
       if (!currentAgent) return clone;
-      delete currentAgent.roles[entityId];
       const agentIndex = clone.indexOf(currentAgent);
       if (agentIndex > -1) clone.splice(agentIndex, 1);
       return clone;

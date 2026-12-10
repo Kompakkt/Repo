@@ -194,57 +194,6 @@
           </div>
         </mat-tab>
       }
-      @if (tags(); as tags) {
-        <mat-tab [label]="'k_admin-page-tab-tags' | fluent">
-          <h4>{{ 'k_admin-page-tags-count' | fluent: { count: tags.length } }}</h4>
-          <div class="grid">
-            @for (tag of tags; track tag._id) {
-              <div class="grid-element">
-                <h6>{{ 'k_admin-page-tag-value' | fluent: { value: tag.value } }}</h6>
-                <h6>{{ 'k_admin-page-id-value' | fluent: { value: tag._id } }}</h6>
-              </div>
-            }
-          </div>
-        </mat-tab>
-      }
-      @if (persons(); as persons) {
-        <mat-tab [label]="'k_admin-page-tab-persons' | fluent">
-          <h4>{{ 'k_admin-page-persons-count' | fluent: { count: persons.length } }}</h4>
-          <div class="grid">
-            @for (person of persons; track person._id) {
-              <div class="grid-element">
-                <h6>
-                  {{
-                    'k_admin-page-person-name-value'
-                      | fluent: { prename: person.prename, name: person.name }
-                  }}
-                </h6>
-                <h6>{{ 'k_admin-page-id-value' | fluent: { value: person._id } }}</h6>
-              </div>
-            }
-          </div>
-        </mat-tab>
-      }
-      @if (institutions(); as institutions) {
-        <mat-tab [label]="'k_admin-page-tab-institutions' | fluent">
-          <h4>{{ 'k_admin-page-institutions-count' | fluent: { count: institutions.length } }}</h4>
-          <div class="grid">
-            @for (institution of institutions; track institution._id) {
-              <div class="grid-element">
-                <h6>{{ 'k_admin-page-name-value' | fluent: { value: institution.name } }}</h6>
-                @if (institution.university !== '') {
-                  <h6>
-                    {{
-                      'k_admin-page-university-value' | fluent: { value: institution.university }
-                    }}
-                  </h6>
-                }
-                <h6>{{ 'k_admin-page-id-value' | fluent: { value: institution._id } }}</h6>
-              </div>
-            }
-          </div>
-        </mat-tab>
-      }
       @if (annotations(); as annotations) {
         <mat-tab [label]="'k_admin-page-tab-annotations' | fluent">
           <h4>{{ 'k_admin-page-annotations-count' | fluent: { count: annotations.length } }}</h4>

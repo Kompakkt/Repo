@@ -12,7 +12,7 @@ import { LinksComponent } from '../links/links.component';
 import { MetadataFilesComponent } from '../metadata-files/metadata-files.component';
 import { OutlinedInputComponent } from '../../../outlined-input/outlined-input.component';
 import { DimensionComponent } from '../dimension/dimension.component';
-import { IDigitalEntityResolved } from '@kompakkt/common';
+import { IDigitalEntity } from '@kompakkt/common';
 import { emptyPhysicalEntity, isPhysicalEntityValid } from 'src/app/metadata';
 import { form, FormField, required } from '@angular/forms/signals';
 
@@ -38,7 +38,7 @@ import { form, FormField, required } from '@angular/forms/signals';
   styleUrl: './phys-obj.component.scss',
 })
 export class PhysObjComponent implements OnInit {
-  digitalEntity = model.required<IDigitalEntityResolved>({ alias: 'entity' });
+  digitalEntity = model.required<IDigitalEntity>({ alias: 'entity' });
 
   physicalEntityModel = model(emptyPhysicalEntity());
   physicalEntityForm = form(this.physicalEntityModel, path => {
@@ -63,12 +63,12 @@ export class PhysObjComponent implements OnInit {
     const data = this.physicalEntityForm().value();
     this.digitalEntity.update(entity => ({
       ...entity,
-      phyObjs: [{ ...data }],
+      phyObjs: { ...data },
     }));
   });
 
   ngOnInit() {
-    const phyObj = this.digitalEntity().phyObjs.at(0);
+    const phyObj = this.digitalEntity().phyObjs;
     if (phyObj && isPhysicalEntityValid(phyObj, false)) {
       this.physicalEntityModel.update(() => phyObj);
       this.physicalEntityForm().markAsTouched();

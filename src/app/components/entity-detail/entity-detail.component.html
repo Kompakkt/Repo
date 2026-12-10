@@ -8,8 +8,8 @@
       <div class="chip-row">
         <mat-icon class="material-symbols-filled">sell</mat-icon>
         <mat-chip-set class="tag-chip">
-          @for (tag of tags(); track tag._id) {
-            <mat-chip>{{ tag.value }}</mat-chip>
+          @for (tag of tags(); track tag) {
+            <mat-chip>{{ tag }}</mat-chip>
           }
         </mat-chip-set>
       </div>
@@ -21,7 +21,7 @@
   </div>
 }
 <!-- PhysicalEntities -->
-@for (physicalEntity of physicalEntities(); track physicalEntity._id) {
+@for (physicalEntity of physicalEntities(); track physicalEntity) {
   @if (physicalEntity.title && physicalEntity.description) {
     <div class="block">
       <app-detail-entity [entity]="physicalEntity" />

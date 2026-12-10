@@ -10,7 +10,7 @@ import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OptionalCardListComponent } from '../optional-card-list/optional-card-list.component';
 import { OutlinedInputComponent } from 'src/app/components/outlined-input/outlined-input.component';
 import { form, FormField, submit, validateTree } from '@angular/forms/signals';
-import { IDigitalEntityResolved } from '@kompakkt/common';
+import { IDigitalEntity } from '@kompakkt/common';
 import { emptyCreationTuple } from 'src/app/metadata';
 
 type CreationModel = {
@@ -39,7 +39,7 @@ type CreationModel = {
   providers: [provideNativeDateAdapter()],
 })
 export class CreationComponent {
-  entity = model.required<IDigitalEntityResolved>();
+  entity = model.required<IDigitalEntity>();
 
   creationModel = model<CreationModel>({
     technique: '',

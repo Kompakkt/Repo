@@ -46,7 +46,7 @@
           [displayWith]="displayTag"
         >
           @for (tag of filteredTags(); track tag) {
-            <mat-option [value]="tag._id">{{ tag.value }}</mat-option>
+            <mat-option [value]="tag">{{ tag }}</mat-option>
           }
         </mat-autocomplete>
       </app-outlined-input>
@@ -58,7 +58,7 @@
       <mat-chip-grid #tagChipList class="tag-chip">
         @for (tag of entity.tags; track tag; let index = $index) {
           <mat-chip-row [removable]="true" (removed)="onRemove('tags', index)">
-            {{ tag.value }}
+            {{ tag }}
             <mat-icon matChipRemove>cancel</mat-icon>
           </mat-chip-row>
         }

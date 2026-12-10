@@ -5,7 +5,7 @@ import { OutlinedInputComponent } from '../../outlined-input/outlined-input.comp
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { isFreeLicence, Licences } from '../../../metadata/licences';
 import { KeyValuePipe } from '@angular/common';
-import { IDigitalEntityResolved } from '@kompakkt/common';
+import { IDigitalEntity } from '@kompakkt/common';
 import { applyWhen, form, FormField, required } from '@angular/forms/signals';
 
 @Component({
@@ -22,7 +22,7 @@ import { applyWhen, form, FormField, required } from '@angular/forms/signals';
   styleUrl: './licence.component.scss',
 })
 export class LicenceComponent implements OnInit {
-  entity = model.required<IDigitalEntityResolved>();
+  entity = model.required<IDigitalEntity>();
 
   licenceModel = model({ licence: '', attribution: '' });
   licenceForm = form(this.licenceModel, path => {

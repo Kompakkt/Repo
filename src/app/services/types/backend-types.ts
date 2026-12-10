@@ -2,9 +2,6 @@
 
 import { RequestBody, Response, Endpoint } from '@kompakkt/server-openapi';
 
-export type GetAllOfCollectionResponse = Response<
-  Endpoint<'get', '/server/api/v1/get/findall/{collection}'>
->;
 export type GetSingleDocumentResponse = Response<
   Endpoint<'get', '/server/api/v1/get/find/{collection}/{identifier}'>
 >;

@@ -30,9 +30,6 @@ import {
   isCompilation,
   isDigitalEntity,
   isEntity,
-  isInstitution,
-  isPerson,
-  isTag,
   isUserRank,
   IUserData,
 } from '@kompakkt/common';
@@ -254,30 +251,6 @@ export class AdminPageComponent implements OnInit {
       : undefined;
     if (!selectedUser) return undefined;
     return uniqueArrayByObjectId(selectedUser?.data?.compilation?.filter(isCompilation) ?? []);
-  });
-
-  tags = computed(() => {
-    const selectedUser = this.#selectedUserResource.hasValue()
-      ? this.#selectedUserResource.value()
-      : undefined;
-    if (!selectedUser) return undefined;
-    return uniqueArrayByObjectId(selectedUser?.data?.tag?.filter(isTag) ?? []);
-  });
-
-  persons = computed(() => {
-    const selectedUser = this.#selectedUserResource.hasValue()
-      ? this.#selectedUserResource.value()
-      : undefined;
-    if (!selectedUser) return undefined;
-    return uniqueArrayByObjectId(selectedUser?.data?.person?.filter(isPerson) ?? []);
-  });
-
-  institutions = computed(() => {
-    const selectedUser = this.#selectedUserResource.hasValue()
-      ? this.#selectedUserResource.value()
-      : undefined;
-    if (!selectedUser) return undefined;
-    return uniqueArrayByObjectId(selectedUser?.data?.institution?.filter(isInstitution) ?? []);
   });
 
   annotations = computed(() => {

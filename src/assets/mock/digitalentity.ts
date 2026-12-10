@@ -33,23 +33,17 @@ export const mockDigitalEntity: IDigitalEntity = {
   institutions: [
     {
       _id: '5e46819f4dd0839e20685ef4',
-      addresses: {
-        '5e78f5b7bd2980492e0373cd': {
-          _id: '6053f6d56f1b1ffe718a1481',
-          building: '125',
-          city: 'Cologne',
-          country: 'Germany',
-          creation_date: 1581679007040,
-          number: '30',
-          postcode: '50937',
-          street: 'Kerpener Straße',
-        },
+      address: {
+        building: '125',
+        city: 'Cologne',
+        country: 'Germany',
+        number: '30',
+        postcode: '50937',
+        street: 'Kerpener Straße',
       },
       name: 'Institute of Archaeology',
-      notes: {},
-      roles: {
-        '5e78f5b7bd2980492e0373cd': ['CREATOR', 'EDITOR', 'DATA_CREATOR', 'CONTACT_PERSON'],
-      },
+      note: '',
+      roles: ['CREATOR', 'EDITOR', 'DATA_CREATOR', 'CONTACT_PERSON'],
       university: 'University of Cologne',
     },
   ],
@@ -60,81 +54,19 @@ export const mockDigitalEntity: IDigitalEntity = {
   persons: [
     {
       _id: '5e4681d54dd0839e20685ef5',
-      contact_references: {
-        '5e78f5b7bd2980492e0373cd': {
-          _id: '6053f6d56f1b1ffe718a171f',
-          creation_date: 1581679061881,
-          mail: 's.hageneuer@uni-koeln.de',
-          note: '',
-          phonenumber: '+49-(0)221-470 5228',
-        },
-      },
-      institutions: {
-        '5e78f5b7bd2980492e0373cd': [
-          {
-            _id: '5e46819f4dd0839e20685ef4',
-            addresses: {
-              '5e78f5b7bd2980492e0373cd': {
-                _id: '6053f6d56f1b1ffe718a1481',
-                building: '125',
-                city: 'Cologne',
-                country: 'Germany',
-                creation_date: 1581679007040,
-                number: '30',
-                postcode: '50937',
-                street: 'Kerpener Straße',
-              },
-            },
-            name: 'Institute of Archaeology',
-            notes: {},
-            roles: {
-              '5e78f5b7bd2980492e0373cd': ['CREATOR', 'EDITOR', 'DATA_CREATOR', 'CONTACT_PERSON'],
-            },
-            university: 'University of Cologne',
-          },
-        ],
+      contactReference: {
+        creation_date: 1581679061881,
+        mail: 's.hageneuer@uni-koeln.de',
+        note: '',
+        phonenumber: '+49-(0)221-470 5228',
       },
       name: 'Hageneuer',
       prename: 'Sebastian',
-      roles: {
-        '5e78f5b7bd2980492e0373cd': [
-          'RIGHTS_OWNER',
-          'CREATOR',
-          'EDITOR',
-          'DATA_CREATOR',
-          'CONTACT_PERSON',
-        ],
-      },
+      roles: ['RIGHTS_OWNER', 'CREATOR', 'EDITOR', 'DATA_CREATOR', 'CONTACT_PERSON'],
     },
   ],
-  phyObjs: [],
   statement: '',
-  tags: [
-    {
-      _id: '5e4682271ba8f3627ab03118',
-      value: 'Archaeology',
-    },
-    {
-      _id: '5e78f84ee49048e628747ae6',
-      value: 'Egyptology',
-    },
-    {
-      _id: '5e78f84ee49048e628747aea',
-      value: 'Uschabti',
-    },
-    {
-      _id: '5e78f84ee49048e628747aee',
-      value: 'Figurine',
-    },
-    {
-      _id: '5e4682271ba8f3627ab03124',
-      value: 'SfM',
-    },
-    {
-      _id: '5e4682271ba8f3627ab0311c',
-      value: 'Terracotta',
-    },
-  ],
+  tags: ['Archaeology', 'Egyptology', 'Uschabti', 'Figurine', 'SfM', 'Terracotta'],
   title: 'Ushabti in form of a mummy for Djehutihotep',
   type: '',
 };

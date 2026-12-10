@@ -26,7 +26,7 @@
                 <mat-option
                   class="column"
                   [value]="agent._id + ',person'"
-                  [disabled]="entity() | isAgentInEntity: agent : entityId()"
+                  [disabled]="entity() | isAgentInEntity: agent"
                 >
                   <ng-container>
                     @if (agent | isAgentSelf) {
@@ -34,7 +34,7 @@
                         'k_agents-autocomplete-you-hint' | fluent
                       }}</small>
                     }
-                    @if (entity() | isAgentInEntity: agent : entityId()) {
+                    @if (entity() | isAgentInEntity: agent) {
                       <small class="text-blue">{{
                         'k_agents-autocomplete-already-added-hint' | fluent
                       }}</small>
@@ -64,12 +64,12 @@
                 <mat-option
                   class="column"
                   [value]="agent._id + ',' + 'person'"
-                  [disabled]="entity() | isAgentInEntity: agent : entityId()"
+                  [disabled]="entity() | isAgentInEntity: agent"
                 >
                   @if (agent | isAgentSelf) {
                     <small class="text-blue">{{ 'k_agents-autocomplete-you-hint' | fluent }}</small>
                   }
-                  @if (entity() | isAgentInEntity: agent : entityId()) {
+                  @if (entity() | isAgentInEntity: agent) {
                     <small class="text-blue">{{
                       'k_agents-autocomplete-already-added-hint' | fluent
                     }}</small>
@@ -150,9 +150,9 @@
               <mat-option
                 class="column"
                 [value]="agent._id + ',' + 'institution'"
-                [disabled]="entity() | isAgentInEntity: agent : entityId()"
+                [disabled]="entity() | isAgentInEntity: agent"
               >
-                @if (entity() | isAgentInEntity: agent : entityId()) {
+                @if (entity() | isAgentInEntity: agent) {
                   <small class="text-blue">{{
                     'k_agents-autocomplete-already-added-hint' | fluent
                   }}</small>

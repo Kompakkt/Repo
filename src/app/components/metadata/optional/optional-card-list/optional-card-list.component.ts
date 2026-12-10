@@ -6,11 +6,11 @@ import {
   IsDescriptionValueTuple,
   IsDimensionTuple,
 } from 'src/app/pipes/tuple-helper.pipes';
-import type { IDigitalEntityResolved, IPhysicalEntityResolved } from '@kompakkt/common';
+import type { IDigitalEntity, IPhysicalEntity } from '@kompakkt/common';
 import { AnyEntity } from 'src/app/metadata';
 
 type AllowedPropertyType = keyof Pick<
-  IPhysicalEntityResolved & IDigitalEntityResolved,
+  IPhysicalEntity & IDigitalEntity,
   'biblioRefs' | 'externalId' | 'externalLink' | 'creation' | 'dimensions'
 >;
 

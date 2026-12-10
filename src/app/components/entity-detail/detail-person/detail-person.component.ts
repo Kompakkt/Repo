@@ -1,8 +1,9 @@
 import { Component, computed, input } from '@angular/core';
-import { IContact, IInstitution, IPerson, isContact, isInstitution } from '@kompakkt/common';
+import { IPerson } from '@kompakkt/common';
 import { ProfileCardComponent } from '../../profile-card/profile-card.component';
 import { MatIconModule } from '@angular/material/icon';
 import { MatChipsModule } from '@angular/material/chips';
+import { isContactRefValid } from 'src/app/metadata';
 import { DEFAULT_ROLES, formatRoleLabel } from '../../metadata/agents/shared';
 
 @Component({
@@ -15,11 +16,8 @@ export class DetailPersonComponent {
   person = input.required<IPerson>();
 
   contactRef = computed(() => {
-    const references = this.person().contact_references;
-    const firstContactRef = Object.values(references).find((value): value is IContact =>
-      isContact(value),
-    );
-    return firstContactRef;
+    const reference = this.person().contactReference;
+    return isContactRefValid(reference) ? reference : undefined;
   });
 
   fullName = computed(() => {
@@ -29,19 +27,9 @@ export class DetailPersonComponent {
 
   roles = computed(() => {
     const roles = this.person().roles;
-    const firstRoleArr = Object.values(roles).find(
-      (value): value is string[] => Array.isArray(value) && value.length > 0,
-    );
-    return firstRoleArr?.map(role => role.split('_').join(' ').toLowerCase());
-  });
-
-  institutions = computed(() => {
-    const institutions = this.person().institutions;
-    const firstInstitutionArr = Object.values(institutions).find(
-      (value): value is IInstitution[] =>
-        Array.isArray(value) && value.length > 0 && value.every(inst => isInstitution(inst)),
-    );
-    return firstInstitutionArr;
+    return roles.length > 0
+      ? roles.map(role => role.split('_').join(' ').toLowerCase())
+      : undefined;
   });
 
   imageUrl = computed(() => {

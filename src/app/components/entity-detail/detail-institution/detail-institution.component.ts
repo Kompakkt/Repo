@@ -1,8 +1,9 @@
 import { Component, computed, input } from '@angular/core';
 
-import { IAddress, IInstitution, isAddress } from '@kompakkt/common';
+import { IInstitution } from '@kompakkt/common';
 import { MatChipsModule } from '@angular/material/chips';
 import { ProfileCardComponent } from '../../profile-card/profile-card.component';
+import { isAddressValid } from 'src/app/metadata';
 
 @Component({
   selector: 'app-detail-institution',
@@ -15,17 +16,13 @@ export class DetailInstitutionComponent {
 
   roles = computed(() => {
     const roles = this.institution().roles;
-    const firstRoleArr = Object.values(roles).find(
-      (value): value is string[] => Array.isArray(value) && value.length > 0,
-    );
-    return firstRoleArr?.map(role => role.split('_').join(' ').toLowerCase());
+    return roles.length > 0
+      ? roles.map(role => role.split('_').join(' ').toLowerCase())
+      : undefined;
   });
 
   address = computed(() => {
-    const references = this.institution().addresses;
-    const firstContactRef = Object.values(references).find((value): value is IAddress =>
-      isAddress(value),
-    );
-    return firstContactRef;
+    const address = this.institution().address;
+    return isAddressValid(address) ? address : undefined;
   });
 }

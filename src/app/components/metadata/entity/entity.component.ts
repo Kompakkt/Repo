@@ -13,7 +13,7 @@ import {
   FormFieldGroupsValues,
   isFormFieldGroupValue,
 } from 'src/app/metadata';
-import { IDigitalEntityResolved } from '@kompakkt/common';
+import { IDigitalEntity } from '@kompakkt/common';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { AgentsComponent } from '../agents/agents.component';
 import { GeneralComponent } from '../general/general.component';
@@ -55,7 +55,7 @@ import { ValidationError } from '@angular/forms/signals';
 })
 export class EntityComponent {
   dialog = inject(MatDialog);
-  entity = model.required<IDigitalEntityResolved>();
+  entity = model.required<IDigitalEntity>();
   selectedTabIndex = signal(0);
   separatorKeysCodes: number[] = [ENTER, COMMA];
   // Values double as stable tab ids for jumpToError; display text comes from tabLabelKeys

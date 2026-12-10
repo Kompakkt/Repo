@@ -21,8 +21,8 @@ import { MatInputModule } from '@angular/material/input';
 import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from '../../outlined-input/outlined-input.component';
 import { form, FormField, required } from '@angular/forms/signals';
-import { isDigitalEntity, isPhysicalEntity, ITag } from '@kompakkt/common';
-import { AnyEntity, emptyTag } from 'src/app/metadata';
+import { isDigitalEntity, isPhysicalEntity } from '@kompakkt/common';
+import { AnyEntity } from 'src/app/metadata';
 import { CombinedFormErrorsComponent } from '../../combined-form-errors/combined-form-errors.component';
 import { BackendService } from 'src/app/services/backend.service';
 
@@ -75,25 +75,15 @@ export class GeneralComponent implements OnInit {
   #tagsResource = resource({
     loader: () => this.#backend.getAllTags(),
   });
-  availableTags = computed(() => {
-    const tags = this.#tagsResource.hasValue() ? this.#tagsResource.value() : [];
-    // De-duplicate tags based on value
-    const tagMap = new Map<string, ITag>();
-    tags.forEach(t => {
-      if (!tagMap.has(t.value)) {
-        tagMap.set(t.value, { ...emptyTag(), ...t });
-      }
-    });
-    return Array.from(tagMap.values()).sort((a, b) => a.value.localeCompare(b.value));
-  });
+  availableTags = computed(() => (this.#tagsResource.hasValue() ? this.#tagsResource.value() : []));
   filteredTags = computed(() => {
     const query = this.searchTagForm().value().trim().toLowerCase();
     const tags = this.availableTags();
     const entity = this.entity();
     return 'tags' in entity
       ? tags
-          .filter(t => !entity?.tags.find(tt => 'value' in tt && tt.value === t.value))
-          .filter(t => t.value.toLowerCase().includes(query))
+          .filter(tag => !entity.tags.includes(tag))
+          .filter(tag => tag.toLowerCase().includes(query))
       : [];
   });
 
@@ -105,7 +95,7 @@ export class GeneralComponent implements OnInit {
     this.entity.update(entity => {
       const clone = structuredClone(entity);
       if ('tags' in clone) {
-        const tags = [...clone.tags, { ...emptyTag(), value }];
+        const tags = [...clone.tags, value];
         clone.tags = tags;
         return clone;
       } else {
@@ -115,12 +105,10 @@ export class GeneralComponent implements OnInit {
     this.searchTagForm().value.set('');
   }
 
-  async selectTag(event: MatAutocompleteSelectedEvent) {
-    const tagId = (event.option as MatOption<string>).value;
-    const tag = this.availableTags().find(t => t._id === tagId);
-    if (!tag) return console.warn(`Could not find tag with id ${tagId}`);
+  selectTag(event: MatAutocompleteSelectedEvent) {
+    const tag = (event.option as MatOption<string>).value;
     this.#isInSelection.set(true);
-    this.#addTag(tag.value);
+    this.#addTag(tag);
     setTimeout(() => {
       this.#isInSelection.set(false);
     });

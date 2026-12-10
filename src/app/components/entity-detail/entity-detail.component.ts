@@ -1,5 +1,5 @@
 import { Component, computed, inject, input } from '@angular/core';
-import { IEntity, isDigitalEntity, isPhysicalEntity, isTag } from '@kompakkt/common';
+import { IEntity, isDigitalEntity } from '@kompakkt/common';
 import { DetailEntityComponent } from './detail-entity/detail-entity.component';
 import { MatChipsModule } from '@angular/material/chips';
 import { MatDividerModule } from '@angular/material/divider';
@@ -23,7 +23,7 @@ export class EntityDetailComponent {
 
   physicalEntities = computed(() => {
     const digitalEntity = this.digitalEntity();
-    return digitalEntity ? digitalEntity.phyObjs.filter(isPhysicalEntity) : [];
+    return digitalEntity?.phyObjs ? [digitalEntity.phyObjs] : [];
   });
 
   hasTags = computed(() => {
@@ -32,6 +32,6 @@ export class EntityDetailComponent {
 
   tags = computed(() => {
     const entity = this.digitalEntity();
-    return entity?.tags.filter(isTag) ?? [];
+    return entity?.tags.filter(tag => tag.trim().length > 0) ?? [];
   });
 }

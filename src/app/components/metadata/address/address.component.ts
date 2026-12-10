@@ -3,7 +3,7 @@ import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { OutlinedInputComponent } from '../../outlined-input/outlined-input.component';
 import { form, FormField, required } from '@angular/forms/signals';
 import { emptyAddress } from 'src/app/metadata';
-import { IPhysicalEntityResolved } from '@kompakkt/common';
+import { IPhysicalEntity } from '@kompakkt/common';
 
 @Component({
   selector: 'app-address',
@@ -12,7 +12,7 @@ import { IPhysicalEntityResolved } from '@kompakkt/common';
   imports: [FormField, FluentPipe, OutlinedInputComponent],
 })
 export class AddressComponent {
-  entity = model.required<IPhysicalEntityResolved>();
+  entity = model.required<IPhysicalEntity>();
   addressModel = model({
     building: '',
     number: '',
