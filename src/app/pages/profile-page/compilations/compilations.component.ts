@@ -260,13 +260,13 @@ export class ProfileCompilationsComponent implements AfterViewInit {
 
   async #removeCompilation(
     compilation: ICompilation,
-    loginData: { username: string; password: string },
+    loginData: { username: string; password: string } | { ssoReauth: true },
   ) {
-    const { username, password } = loginData;
+    const credentials = 'ssoReauth' in loginData ? undefined : loginData;
 
     if (this.permission.canDeleteCompletely(compilation)) {
       this.#backend
-        .deleteRequest(compilation._id, 'compilation', username, password)
+        .deleteRequest(compilation._id, 'compilation', credentials?.username, credentials?.password)
         .then(() => {
           this.#account.updateTrigger$.next(Collection.compilation);
         })

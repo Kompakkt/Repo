@@ -528,6 +528,7 @@ k_auth-dialog-or-label = or
 k_auth-dialog-username-required = Username is required
 k_auth-dialog-password-required = Password is required
 k_auth-dialog-error-invalid-credentials = Invalid username or password
+k_auth-dialog-verify-login-button = Verify login
 
 # src/app/dialogs/manage-ownership/manage-ownership.component.html
 k_manage-ownership-title = Ownership

@@ -14,65 +14,75 @@
     </button>
   </div>
 
-  <app-outlined-input
-    [label]="'k_auth-dialog-username-label' | fluent"
-    autofillHint="username"
-    type="text"
-    [formField]="authForm.username"
-  />
+  @if (showPasswordForm) {
+    <app-outlined-input
+      [label]="'k_auth-dialog-username-label' | fluent"
+      autofillHint="username"
+      type="text"
+      [formField]="authForm.username"
+    />
 
-  <app-outlined-input
-    [label]="'k_auth-dialog-password-label' | fluent"
-    autofillHint="current-password password"
-    type="password"
-    [formField]="authForm.password"
-  />
+    <app-outlined-input
+      [label]="'k_auth-dialog-password-label' | fluent"
+      autofillHint="current-password password"
+      type="password"
+      [formField]="authForm.password"
+    />
 
-  <app-combined-form-errors [form]="authForm" [kinds]="['required', 'serverError']" />
+    <app-combined-form-errors [form]="authForm" [kinds]="['required', 'serverError']" />
 
-  <div class="help">
-    <div class="help-row">
-      <a href="javascript:void(0)" (click)="openForgotUsernameDialog()">{{
-        'k_auth-dialog-forgot-username-link' | fluent
-      }}</a>
-      <a href="javascript:void(0)" (click)="openForgotPasswordDialog()">{{
-        'k_auth-dialog-forgot-password-link' | fluent
-      }}</a>
+    <div class="help">
+      <div class="help-row">
+        <a href="javascript:void(0)" (click)="openForgotUsernameDialog()">{{
+          'k_auth-dialog-forgot-username-link' | fluent
+        }}</a>
+        <a href="javascript:void(0)" (click)="openForgotPasswordDialog()">{{
+          'k_auth-dialog-forgot-password-link' | fluent
+        }}</a>
+      </div>
     </div>
-  </div>
 
-  <div class="login-btn">
-    <button
-      id="btn-submit"
-      mat-flat-button
-      type="submit"
-      color="primary"
-      (click)="trySubmit()"
-      [disabled]="authForm().submitting()"
-    >
-      {{ 'k_button-login' | fluent }}
-    </button>
-  </div>
+    <div class="login-btn">
+      <button
+        id="btn-submit"
+        mat-flat-button
+        type="submit"
+        color="primary"
+        (click)="trySubmit()"
+        [disabled]="authForm().submitting()"
+      >
+        {{ (isReauth ? 'k_auth-dialog-verify-login-button' : 'k_button-login') | fluent }}
+      </button>
+    </div>
 
-  <p>
-    {{ 'k_auth-dialog-no-account-hint' | fluent }}
-    <a href="javascript:void(0)" (click)="openRegistrationDialog()">{{
-      'k_button-register' | fluent
-    }}</a>
-  </p>
+    @if (!isReauth) {
+      <p>
+        {{ 'k_auth-dialog-no-account-hint' | fluent }}
+        <a href="javascript:void(0)" (click)="openRegistrationDialog()">{{
+          'k_button-register' | fluent
+        }}</a>
+      </p>
+    }
+  }
 </div>
 
-<div class="alternative-auth-providers" [class.has-auth-methods]="hasAuthMethods()">
-  <div class="auth-divider-pre-slot">
-    <div class="line"></div>
-    <div class="text">{{ 'k_auth-dialog-or-label' | fluent }}</div>
-    <div class="line"></div>
-  </div>
+@if (hasAuthMethods() && !(isReauth && showPasswordForm)) {
+  <div class="alternative-auth-providers" [class.has-auth-methods]="hasAuthMethods()">
+    @if (!isReauth) {
+      <div class="auth-divider-pre-slot">
+        <div class="line"></div>
+        <div class="text">{{ 'k_auth-dialog-or-label' | fluent }}</div>
+        <div class="line"></div>
+      </div>
+    }
 
-  <div
-    class="alternative-auth-methods"
-    #authMethodsSlot
-    extendSlot="auth-method"
-    slotBehaviour="append"
-  ></div>
-</div>
+    <div
+      class="alternative-auth-methods"
+      #authMethodsSlot
+      extendSlot="auth-method"
+      slotBehaviour="append"
+      [dataObservable]="authSlotData"
+      (event)="onSlotEvent($event)"
+    ></div>
+  </div>
+}

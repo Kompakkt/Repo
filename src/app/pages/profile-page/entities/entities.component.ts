@@ -296,12 +296,15 @@ export class ProfileEntitiesComponent implements AfterViewInit {
     this.selectionService().clearSelection();
   }
 
-  async removeEntity(entity: IEntity, loginData: { username: string; password: string }) {
-    const { username, password } = loginData;
+  async removeEntity(
+    entity: IEntity,
+    loginData: { username: string; password: string } | { ssoReauth: true },
+  ) {
+    const credentials = 'ssoReauth' in loginData ? undefined : loginData;
 
     if (this.permission.canDeleteCompletely(entity)) {
       this.#backend
-        .deleteRequest(entity._id, 'entity', username, password)
+        .deleteRequest(entity._id, 'entity', credentials?.username, credentials?.password)
         .then(() => {
           this.#account.updateTrigger$.next(Collection.entity);
         })

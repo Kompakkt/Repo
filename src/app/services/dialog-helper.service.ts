@@ -250,7 +250,13 @@ export class DialogHelperService {
     const loginDialog = this.#dialog.open<AuthDialogComponent, AuthDialogData, AuthDialogResult>(
       AuthDialogComponent,
       {
-        data: { concern: text, concernArgs: args, username: user?.username },
+        data: {
+          concern: text,
+          concernArgs: args,
+          username: user?.username,
+          mode: user ? 'reauth' : 'login',
+          strategy: user?.strategy,
+        },
         disableClose: true,
       },
     );

@@ -37,7 +37,10 @@ import { FluentPipe } from 'src/app/pipes/fluent.pipe';
 import { Endpoint, Response } from '@kompakkt/server-openapi';
 import { scrollToMainContent } from 'src/app/util/scroll-to-main-content';
 import { RedirectCommand, ResourceContext, ResourceResult, Router } from '@angular/router';
-import { AuthDialogResult } from 'src/app/dialogs/auth-dialog/auth-dialog.component';
+import {
+  AuthDialogCredentials,
+  AuthDialogResult,
+} from 'src/app/dialogs/auth-dialog/auth-dialog.component';
 import { MatDatepickerModule } from '@angular/material/datepicker';
 import { GridElementComponent } from 'src/app/components/grid-element/grid-element.component';
 import { AccountService } from 'src/app/services/account.service';
@@ -156,7 +159,10 @@ export class AdminPageComponent implements OnInit {
 
   #usersResource = resource({
     params: () => this.loginData(),
-    loader: ({ params: { username, password } }) => this.#backend.getAllUsers(username, password),
+    loader: async ({ params }) => {
+      const { username, password } = await this.#resolveCredentials(params);
+      return this.#backend.getAllUsers(username, password);
+    },
   });
   #digestResource = resource({
     params: () => {
@@ -171,8 +177,10 @@ export class AdminPageComponent implements OnInit {
       const digestOptions = { finished, restricted, from, to };
       return { ...loginData, digestOptions };
     },
-    loader: ({ params: { username, password, digestOptions } }) =>
-      this.#backend.getDigest(username, password, digestOptions),
+    loader: async ({ params: { digestOptions } }) => {
+      const { username, password } = await this.#resolveCredentials(this.loginData());
+      return this.#backend.getDigest(username, password, digestOptions);
+    },
   });
   digestEntities = computed(() => {
     const digest = this.#digestResource.hasValue() ? this.#digestResource.value() : undefined;
@@ -187,8 +195,11 @@ export class AdminPageComponent implements OnInit {
       if (!userId) return undefined;
       return { ...loginData, userId };
     },
-    loader: ({ params: { username, password, userId } }) =>
-      this.#backend.getUser(username, password, userId),
+    loader: async ({ params: { userId } }) => {
+      if (!userId) return undefined;
+      const { username, password } = await this.#resolveCredentials(this.loginData());
+      return this.#backend.getUser(username, password, userId);
+    },
   });
   selectedUser = computed(() => {
     const user = this.#selectedUserResource.hasValue()
@@ -196,6 +207,14 @@ export class AdminPageComponent implements OnInit {
       : undefined;
     return user;
   });
+
+  // The admin endpoints gate on the admin session only (the body credentials are never verified
+  // server-side), so a session-freshness re-auth sends the admin's username with an empty password.
+  async #resolveCredentials(loginData: AuthDialogResult): Promise<AuthDialogCredentials> {
+    if ('username' in loginData) return loginData;
+    const user = await this.account.getUserDataSnapshot();
+    return { username: user?.username ?? '', password: '' };
+  }
 
   updateFilter(filter: string, role = 'all') {
     const removedRoleFilter = filter.replace(/\s?role:\w+\s?/g, '');
@@ -221,9 +240,9 @@ export class AdminPageComponent implements OnInit {
     if (!selectedUser) return;
     const selectedRole = this.selectedRole();
 
-    const { username, password } = loginData;
-
     if (!isUserRank(selectedRole)) return;
+
+    const { username, password } = await this.#resolveCredentials(loginData);
 
     await this.#backend
       .promoteUser(username, password, selectedUser._id, selectedRole)

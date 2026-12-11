@@ -823,6 +823,8 @@ k_auth-dialog-password-required = Требуется пароль.
 
 k_auth-dialog-error-invalid-credentials = Неверное имя пользователя или пароль
 
+k_auth-dialog-verify-login-button = Подтвердите вход
+
 k_manage-ownership-title = Власничество
 
 k_manage-ownership-multi-objects-count = { $count } объектов
