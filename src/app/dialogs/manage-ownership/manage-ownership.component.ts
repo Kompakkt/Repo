@@ -4,7 +4,6 @@ import {
   MatAutocompleteSelectedEvent,
 } from '@angular/material/autocomplete';
 import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/material/dialog';
-import { RouterLink } from '@angular/router';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
@@ -41,7 +40,6 @@ import { ProfileCardComponent } from 'src/app/components/profile-card/profile-ca
     MatTooltipModule,
     FluentPipe,
     OutlinedInputComponent,
-    RouterLink,
     ProfileCardComponent,
   ],
   templateUrl: './manage-ownership.component.html',

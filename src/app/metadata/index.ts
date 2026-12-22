@@ -19,8 +19,10 @@ import { SchemaPathTree, validateTree, ValidationError } from '@angular/forms/si
 
 const getObjectId = () => new ObjectID().toString();
 
-const empty = (value: string | number | unknown[]): boolean =>
-  typeof value === 'number' ? value <= 0 : value.length === 0;
+const empty = (value: string | number | unknown[] | null | undefined): boolean =>
+  value === null || value === undefined || typeof value === 'number'
+    ? value! <= 0
+    : value.length === 0;
 const emptyProps = (arr: unknown[], props?: string[]) =>
   !empty(arr) &&
   arr.find(el => {
@@ -159,6 +161,8 @@ export const FormFieldGroupKindKeys: Record<string, string> = Object.fromEntries
 export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntity>) => {
   validateTree(path, ctx => {
     const value = ctx.value();
+    if (!value) return;
+
     const errors = new Array<ValidationError>();
 
     if (value.title.trim().length === 0)
@@ -178,7 +182,9 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntity>) => {
 
   validateTree(path, ctx => {
     const value = ctx.value();
+    if (!value) return;
     const licence = value.licence.trim();
+
     if (licence.length === 0)
       return {
         kind: FormFieldGroups.Licence,
@@ -194,7 +200,10 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntity>) => {
 
   validateTree(path, ctx => {
     const value = ctx.value();
+    if (!value) return;
+
     const agents = [...value.persons, ...value.institutions];
+
     if (agents.length === 0)
       return {
         kind: FormFieldGroups.RelatedAgents,
@@ -220,7 +229,7 @@ export const validateDigitalEntity = (path: SchemaPathTree<IDigitalEntity>) => {
 
   validateTree(path, ctx => {
     const value = ctx.value().phyObjs;
-    if (!value) return;
+    if (!value || !value.title || !value.description || !value.place || !value.place.name) return;
     const allEmpty = empty(value.title) && empty(value.description) && empty(value.place.name);
     if (allEmpty) return;
     const errors = new Array<ValidationError>();
